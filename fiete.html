@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fietes Magische Abenteuer</title>
+    <style>
+        :root {
+            --bg-gradient: linear-gradient(135deg, #1e1b4b 0%, #312e81 50%, #4c1d95 100%);
+            --card-bg: rgba(255, 255, 255, 0.07);
+            --card-border: rgba(255, 255, 255, 0.15);
+            --text-primary: #f8fafc;
+            --text-secondary: #cbd5e1;
+            --accent-color: #fbbf24;
+            --accent-hover: #f59e0b;
+            --btn-bg: #4f46e5;
+            --btn-hover: #4338ca;
+            --success-color: #10b981;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            background: var(--bg-gradient);
+            color: var(--text-primary);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 16px;
+            overflow-x: hidden;
+        }
+
+        .app-container {
+            width: 100%;
+            max-width: 600px;
+            background: var(--card-bg);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid var(--card-border);
+            border-radius: 24px;
+            padding: 24px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            position: relative;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid var(--card-border);
+            padding-bottom: 16px;
+        }
+
+        .logo {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--accent-color);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .stats {
+            display: flex;
+            gap: 12px;
+            font-size: 0.9rem;
+            background: rgba(0, 0, 0, 0.2);
+            padding: 6px 12px;
+            border-radius: 12px;
+            border: 1px solid var(--card-border);
+        }
+
+        .stat-item {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .view {
+            display: none;
+            flex-direction: column;
+            gap: 20px;
+            animation: fadeIn 0.4s ease-in-out;
+        }
+
+        .view.active {
+            display: flex;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Menu View */
+        .hero {
+            text-align: center;
+            padding: 20px 0;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .hero h1 {
+            font-size: 2.2rem;
+            background: linear-gradient(to right, #fbbf24, #f43f5e);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero p {
+            color: var(--text-secondary);
+            font-size: 1rem;
+            line-height: 1.5;
+        }
+
+        .menu-buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin-top: 10px;
+        }
+
+        /* Common Button Style */
+        .btn {
+            background: var(--btn-bg);
+            color: white;
+            border: none;
+            padding: 16px 24px;
+            border-radius: 16px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            box-shadow: 0 4px 12px rgba(79, 70, 229, 0.3);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .btn:hover {
+            background: var(--btn-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(79, 70, 229, 0.4);
+        }
+
+        .btn:active {
+            transform: translateY(0);
+        }
+
+        .btn-secondary {
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid var(--card-border);
+            box-shadow: none;
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.15);
+        }
+
+        /* Story View */
+        .story-card {
+            background: rgba(0, 0, 0, 0.25);
+            border: 1px solid var(--card-border);
+            border-radius: 16px;
+            padding: 20px;
+            font-size: 1.1rem;
+            line-height: 1.6;
+            min-height: 140px;
+            display: flex;
+            align-items: center;
+            text-align: center;
+            position: relative;
+        }
+
+        .story-emoji {
+            font-size: 3rem;
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        .choices {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .choice-btn {
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid var(--card-border);
+            color: var(--text-primary);
+            padding: 14px 20px;
+            border-radius: 14px;
+            text-align: left;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .choice-btn:hover {
+            background: rgba(255, 255, 255, 0.2);
+            border-color: var(--accent-color);
+            transform: translateX(4px);
+        }
+
+        /* Mini-game View */
+        .game-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 1rem;
+            font-weight: 600;
+        }
+
+        .game-canvas-container {
+            position: relative;
+            width: 100%;
+            height: 350px;
+            background: rgba(0, 0, 0, 0.4);
+            border-radius: 16px;
+            border: 1px solid var(--card-border);
+            overflow: hidden;
+            touch-action: none;
+        }
+
+        canvas {
+            width: 100%;
+            height: 100%;
+            display: block;
+        }
+
+        .game-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(15, 23, 42, 0.85);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 16px;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .game-overlay.hidden {
+            display: none;
+        }
+
+        /* Badges View */
+        .badges-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+            max-height: 350px;
+            overflow-y: auto;
+            padding-right: 4px;
+        }
+
+        .badge-item {
+            background: rgba(0, 0, 0, 0.2);
+            border: 1px solid var(--card-border);
+            border-radius: 16px;
+            padding: 16px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            gap: 8px;
+            opacity: 0.4;
+            transition: all 0.3s ease;
+        }
+
+        .badge-item.unlocked {
+            opacity: 1;
+            background: rgba(251, 191, 36, 0.1);
+            border-color: rgba(251, 191, 36, 0.4);
+            box-shadow: 0 4px 12px rgba(251, 191, 36, 0.15);
+        }
+
+        .badge-icon {
+            font-size: 2.5rem;
+        }
+
+        .badge-title {
+            font-weight: 700;
+            font-size: 0.95rem;
+            color: var(--accent-color);
+        }
+
+        .badge-desc {
+            font-size: 0.8rem;
+            color: var(--text-secondary);
+        }
+
+        /* Scrollbar styling */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: rgba(0,0,0,0.1);
+        }
+        ::-webkit-scrollbar-thumb {
+            background: rgba(255,255,255,0.2);
+            border-radius: 3px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="app-container">
+        <header>
+            <div class="logo">
+                ✨ <span>Fietes Abenteuer</span>
+            </div>
+            <div class="stats">
+                <div class="stat-item" title="Sterne / Punkte">⭐ <span id="score-display">0</span></div>
+                <div class="stat-item" title="Errungenschaften">🏆 <span id="badges-count">0</span>/4</div>
+            </div>
+        </header>
+
+        <!-- MAIN MENU -->
+        <div id="view-menu" class="view active">
+            <div class="hero">
+                <div style="font-size: 4rem;">🚀</div>
+                <h1>Willkommen, Fiete!</h1>
+                <p>Wähle dein Abenteuer, sammle magische Sterne im Minispiel und schalte tolle Errungenschaften frei!</p>
+            </div>
+            <div class="menu-buttons">
+                <button class="btn" onclick="switchView('story')">📖 Abenteuer starten</button>
+                <button class="btn" onclick="switchView('game')">⭐ Sterne-Fänger (Minispiel)</button>
+                <button class="btn btn-secondary" onclick="switchView('badges')">🏆 Errungenschaften</button>
+            </div>
+        </div>
+
+        <!-- STORY VIEW -->
+        <div id="view-story" class="view">
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+                <button class="btn btn-secondary" style="padding: 8px 16px; font-size: 0.9rem;" onclick="switchView('menu')">⬅️ Menü</button>
+                <span id="story-chapter" style="font-size: 0.9rem; color: var(--text-secondary);">Kapitel 1</span>
+            </div>
+            <div class="story-emoji" id="story-emoji">🌲</div>
+            <div class="story-card" id="story-text">
+                Lade Geschichte...
+            </div>
+            <div class="choices" id="story-choices">
+                <!-- Dynamische Choices -->
+            </div>
+        </div>
+
+        <!-- MINI-GAME VIEW -->
+        <div id="view-game" class="view">
+            <div class="game-header">
+                <button class="btn btn-secondary" style="padding: 8px 16px; font-size: 0.9rem;" onclick="exitGame()">⬅️ Menü</button>
+                <div>Punkte: <span id="game-score">0</span> | Zeit: <span id="game-time">30</span>s</div>
+            </div>
+            <div class="game-canvas-container" id="canvas-container">
+                <canvas id="gameCanvas"></canvas>
+                <div class="game-overlay" id="game-overlay">
+                    <div style="font-size: 3rem;">⭐</div>
+                    <h2>Sterne-Fänger</h2>
+                    <p style="font-size: 0.95rem; color: var(--text-secondary);">Fange in 30 Sekunden so viele magische Sterne wie möglich! Tippe oder bewege deinen Korb.</p>
+                    <button class="btn" onclick="startGame()">Spiel starten</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- BADGES VIEW -->
+        <div id="view-badges" class="view">
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+                <button class="btn btn-secondary" style="padding: 8px 16px; font-size: 0.9rem;" onclick="switchView('menu')">⬅️ Menü</button>
+                <h3 style="color: var(--accent-color);">Trophäen-Sammlung</h3>
+            </div>
+            <div class="badges-grid" id="badges-grid">
+                <!-- Dynamische Badges -->
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // --- Sound Generator (Web Audio API) ---
+        const audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        function playSound(type) {
+            if (!audioCtx) return;
+            if (audioCtx.state === 'suspended') {
+                audioCtx.resume();
+            }
+            const osc = audioCtx.createOscillator();
+            const gain = audioCtx.createGain();
+            osc.connect(gain);
+            gain.connect(audioCtx.destination);
+
+            const now = audioCtx.currentTime;
+            if (type === 'click') {
+                osc.type = 'sine';
+                osc.frequency.setValueAtTime(400, now);
+                osc.frequency.exponentialRampToValueAtTime(800, now + 0.1);
+                gain.gain.setValueAtTime(0.1, now);
+                gain.gain.linearRampToValueAtTime(0.01, now + 0.1);
+                osc.start(now);
+                osc.stop(now + 0.1);
+            } else if (type === 'collect') {
+                osc.type = 'triangle';
+                osc.frequency.setValueAtTime(587.33, now); // D5
+                osc.frequency.setValueAtTime(880, now + 0.08); // A5
+                gain.gain.setValueAtTime(0.15, now);
+                gain.gain.linearRampToValueAtTime(0.01, now + 0.25);
+                osc.start(now);
+                osc.stop(now + 0.25);
+            } else if (type === 'win') {
+                osc.type = 'square';
+                osc.frequency.setValueAtTime(523.25, now);
+                osc.frequency.setValueAtTime(659.25, now + 0.1);
+                osc.frequency.setValueAtTime(783.99, now + 0.2);
+                gain.gain.setValueAtTime(0.1, now);
+                gain.gain.linearRampToValueAtTime(0.01, now + 0.4);
+                osc.start(now);
+                osc.stop(now + 0.4);
+            }
+        }
+
+        // --- Global State ---
+        let state = {
+            score: parseInt(localStorage.getItem('fiete_score') || '0'),
+            badges: JSON.parse(localStorage.getItem('fiete_badges') || '["first_step"]'),
+            currentStoryNode: 'start'
+        };
+
+        function updateUI() {
+            document.getElementById('score-display').textContent = state.score;
+            document.getElementById('badges-count').textContent = state.badges.length;
+            localStorage.setItem('fiete_score', state.score);
+            localStorage.setItem('fiete_badges', JSON.stringify(state.badges));
+            renderBadges();
+        }
+
+        function unlockBadge(id) {
+            if (!state.badges.includes(id)) {
+                state.badges.push(id);
+                playSound('win');
+                updateUI();
+            }
+        }
+
+        function switchView(viewName) {
+            playSound('click');
+            document.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
+            document.getElementById('view-' + viewName).classList.add('active');
+            if (viewName === 'story') {
+                loadStoryNode(state.currentStoryNode);
+            }
+            if (viewName === 'game') {
+                initGameCanvas();
+            } else {
+                stopGame();
+            }
+        }
+
+        // --- Story Data ---
+        const storyData = {
+            start: {
+                chapter: "Kapitel 1: Der mysteriöse Wald",
+                emoji: "🌲",
+                text: "Fiete wacht morgens auf und bemerkt, dass ein leuchtender Pfad aus Sternenstaub direkt vor seiner Haustür beginnt. Was möchtest du tun?",
+                choices: [
+                    { text: "Dem Sternenstaub in den Zauberwald folgen", next: "forest" },
+                    { text: "Erstmal ein kräftiges Frühstück zubereiten", next: "breakfast" }
+                ]
+            },
+            forest: {
+                chapter: "Kapitel 2: Der Zauberwald",
+                emoji: "🍄",
+                text: "Im Wald triffst du auf eine kluge Eule, die eine leuchtende Schatzkiste bewacht. Sie stellt dir eine Aufgabe.",
+                choices: [
+                    { text: "Der Eule beim Sternefangen helfen", action: () => { unlockBadge('story_explorer'); switchView('game'); } },
+                    { text: "Lieber tiefer in die Kristallhöhle gehen", next: "cave" }
+                ]
+            },
+            breakfast: {
+                chapter: "Kapitel 2: Gestärkt in den Tag",
+                emoji: "🥞",
+                text: "Nach einem köstlichen Pfannkuchen-Frühstück bist du voller Energie und bereit für jedes Abenteuer!",
+                choices: [
+                    { text: "Jetzt aber ab in den Zauberwald!", next: "forest" },
+                    { text: "Den Garten nach versteckten Schätzen absuchen", action: () => { unlockBadge('story_explorer'); addScore(50); alert('+50 Punkte! Du hast eine versteckte Kiste im Garten gefunden!'); switchView('menu'); } }
+                ]
+            },
+            cave: {
+                chapter: "Kapitel 3: Die Kristallhöhle",
+                emoji: "💎",
+                text: "In der Höhle funkeln tausend Diamanten. Du hast das Geheimnis des Sternenstaubs gelöst und wirst zum Ehren-Entdecker ernannt!",
+                choices: [
+                    { text: "Zurück zum Hauptmenü", action: () => { unlockBadge('master_adventurer'); switchView('menu'); } }
+                ]
+            }
+        };
+
+        function loadStoryNode(nodeKey) {
+            state.currentStoryNode = nodeKey;
+            const node = storyData[nodeKey] || storyData['start'];
+            document.getElementById('story-chapter').textContent = node.chapter;
+            document.getElementById('story-emoji').textContent = node.emoji;
+            document.getElementById('story-text').textContent = node.text;
+
+            const choicesContainer = document.getElementById('story-choices');
+            choicesContainer.innerHTML = '';
+            node.choices.forEach(choice => {
+                const btn = document.createElement('button');
+                btn.className = 'choice-btn';
+                btn.textContent = choice.text;
+                btn.onclick = () => {
+                    playSound('click');
+                    if (choice.action) {
+                        choice.action();
+                    } else if (choice.next) {
+                        loadStoryNode(choice.next);
+                    }
+                };
+                choicesContainer.appendChild(btn);
+            });
+        }
+
+        // --- Mini-game: Star Catcher ---
+        const badgesDef = [
+            { id: 'first_step', icon: '🌟', title: 'Erster Schritt', desc: 'Willkommen in Fietes Abenteuer!' },
+            { id: 'story_explorer', icon: '📖', title: 'Geschichtenerzähler', desc: 'Erkunde die magische Geschichte.' },
+            { id: 'star_catcher', icon: '⭐', title: 'Sternensammler', desc: 'Sammle über 100 Sterne im Minispiel.' },
+            { id: 'master_adventurer', icon: '👑', title: 'Super-Entdecker', desc: 'Meistere alle Wege der Reise.' }
+        ];
+
+        function renderBadges() {
+            const grid = document.getElementById('badges-grid');
+            grid.innerHTML = '';
+            badgesDef.forEach(b => {
+                const unlocked = state.badges.includes(b.id);
+                const div = document.createElement('div');
+                div.className = `badge-item ${unlocked ? 'unlocked' : ''}`;
+                div.innerHTML = `
+                    <div class="badge-icon">${b.icon}</div>
+                    <div class="badge-title">${b.title}</div>
+                    <div class="badge-desc">${b.desc}</div>
+                `;
+                grid.appendChild(div);
+            });
+        }
+
+        let canvas, ctx;
+        let gameRunning = false;
+        let gameInterval, animationFrameId;
+        let basket = { x: 150, y: 300, width: 70, height: 25, speed: 10 };
+        let stars = [];
+        let gameScore = 0;
+        let timeLeft = 30;
+        let touchX = null;
+
+        function initGameCanvas() {
+            canvas = document.getElementById('gameCanvas');
+            ctx = canvas.getContext('2d');
+            resizeCanvas();
+            window.addEventListener('resize', resizeCanvas);
+
+            // Touch / Mouse controls
+            canvas.onmousemove = (e) => {
+                const rect = canvas.getBoundingClientRect();
+                basket.x = e.clientX - rect.left - basket.width / 2;
+            };
+            canvas.ontouchmove = (e) => {
+                const rect = canvas.getBoundingClientRect();
+                if (e.touches.length > 0) {
+                    basket.x = e.touches[0].clientX - rect.left - basket.width / 2;
+                }
+                e.preventDefault();
+            };
+        }
+
+        function resizeCanvas() {
+            if (!canvas) return;
+            const container = canvas.parentElement;
+            canvas.width = container.clientWidth;
+            canvas.height = container.clientHeight;
+            basket.y = canvas.height - 40;
+        }
+
+        function startGame() {
+            playSound('click');
+            document.getElementById('game-overlay').classList.add('hidden');
+            gameScore = 0;
+            timeLeft = 30;
+            stars = [];
+            gameRunning = true;
+            document.getElementById('game-score').textContent = gameScore;
+            document.getElementById('game-time').textContent = timeLeft;
+
+            // Timer
+            clearInterval(gameInterval);
+            gameInterval = setInterval(() => {
+                timeLeft--;
+                document.getElementById('game-time').textContent = timeLeft;
+                if (timeLeft <= 0) {
+                    endGame();
+                }
+            }, 1000);
+
+            // Spawner
+            clearInterval(window.starSpawner);
+            window.starSpawner = setInterval(() => {
+                if (!gameRunning) return;
+                stars.push({
+                    x: Math.random() * (canvas.width - 30),
+                    y: -30,
+                    size: 24,
+                    speed: 2 + Math.random() * 3
+                });
+            }, 500);
+
+            cancelAnimationFrame(animationFrameId);
+            gameLoop();
+        }
+
+        function gameLoop() {
+            if (!gameRunning) return;
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+            // Draw Basket (Korb / Emoji)
+            basket.x = Math.max(0, Math.min(canvas.width - basket.width, basket.x));
+            ctx.font = '32px sans-serif';
+            ctx.fillText('🧺', basket.x + 15, basket.y + 22);
+
+            // Update & Draw Stars
+            for (let i = stars.length - 1; i >= 0; i--) {
+                let s = stars[i];
+                s.y += s.speed;
+                ctx.font = `${s.size}px sans-serif`;
+                ctx.fillText('⭐', s.x, s.y);
+
+                // Collision detection with basket
+                if (
+                    s.y + s.size >= basket.y &&
+                    s.x + s.size >= basket.x &&
+                    s.x <= basket.x + basket.width &&
+                    s.y <= basket.y + basket.height
+                ) {
+                    playSound('collect');
+                    gameScore += 10;
+                    document.getElementById('game-score').textContent = gameScore;
+                    stars.splice(i, 1);
+                } else if (s.y > canvas.height) {
+                    stars.splice(i, 1);
+                }
+            }
+
+            animationFrameId = requestAnimationFrame(gameLoop);
+        }
+
+        function endGame() {
+            gameRunning = false;
+            clearInterval(gameInterval);
+            clearInterval(window.starSpawner);
+            cancelAnimationFrame(animationFrameId);
+
+            addScore(gameScore);
+            if (gameScore >= 100) {
+                unlockBadge('star_catcher');
+            }
+
+            const overlay = document.getElementById('game-overlay');
+            overlay.querySelector('h2').textContent = `Spiel beendet!`;
+            overlay.querySelector('p').textContent = `Du hast ${gameScore} Sterne gefangen! Toll gemacht, Fiete!`;
+            overlay.querySelector('button').textContent = `Nochmal spielen`;
+            overlay.classList.remove('hidden');
+        }
+
+        function stopGame() {
+            gameRunning = false;
+            clearInterval(gameInterval);
+            clearInterval(window.starSpawner);
+            cancelAnimationFrame(animationFrameId);
+        }
+
+        function addScore(points) {
+            state.score += points;
+            updateUI();
+        }
+
+        // Initialize UI on load
+        updateUI();
+    </script>
+</body>
+</html>
