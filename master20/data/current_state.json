@@ -1,0 +1,12 @@
+{
+  "version": "v1",
+  "intent": "none",
+  "last_action": null,
+  "timestamp": "2026-06-29T12:40:15.841068",
+  "last_intent": null,
+  "last_input_source": "http",
+  "last_filter_result": {
+    "is_noise": true,
+    "confidence": 0.95
+  }
+}

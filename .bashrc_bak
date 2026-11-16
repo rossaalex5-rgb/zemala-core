@@ -1,0 +1,7 @@
+alias z100='source ~/z100'
+alias z100='source ~/z100'
+alias z100='source ~/z100'
+alias go='/data/data/com.termux/files/home/llama.cpp/build/bin/llama-server -m ~/models/3B/small.gguf --port 8080 --ctx-size 2048'
+export GEMINI_API_KEY='AIzaSyBW_EOPquQesKEtdOH1WvkTkOulo6sxUmY'
+bash ~/zemala_system/master_control.sh
+bash ~/zemala_system/bin/dashboard.sh

@@ -1,0 +1,1021 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zemala Audit-Zelle v0.1 — Produktkonzept &amp; Marktvalidierung</title>
+<style>
+/* ─── IHK-PALETTE ──────────────────────────────── */
+:root {
+  --ihk:       #004B87;
+  --ihk-dark:  #00356B;
+  --ihk-lt:    #EBF2F9;
+  --ihk-line:  rgba(0,75,135,0.2);
+  --text:      #1A1A1A;
+  --muted:     #555555;
+  --light:     #777777;
+  --bg:        #FFFFFF;
+  --bg-gray:   #F5F5F5;
+  --bg-light:  #FAFAFA;
+  --border:    #E0E0E0;
+  --green:     #2E7D4F;
+  --green-bg:  #EEF7F2;
+  --red:       #C0392B;
+  --red-bg:    #FDECEA;
+  --amber:     #9A6000;
+  --amber-bg:  #FEF7E6;
+  --max-w:     1140px;
+  --pad:       clamp(1rem, 4vw, 2.5rem);
+}
+
+/* ─── RESET ────────────────────────────────────── */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,Roboto,Helvetica,Arial,sans-serif;font-size:15px;line-height:1.7;overflow-x:hidden}
+a{color:var(--ihk);text-decoration:none}
+a:hover{text-decoration:underline}
+h2,h3,h4{color:var(--ihk-dark);font-weight:700}
+ul{padding-left:1.4rem}
+li{margin-bottom:.3rem}
+img{max-width:100%;display:block}
+
+/* ─── NAV ──────────────────────────────────────── */
+.site-nav{background:var(--bg);border-bottom:3px solid var(--ihk);position:sticky;top:0;z-index:200;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+.nav-inner{max-width:var(--max-w);margin:0 auto;padding:0 var(--pad);height:54px;display:flex;align-items:center;justify-content:space-between;gap:1.5rem}
+.nav-brand{display:flex;align-items:center;gap:10px;text-decoration:none!important}
+.nav-mark{width:34px;height:34px;background:var(--ihk);display:flex;align-items:center;justify-content:center;font-size:1.1rem;font-weight:700;color:#fff;font-style:italic;flex-shrink:0}
+.nav-name{font-size:1.05rem;font-weight:700;color:var(--ihk);letter-spacing:.01em}
+.nav-crumb{font-size:.75rem;color:var(--muted);display:flex;align-items:center;gap:.35rem;margin-left:1rem}
+.nav-crumb a{color:var(--ihk);font-size:.75rem}
+.nav-crumb span{color:var(--light)}
+.nav-links{display:flex;list-style:none;gap:0}
+.nav-links li a{display:block;padding:0 .9rem;height:54px;line-height:54px;font-size:.78rem;font-weight:600;color:var(--muted);border-left:1px solid var(--border);transition:color .15s,background .15s}
+.nav-links li:first-child a{border-left:none}
+.nav-links li a:hover{color:var(--ihk);background:var(--bg-gray);text-decoration:none}
+.nav-cta{background:var(--ihk);color:#fff!important;padding:0 1.2rem}
+.nav-cta:hover{background:var(--ihk-dark)!important}
+@media(max-width:768px){.nav-links{display:none}.nav-crumb{display:none}}
+
+/* ─── HERO IMAGE BAR ───────────────────────────── */
+.hero-img{width:100%;height:280px;background:linear-gradient(135deg,#001f42 0%,#004B87 40%,#006bb3 70%,#00a0c8 100%);position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.hero-img::before{content:'';position:absolute;inset:0;background:repeating-linear-gradient(45deg,rgba(255,255,255,.02) 0,rgba(255,255,255,.02) 1px,transparent 1px,transparent 40px)}
+.hero-img-text{position:relative;z-index:1;text-align:center;color:#fff}
+.hero-img-text .art-mark{font-size:3rem;opacity:.15;font-weight:700;letter-spacing:.08em}
+.hero-img-text .hero-img-label{font-size:.72rem;letter-spacing:.15em;text-transform:uppercase;opacity:.6;margin-bottom:.5rem}
+.hero-img-text .hero-img-big{font-size:clamp(1.4rem,3vw,2.2rem);font-weight:700;opacity:.9;line-height:1.2}
+
+/* ─── ARTICLE HEADER ───────────────────────────── */
+.article-wrap{max-width:var(--max-w);margin:0 auto;padding:0 var(--pad)}
+.article-tag{display:inline-block;font-size:.72rem;font-weight:600;color:var(--ihk);letter-spacing:.04em;padding:2rem 0 .7rem;text-transform:uppercase}
+.article-h1{font-size:clamp(1.5rem,3.5vw,2.2rem);font-weight:700;color:var(--ihk-dark);line-height:1.2;margin-bottom:1.5rem}
+.article-lead{font-size:1rem;font-weight:600;color:var(--text);line-height:1.65;max-width:800px;padding-bottom:1.75rem;border-bottom:1px solid var(--border);margin-bottom:2rem}
+
+/* ─── TWO-COL LAYOUT ───────────────────────────── */
+.doc-layout{display:grid;grid-template-columns:220px 1fr;gap:3rem;padding-bottom:4rem;align-items:start}
+@media(max-width:900px){.doc-layout{grid-template-columns:1fr}}
+
+/* ─── SIDEBAR TOC ──────────────────────────────── */
+.toc{position:sticky;top:70px}
+.toc-title{font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin-bottom:.8rem;border-bottom:1px solid var(--border);padding-bottom:.5rem}
+.toc ul{list-style:none;padding:0}
+.toc li{margin-bottom:0}
+.toc a{display:block;font-size:.8rem;color:var(--ihk);padding:.35rem 0 .35rem .7rem;border-left:2px solid transparent;line-height:1.4;transition:border-color .15s,background .15s}
+.toc a:hover,.toc a.active{border-left-color:var(--ihk);background:var(--ihk-lt);text-decoration:none;font-weight:600}
+@media(max-width:900px){.toc{display:none}}
+
+/* ─── CONTENT AREA ─────────────────────────────── */
+.content section{padding-top:2.2rem;border-top:1px solid var(--border);margin-top:2.2rem}
+.content section:first-child{border-top:none;padding-top:0;margin-top:0}
+.content h2{font-size:1.3rem;font-weight:700;color:var(--ihk-dark);margin-bottom:1.1rem}
+.content h3{font-size:1.05rem;font-weight:700;color:var(--ihk-dark);margin:1.5rem 0 .7rem}
+.content h4{font-size:.9rem;font-weight:700;color:var(--ihk-dark);margin:.9rem 0 .4rem}
+.content p{margin-bottom:.9rem;color:var(--text);font-size:.92rem}
+.content p:last-child{margin-bottom:0}
+.content strong{font-weight:700;color:var(--text)}
+
+/* Intro bold text para */
+.intro-bold{font-weight:600;font-size:.95rem;color:var(--text);margin-bottom:1rem}
+
+/* Role cards (Für wen?) */
+.role-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1px;background:var(--border);border:1px solid var(--border);margin:1.2rem 0}
+.role-card{background:var(--bg);padding:1.1rem 1.2rem;display:flex;flex-direction:column;gap:.4rem}
+.role-label{font-size:.68rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--muted)}
+.role-title{font-size:.88rem;font-weight:700;color:var(--ihk)}
+.role-desc{font-size:.8rem;color:var(--muted);line-height:1.4}
+.role-ex{font-size:.75rem;color:var(--light);font-style:italic}
+
+/* Standard table */
+.std-table{width:100%;border-collapse:collapse;font-size:.82rem;margin:1.2rem 0;border:1px solid var(--border)}
+.std-table th{background:var(--bg-gray);color:var(--muted);font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;padding:.7rem 1rem;text-align:left;border-bottom:2px solid var(--border)}
+.std-table td{padding:.75rem 1rem;border-bottom:1px solid var(--border);vertical-align:top;line-height:1.5}
+.std-table tr:last-child td{border-bottom:none}
+.std-table tr:nth-child(even) td{background:var(--bg-light)}
+.td-art{font-size:.75rem;font-weight:700;color:var(--ihk);white-space:nowrap}
+
+/* Accordion boxes (IHK-style) */
+.acc-list{margin:1.2rem 0;display:flex;flex-direction:column;gap:0}
+.acc-item{border:1px solid var(--border)}
+.acc-item+.acc-item{margin-top:-1px}
+.acc-btn{width:100%;display:flex;align-items:center;justify-content:space-between;padding:.9rem 1.1rem;background:var(--bg);border:none;text-align:left;cursor:pointer;font-family:inherit;font-size:.88rem;font-weight:600;color:var(--ihk-dark);transition:background .15s;gap:1rem}
+.acc-btn:hover{background:var(--ihk-lt)}
+.acc-btn .icon{font-size:.75rem;color:var(--muted);flex-shrink:0;transition:transform .2s}
+.acc-btn.open .icon{transform:rotate(180deg)}
+.acc-body{display:none;padding:.9rem 1.1rem 1.1rem;border-top:1px solid var(--border);font-size:.85rem;color:var(--muted);line-height:1.6;background:var(--bg-light)}
+.acc-body.open{display:block}
+.acc-body p{margin-bottom:.6rem}
+.acc-body p:last-child{margin-bottom:0}
+.acc-body ul{margin:.4rem 0 .6rem}
+
+/* Status badges */
+.badge{display:inline-flex;align-items:center;gap:5px;font-size:.7rem;font-weight:700;padding:3px 9px;border-radius:2px;letter-spacing:.06em}
+.badge-ok{background:var(--green-bg);color:var(--green)}
+.badge-warn{background:var(--amber-bg);color:var(--amber)}
+.badge-req{background:var(--red-bg);color:var(--red)}
+.badge::before{content:'●';font-size:.55rem}
+
+/* Info box */
+.info-box{border-left:4px solid var(--ihk);background:var(--ihk-lt);padding:1rem 1.2rem;margin:1.2rem 0;font-size:.88rem;line-height:1.6}
+.info-box strong{color:var(--ihk-dark)}
+.warn-box{border-left:4px solid var(--amber);background:var(--amber-bg);padding:1rem 1.2rem;margin:1.2rem 0;font-size:.88rem;line-height:1.6}
+.warn-box strong{color:var(--amber)}
+
+/* Checklist */
+.checklist{margin:1rem 0;list-style:none;padding:0;display:flex;flex-direction:column;gap:0}
+.checklist li{border:1px solid var(--border);background:var(--bg);padding:.9rem 1.1rem;font-size:.88rem;display:flex;align-items:flex-start;gap:10px;cursor:pointer;transition:background .12s;user-select:none}
+.checklist li+li{margin-top:-1px}
+.checklist li:hover{background:var(--ihk-lt)}
+.checklist li.checked{background:var(--green-bg)}
+.checklist li .cb{width:16px;height:16px;border:2px solid var(--border);border-radius:2px;flex-shrink:0;margin-top:2px;display:flex;align-items:center;justify-content:center;font-size:.7rem;font-weight:700;color:transparent;transition:background .12s,border-color .12s,color .12s}
+.checklist li.checked .cb{background:var(--green);border-color:var(--green);color:#fff}
+.check-progress{margin:1rem 0;background:var(--border);height:4px;border-radius:2px;overflow:hidden}
+.check-fill{height:100%;background:var(--ihk);transition:width .3s ease;width:0}
+.check-label{font-size:.75rem;color:var(--muted);margin-bottom:.4rem}
+
+/* Timeline */
+.timeline{display:flex;gap:0;margin:1.2rem 0;overflow-x:auto;padding-bottom:.5rem}
+.tl-item{display:flex;flex-direction:column;flex:1;min-width:130px}
+.tl-item:first-child .tl-bar{border-left:none;border-radius:0}
+.tl-bar{background:var(--border);height:6px;position:relative}
+.tl-bar.past{background:var(--muted)}
+.tl-bar.now{background:var(--ihk)}
+.tl-bar.future{background:var(--bg-gray);border:1px solid var(--border)}
+.tl-dot{width:12px;height:12px;border-radius:50%;background:var(--ihk);position:absolute;top:-3px;left:0;border:2px solid #fff;box-shadow:0 0 0 1px var(--ihk)}
+.tl-label{font-size:.68rem;font-weight:600;color:var(--ihk);padding:.5rem .5rem 0 0}
+.tl-desc{font-size:.68rem;color:var(--muted);line-height:1.3;padding-right:.5rem}
+
+/* Contact section */
+#contact-section{background:var(--bg-gray);padding:2.5rem var(--pad);margin-top:2.5rem}
+.contact-inner{max-width:var(--max-w);margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start}
+@media(max-width:680px){.contact-inner{grid-template-columns:1fr}}
+.contact-card{background:var(--bg);border:1px solid var(--border);padding:1.5rem}
+.contact-card h3{font-size:.85rem;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.08em;margin-bottom:1rem;border-bottom:1px solid var(--border);padding-bottom:.6rem}
+.contact-row{margin-bottom:.6rem;font-size:.88rem}
+.contact-row strong{display:block;font-size:.7rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:1px}
+.qual-item{display:flex;gap:.5rem;font-size:.82rem;color:var(--muted);align-items:baseline;margin-bottom:.4rem}
+.qual-item::before{content:"—";color:var(--ihk);flex-shrink:0;font-family:monospace;font-size:.75rem}
+.form-field{display:flex;flex-direction:column;gap:4px;margin-bottom:.9rem}
+.form-field label{font-size:.72rem;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.form-field input,.form-field select,.form-field textarea{border:1px solid var(--border);padding:.55rem .75rem;font-family:inherit;font-size:.88rem;color:var(--text);background:var(--bg);transition:border-color .15s;outline:none;width:100%}
+.form-field input:focus,.form-field select:focus,.form-field textarea:focus{border-color:var(--ihk)}
+.form-field textarea{min-height:90px;resize:vertical}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:.75rem}
+@media(max-width:480px){.form-row{grid-template-columns:1fr}}
+.form-submit{width:100%;padding:.8rem;background:var(--ihk);color:#fff;border:none;font-family:inherit;font-size:.88rem;font-weight:700;letter-spacing:.04em;cursor:pointer;transition:background .15s;text-transform:uppercase}
+.form-submit:hover{background:var(--ihk-dark)}
+.form-note{font-size:.72rem;color:var(--light);text-align:center;margin-top:.6rem}
+
+/* Sandboxes IHK-style card */
+.sandbox-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;margin:1.2rem 0}
+.sb-card{border:1px solid var(--border);background:var(--bg);padding:1.2rem;display:flex;flex-direction:column;gap:.5rem}
+.sb-card h4{font-size:.88rem;color:var(--ihk-dark);margin:0}
+.sb-card p{font-size:.8rem;color:var(--muted);margin:0;line-height:1.5}
+
+/* Kennzahlen (metric) cards */
+.metric-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;margin:1.2rem 0}
+.metric-card{background:var(--bg-gray);border:1px solid var(--border);padding:1.2rem;display:flex;flex-direction:column;gap:.4rem}
+.metric-amount{font-size:1.15rem;font-weight:700;color:var(--ihk-dark)}
+.metric-desc{font-size:.78rem;color:var(--muted);line-height:1.4}
+
+/* Fakt vs Hypothese */
+.fh-table td:nth-child(2){color:var(--green)}
+.fh-table td:nth-child(3){color:var(--amber)}
+
+/* Links section at bottom */
+.links-grid{display:flex;flex-direction:column;gap:0;margin:1rem 0}
+.link-item{display:flex;align-items:center;justify-content:space-between;padding:.75rem 1rem;border:1px solid var(--border);background:var(--bg);font-size:.85rem;font-weight:600;color:var(--ihk);transition:background .12s;cursor:pointer}
+.link-item+.link-item{margin-top:-1px}
+.link-item:hover{background:var(--ihk-lt);text-decoration:none}
+.link-item .arrow{font-size:.75rem;color:var(--muted)}
+
+/* FOOTER */
+.site-footer{background:var(--ihk-dark);color:rgba(255,255,255,.7);font-size:.78rem;padding:1.8rem var(--pad)}
+.footer-inner{max-width:var(--max-w);margin:0 auto;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.footer-brand{color:#fff;font-weight:700;font-size:.85rem}
+.footer-brand span{color:rgba(255,255,255,.5);margin-left:.5rem;font-weight:400}
+.footer-sig{font-family:monospace;font-size:.65rem;color:rgba(255,255,255,.3);letter-spacing:.08em}
+
+/* Scroll reveal */
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .5s ease,transform .5s ease}
+.reveal.vis{opacity:1;transform:none}
+</style>
+</head>
+<body>
+
+<!-- ─── NAV ──────────────────────────────────── -->
+<nav class="site-nav">
+  <div class="nav-inner">
+    <a href="#" class="nav-brand">
+      <div class="nav-mark">Z</div>
+      <span class="nav-name">Zemala</span>
+    </a>
+    <div class="nav-crumb">
+      <a href="#">Produkt</a><span>›</span>
+      <a href="#">Audit-Zelle</a><span>›</span>
+      <strong style="color:var(--text)">v0.1</strong>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#fuer-wen">Zielgruppen</a></li>
+      <li><a href="#eu-ai-act">EU AI Act</a></li>
+      <li><a href="#validierung">Marktvalidierung</a></li>
+      <li><a href="#geschaeftsmodell">Preise</a></li>
+      <li><a href="#kontakt" class="nav-cta">Kontakt</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ─── HERO IMAGE ───────────────────────────── -->
+<div class="hero-img">
+  <div class="hero-img-text">
+    <div class="hero-img-label">Zemala · Produktkonzept v0.1</div>
+    <div class="hero-img-big">Zemala Audit-Zelle —<br>lokale Integritätssicherung für KI-Prozesse</div>
+  </div>
+</div>
+
+<!-- ─── ARTICLE HEADER ───────────────────────── -->
+<div class="article-wrap">
+  <div class="article-tag">Produktkonzept</div>
+  <h1 class="article-h1">Zemala Audit-Zelle v0.1<br>Lokale Kontroll- und Protokollierungsschicht für KI-Prozesse</h1>
+  <p class="article-lead">
+    Aus einer breiten Zemala-Vision wurde auf Empfehlung der Entwicklungsgesellschaft Westholstein mbH
+    (Jörg Peter Neumann) ein einzelnes, fokussiertes Produkt herausgelöst: die Audit-Zelle.
+    Dieses Dokument fasst den aktuellen Stand von Produktdefinition, Zielgruppe, regulatorischem Bezug
+    und Marktvalidierung konsolidiert zusammen — ausschließlich auf Basis der bisher erarbeiteten
+    Unterlagen, ohne zusätzliche externe Recherche.
+  </p>
+
+  <!-- ─── TWO-COL DOC LAYOUT ─────────────────── -->
+  <div class="doc-layout">
+
+    <!-- SIDEBAR TOC -->
+    <aside class="toc">
+      <div class="toc-title">Inhalt</div>
+      <ul>
+        <li><a href="#ausgangslage" class="active">Ausgangslage: Das Blackbox-Risiko</a></li>
+        <li><a href="#produkt">Was ist die Audit-Zelle?</a></li>
+        <li><a href="#fuer-wen">Für wen ist die Audit-Zelle?</a></li>
+        <li><a href="#prozess">Der neunstufige Prozessablauf</a></li>
+        <li><a href="#fakten">Fakten vs. Hypothesen</a></li>
+        <li><a href="#eu-ai-act">EU AI Act — regulatorischer Bezug</a></li>
+        <li><a href="#wettbewerb">Wettbewerbsumfeld</a></li>
+        <li><a href="#kennzahlen">Technische Kennzahlen</a></li>
+        <li><a href="#abgrenzung">Abgrenzung — Status „SPÄTER“</a></li>
+        <li><a href="#geschaeftsmodell">Geschäftsmodell &amp; Preise</a></li>
+        <li><a href="#validierung">Marktvalidierung</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+      </ul>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <div class="content">
+
+      <!-- ── AUSGANGSLAGE ─────────────────────── -->
+      <section id="ausgangslage" class="reveal">
+        <h2>Ausgangslage: Das Blackbox-Risiko in der KMU-Praxis</h2>
+        <p class="intro-bold">
+          KMU nutzen bereits heute KI — nicht als Zukunftsvision, sondern als operative Realität:
+          ChatGPT, Microsoft Copilot, Gemini, KI-Funktionen in Office-Produkten, Marketing- und
+          Bildgeneratoren, automatische Dokumentation, KI-gestützte Kundenkommunikation und
+          branchenspezifische Software mit eingebauter KI.
+        </p>
+        <p>
+          Das eigentliche Problem liegt nicht in der fehlenden Nutzung, sondern in der zweiten Ebene:
+          Was ist passiert, wenn KI Bestandteil eines geschäftlichen Prozesses geworden ist? Ein
+          Mitarbeiter gibt einen Kundenfall in ein KI-System ein, die KI erzeugt einen Vorschlag,
+          der Mitarbeiter übernimmt Teile davon — und später lässt sich oft nicht mehr rekonstruieren,
+          welche Information verwendet wurde, welche KI-Version vorlag, was verändert wurde und wer
+          freigegeben hat.
+        </p>
+        <p>
+          Cloud-basierte KI-Modelle agieren dabei als „statistische Nebelmaschinen“: Anbieter passen
+          ihre Modelle kontinuierlich und intransparent an, wodurch Ergebnisse schleichend von einem
+          definierten Referenzzustand abweichen können (Modell-Drift). Ohne lokale Dokumentation des
+          Systemzustands zum jeweiligen Zeitpunkt ist eine forensische Beweisführung im Schadensfall
+          kaum möglich.
+        </p>
+        <table class="std-table">
+          <thead>
+            <tr><th>Merkmal</th><th>Cloud-basierte KI-Nutzung</th><th>Zemala Audit-Zelle</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Kontrolle über Ausführungszustände</td><td>Keine (proprietäre Blackbox)</td><td>Vollständig bei lokaler Inferenz; bei externer API nur am definierten Übergabepunkt (siehe Abschnitt „Was ist die Audit-Zelle?“)</td></tr>
+            <tr><td>Nachweisbarkeit</td><td>Ephemer (flüchtige Cloud-Logs)</td><td>Dauerhaft gespeichert, mit Hash-Kette versehen</td></tr>
+            <tr><td>Datenort</td><td>Extern (Drittanbieter-Infrastruktur)</td><td>Lokal bei lokaler Inferenz; bei externer API werden Daten weiterhin an den Anbieter übertragen — die Audit-Zelle protokolliert lokal, verhindert die Übertragung nicht</td></tr>
+            <tr><td>Integritätsprüfung gespeicherter Zustände</td><td>Kaum möglich (Drift-Risiko)</td><td>Technisch gegeben (lokaler Hash-Anker)</td></tr>
+          </tbody>
+        </table>
+        <div class="warn-box">
+          <strong>Zur Einordnung:</strong> Ein Hash belegt, dass ein gespeicherter Datenzustand seit
+          der Versiegelung unverändert ist. Er belegt nicht, dass der ursprüngliche Inhalt wahr,
+          vollständig oder authentisch war. Diese Einschränkung gilt für jede Aussage zu
+          „Nachweisbarkeit“ oder „Belegbarkeit“ in diesem Dokument (siehe auch Abschnitt „Fakten vs.
+          Hypothesen“).
+        </div>
+        <p>
+          Dass dieser Bedarf real ist, zeigt sich bereits am Markt: Microsoft Purview kann
+          Copilot-Interaktionen und entsprechende Audit-Ereignisse erfassen — je nach Produkt und
+          Lizenzmodell werden Prompts, Antworten, Metadaten und administrative Ereignisse
+          protokolliert. Die eigentliche Marktfrage lautet damit nicht „Braucht irgendjemand
+          Auditierung von KI?“, sondern: „Gibt es für kleinere Unternehmen einen einfacheren,
+          verhältnismäßigen Einstieg als eine umfassende Enterprise-Governance-Plattform?“
+        </p>
+      </section>
+
+      <!-- ── PRODUKT ───────────────────────────── -->
+      <section id="produkt" class="reveal">
+        <h2>Was ist die Zemala Audit-Zelle?</h2>
+        <div class="info-box">
+          <strong>Produktdefinition:</strong> „Zemala Audit-Zelle ist eine lokal betriebene Kontroll-
+          und Protokollierungskomponente für KI-Anwendungen. Sie erfasst definierte Eingaben,
+          Ausführungsereignisse und Ergebnisse, versieht protokollierte Zustände mit kryptografischen
+          Integritätsankern und stellt eine lokale Prüfmöglichkeit bereit. Ziel ist es, Unternehmen
+          eine nachvollziehbare technische Dokumentations- und Integritätsschicht für ausgewählte
+          KI-Prozesse bereitzustellen.“
+        </div>
+        <p>
+          Die Audit-Zelle ist eine dedizierte, lokal betriebene Laufzeitumgebung. Herzstück ist ein
+          SHA-256-Ledger nach dem Append-Prinzip: Jeder Intent und jedes Ereignis wird kanonisiert,
+          gestempelt und als neuer Eintrag angehängt, der jeweils auf den Hash des vorherigen Eintrags
+          verweist (Hash-Kette). Damit ist jede nachträgliche Änderung eines Eintrags anhand einer
+          gebrochenen Kette erkennbar — das ist eine <strong>manipulationsnachweisbare</strong>
+          Hash-Kette, keine physisch unveränderbare Speicherung. Ein Betreiber mit Zugriff auf die
+          Ledger-Datei kann diese theoretisch löschen oder ersetzen; die Erkennung setzt an, sobald die
+          Kette geprüft oder mit einer externen Referenz (z. B. Discord-Webhook, GitHub) abgeglichen
+          wird.
+        </p>
+        <p>
+          Architektonisch wird zwischen zwei Fällen unterschieden:
+        </p>
+        <ul>
+          <li><strong>Lokale Inferenz</strong> (z. B. auf Snapdragon 888 via Termux): Verarbeitung findet vollständig auf dem lokalen Gerät statt, ohne dass Daten das Gerät verlassen.</li>
+          <li><strong>Externe KI/API</strong> (z. B. ChatGPT, Gemini, Copilot): Die Audit-Zelle kontrolliert und protokolliert den definierten Übergabepunkt — sie bildet INPUT_HASH und OUTPUT_HASH an dieser Schnittstelle. Das ist etwas anderes, als den Inhalt selbst am Verlassen des Systems zu hindern; ob der tatsächliche Inhalt zusätzlich zur Hash-Bildung auch an das externe System übertragen wird, hängt von der jeweiligen Prozesskonfiguration ab und muss dokumentiert werden.</li>
+        </ul>
+        <p>
+          Als internes Forschungsmodul dient „Semantic Compression“ (Logic Seeds) — Rekonstruktion von
+          Handlungsfähigkeit aus minimalen Vektoren. Dieses Forschungsfeld ist ausdrücklich kein
+          Bestandteil des Marktversprechens von v0.1 (siehe Abschnitt „Abgrenzung“).
+        </p>
+        <h3>Ergebnis: PASS / FAIL</h3>
+        <p>
+          Das Audit-Dashboard (Port 5001) übersetzt komplexe kryptografische Zustände in eine sofort
+          handelbare Information:
+        </p>
+        <ul>
+          <li><strong>PASS (Grün):</strong> Integrität gewahrt — der aktuelle Systemzustand entspricht der versiegelten Referenz, bestätigt durch haptisches Feedback (Vibration).</li>
+          <li><strong>FAIL (Rot):</strong> Der Hash-Vergleich zeigt eine Abweichung vom versiegelten Zustand bzw. eine gebrochene Kette — sofortige Prüfung erforderlich.</li>
+        </ul>
+        <div class="info-box">
+          <strong>Zur Einordnung — Integritätsprüfung ≠ Drift-Erkennung:</strong> Der Hash-Vergleich
+          stellt ausschließlich fest, ob der gespeicherte Zustand seit der Versiegelung unverändert
+          ist. Er beweist nicht automatisch, dass die Ursache Modell-Drift war — das könnte ebenso
+          gut eine Konfigurationsänderung, ein Bedienfehler oder eine Manipulation sein. Modell-Drift
+          im engeren Sinn wäre ein eigener, noch zu definierender Prüfmechanismus (z. B. Vergleich von
+          Ausgaben über die Zeit), der nicht Bestandteil der reinen Hash-Kette ist.
+        </div>
+      </section>
+
+      <!-- ── FÜR WEN ────────────────────────────── -->
+      <section id="fuer-wen" class="reveal">
+        <h2>Für wen ist die Audit-Zelle?</h2>
+        <p>
+          Bei der Zielgruppe wird bewusst zwischen vier Rollen unterschieden, die in einem kleinen
+          Unternehmen häufig auf eine Person zusammenfallen:
+        </p>
+        <div class="role-grid">
+          <div class="role-card">
+            <div class="role-label">Rolle 1</div>
+            <div class="role-title">Nutzer</div>
+            <div class="role-desc">Der Mitarbeiter, der die KI im operativen Prozess einsetzt.</div>
+          </div>
+          <div class="role-card">
+            <div class="role-label">Rolle 2</div>
+            <div class="role-title">Verantwortlicher</div>
+            <div class="role-desc">Sorgt dafür, dass der KI-gestützte Prozess ordentlich betrieben wird.</div>
+          </div>
+          <div class="role-card">
+            <div class="role-label">Rolle 3</div>
+            <div class="role-title">Entscheider</div>
+            <div class="role-desc">Verfügt über das Budget und genehmigt einen Pilotversuch.</div>
+          </div>
+          <div class="role-card">
+            <div class="role-label">Rolle 4</div>
+            <div class="role-title">Technischer Betreiber</div>
+            <div class="role-desc">Installiert und betreibt die Lösung im Unternehmen.</div>
+          </div>
+        </div>
+        <p>
+          Als erste Zielgruppenhypothese gilt: ein Unternehmen mit 10–100 Mitarbeitenden, das bereits
+          regelmäßig KI in operativen Geschäftsprozessen einsetzt und eine einfache technische
+          Möglichkeit sucht, diese Nutzung nachvollziehbar zu dokumentieren. Ausdrücklich <em>nicht</em>
+          vorausgesetzt wird ein dedizierter „Compliance Officer“ — bei vielen KMU gibt es diese Rolle
+          gar nicht.
+        </p>
+        <div class="warn-box">
+          <strong>Ausdrücklich als Hypothese markiert:</strong> „KMU-Geschäftsführer &amp;
+          IT-Compliance-Officer“ war die ursprüngliche Zielgruppenannahme. Sie ist noch nicht
+          validiert und muss über reale Gespräche mit Unternehmen geprüft werden (siehe Abschnitt
+          „Marktvalidierung“).
+        </div>
+      </section>
+
+      <!-- ── PROZESS ────────────────────────────── -->
+      <section id="prozess" class="reveal">
+        <h2>Der neunstufige Prozessablauf</h2>
+        <p>
+          Die Audit-Zelle verarbeitet Vorgänge über eine strikte, lineare Kette. Bei lokaler Inferenz
+          bleibt die Verarbeitung vollständig auf dem Gerät. Bei Einsatz externer APIs bildet die Kette
+          den Hash am definierten Übergabepunkt, bevor bzw. während die Anfrage an das externe System
+          geht — die Hash-Bildung selbst hält keine Daten zurück, sie dokumentiert den Zustand:
+        </p>
+        <table class="std-table">
+          <thead><tr><th>Schritt</th><th>Bezeichnung</th><th>Inhalt</th></tr></thead>
+          <tbody>
+            <tr><td class="td-art">1</td><td>Input</td><td>Erfassung der Rohdaten in der isolierten Umgebung.</td></tr>
+            <tr><td class="td-art">2</td><td>Normalisierung</td><td>Standardisierung der Daten zur Sicherstellung der Vergleichbarkeit.</td></tr>
+            <tr><td class="td-art">3</td><td>Intent / Event</td><td>Eindeutige Definition des beabsichtigten Vorgangs.</td></tr>
+            <tr><td class="td-art">4</td><td>Execution</td><td>Lokale Inferenz <em>oder</em> kontrollierter Übergabepunkt zu einer externen API — siehe Architekturunterscheidung oben.</td></tr>
+            <tr><td class="td-art">5</td><td>Result</td><td>Erfassung des Ergebnisses.</td></tr>
+            <tr><td class="td-art">6</td><td>Append-only Log</td><td>Protokollierung als fortlaufende, manipulationsnachweisbare Hash-Kette.</td></tr>
+            <tr><td class="td-art">7</td><td>Hash</td><td>Bildung eines SHA-256-Integritätsankers über die kanonischen Zustandsdaten.</td></tr>
+            <tr><td class="td-art">8</td><td>Audit</td><td>Abgleich des Systemzustands gegen den Ledger-Eintrag.</td></tr>
+            <tr><td class="td-art">9</td><td>Pass / Fail</td><td>Binäre Ergebnisausgabe der Integritätsprüfung.</td></tr>
+          </tbody>
+        </table>
+
+        <h3>Kurznotation der Evidenzkette</h3>
+        <div class="info-box" style="font-family:monospace;letter-spacing:.01em">
+          Vorgang → Event → Normalisierung → SHA-256 → Ledger → HMI → Prüfergebnis
+        </div>
+
+        <h3>Referenztest Z0</h3>
+        <p>
+          Für die erste technische Validierung gilt ein fester Referenztest — ZEMALA-Z0. Er prüft,
+          ob die Kette tatsächlich vollständig und in der richtigen Reihenfolge durchlaufen wird:
+        </p>
+        <table class="std-table">
+          <thead><tr><th>Schritt</th><th>Ablauf</th></tr></thead>
+          <tbody>
+            <tr><td class="td-art">1</td><td>Runtime wird erreicht.</td></tr>
+            <tr><td class="td-art">2</td><td>Modell antwortet.</td></tr>
+            <tr><td class="td-art">3</td><td>Antwort wird chronologisch geschrieben.</td></tr>
+            <tr><td class="td-art">4</td><td>Hash entsteht.</td></tr>
+            <tr><td class="td-art">5</td><td>Folgeeintrag referenziert den vorherigen Hash.</td></tr>
+            <tr><td class="td-art">6</td><td>PASS / FAIL.</td></tr>
+          </tbody>
+        </table>
+        <div class="warn-box">
+          <strong>Wichtige Regel:</strong> Z0 gilt nur dann als PASS, wenn die komplette Kette
+          tatsächlich durchlaufen wurde. Bei FAIL erfolgt keine automatische Reparatur — der Zustand
+          bleibt als Befund bestehen. Erst dadurch wird aus der Architektur ein reproduzierbarer
+          Produktnachweis.
+        </div>
+
+        <h3>Minimale technische Evidenz je Vorgang</h3>
+        <p>Jeder erfasste Vorgang wird mindestens mit folgenden Feldern im Ledger abgelegt:</p>
+        <table class="std-table">
+          <thead><tr><th>Feld</th><th>Bedeutung</th></tr></thead>
+          <tbody>
+            <tr><td class="td-art">EVENT_ID</td><td>Eindeutige Kennung des Vorgangs</td></tr>
+            <tr><td class="td-art">TIMESTAMP</td><td>Zeitpunkt des Ereignisses</td></tr>
+            <tr><td class="td-art">INPUT_HASH</td><td>Kryptografischer Anker über die Eingabedaten</td></tr>
+            <tr><td class="td-art">OUTPUT_HASH</td><td>Kryptografischer Anker über das Ergebnis</td></tr>
+            <tr><td class="td-art">PREV_HASH</td><td>Referenz auf den vorherigen Ledger-Eintrag</td></tr>
+            <tr><td class="td-art">MODEL</td><td>Beteiligtes System bzw. Modell</td></tr>
+            <tr><td class="td-art">ROUTE</td><td>Technischer Verarbeitungsweg des Vorgangs</td></tr>
+            <tr><td class="td-art">LATENCY</td><td>Bearbeitungsdauer</td></tr>
+            <tr><td class="td-art">STATUS</td><td>PASS / FAIL</td></tr>
+            <tr><td class="td-art">ERROR</td><td>Fehlerhinweis, falls vorhanden</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- ── FAKTEN VS HYPOTHESEN ──────────────── -->
+      <section id="fakten" class="reveal">
+        <h2>Fakten vs. Hypothesen — eine bewusste Trennung</h2>
+        <p>
+          Ein zentrales Ergebnis der bisherigen Arbeit ist die klare Trennung zwischen technisch
+          belegbaren Eigenschaften und werblichen Formulierungen, die zunächst nur Hypothesen sind.
+          Diese Trennung wird als Grundregel für jede weitere Kommunikation über das Produkt
+          beibehalten:
+        </p>
+        <table class="std-table fh-table">
+          <thead><tr><th>Merkmal</th><th>Technischer Status (Fakt)</th><th>Strategische Hypothese (noch nicht belegt)</th></tr></thead>
+          <tbody>
+            <tr>
+              <td>Haftung</td>
+              <td>Unterstützung technischer Nachweise nach Art. 12/14 EU AI Act.</td>
+              <td>Vollständige Haftungsfreistellung des Nutzers.</td>
+            </tr>
+            <tr>
+              <td>Entscheidung</td>
+              <td>Protokollierung des Ist-Zustands und des Zeitstempels.</td>
+              <td>Mathematische Gewissheit über die inhaltliche Richtigkeit der KI-Ausgabe.</td>
+            </tr>
+            <tr>
+              <td>Integritätsabweichung</td>
+              <td>Erkennung einer Abweichung des gespeicherten Zustands vom versiegelten Referenzzustand (Hash-Vergleich).</td>
+              <td>Automatische Zuordnung einer solchen Abweichung zu „Modell-Drift“ als Ursache, ohne separaten Drift-Prüfmechanismus; automatische inhaltliche Korrektur fehlerhafter KI-Ausgaben.</td>
+            </tr>
+          </tbody>
+        </table>
+        <p>
+          Daraus folgt auch die präzisere Formulierung des regulatorischen Bezugs: nicht
+          „Zemala erfüllt Art. 12 und 14“, sondern „Zemala ist darauf ausgelegt, bestimmte technische
+          Nachweis-, Protokollierungs- und Überwachungsanforderungen zu unterstützen“ — eine Aussage,
+          die überprüfbar ist.
+        </p>
+      </section>
+
+      <!-- ── EU AI ACT ──────────────────────────── -->
+      <section id="eu-ai-act" class="reveal">
+        <h2>EU AI Act — regulatorischer Bezug</h2>
+        <div class="warn-box">
+          <strong>Hinweis vor Veröffentlichung:</strong> Der folgende Zeitplan (inkl. AI-Omnibus-Änderungen)
+          basiert auf dem Stand der internen Recherche und ist eine externe, zeitabhängige
+          Rechtsbehauptung. Er sollte vor jeder Veröffentlichung gegen die aktuelle Fassung des AI Acts
+          und die zugehörigen Durchführungsrechtsakte geprüft werden, statt ungeprüft übernommen zu
+          werden.
+        </div>
+        <p>
+          Der AI Act ist risikobasiert: Die große Mehrheit der KI-Systeme fällt derzeit in die
+          Kategorie minimaler oder keiner Risiken. Für Hochrisiko-Systeme gelten deutlich strengere
+          Anforderungen. Nach internem, <strong>nicht verifiziertem</strong> Rechercheausgangsstand
+          (Stand: letzte interne Prüfung, ohne Abgleich mit dem aktuellen Amtsblatt) soll seit dem
+          27. Juli 2026 durch den AI Omnibus ein geänderter Zeitplan gelten. Diese Aussage — inklusive
+          aller folgenden Datumsangaben — ist als externe, zeitabhängige Rechtsbehauptung zu
+          behandeln, nicht als geprüfte Tatsache:
+        </p>
+        <div class="timeline">
+          <div class="tl-item">
+            <div class="tl-bar now"><div class="tl-dot"></div></div>
+            <div class="tl-label">2. Aug. 2026 <span class="badge badge-warn" style="margin-left:4px">unverifiziert</span></div>
+            <div class="tl-desc">Transparenzpflichten nach Art. 50 sollen in Kraft treten.</div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-bar future"></div>
+            <div class="tl-label">2. Dez. 2027 <span class="badge badge-warn" style="margin-left:4px">unverifiziert</span></div>
+            <div class="tl-desc">Hochrisiko-Regeln (u. a. Art. 12/14) sollen grundsätzlich beginnen.</div>
+          </div>
+        </div>
+        <p>
+          Die AI-Act-Aufsicht ist als Aufgabe des AI Office und nationaler
+          Marktüberwachungsbehörden vorgesehen. Für die Produktkommunikation bedeutet das: nicht
+          „Panik wegen August 2026“ verkaufen, sondern eine Infrastruktur für Unternehmen anbieten,
+          die schon jetzt KI einsetzen und ihre Nutzung schrittweise professionell beherrschbar
+          machen wollen.
+        </p>
+        <table class="std-table">
+          <thead><tr><th>AI-Act-Anforderung</th><th>Technische Entsprechung (Audit-Zelle)</th><th>Rest-Risiko / Grenze</th></tr></thead>
+          <tbody>
+            <tr>
+              <td class="td-art">Art. 12 · Protokollierung</td>
+              <td>Manipulationsnachweisbare Hash-Kette &amp; Event-Capturing (SHA-256)</td>
+              <td>Betrifft primär Hochrisiko-Systeme; inhaltliche Richtigkeit des Inputs bleibt Sache des Menschen; Löschung/Neuerzeugung der Ledger-Datei durch den Betreiber ist technisch nicht ausgeschlossen, aber nachweisbar erkennbar.</td>
+            </tr>
+            <tr>
+              <td class="td-art">Art. 14 · Menschliche Aufsicht</td>
+              <td>Lokale Kontroll- und Verifikationsschicht; interner Überwachbarkeitsindikator (HOI 1.00)</td>
+              <td>System ersetzt nicht die menschliche Entscheidung, unterstützt sie nur; der Indikator ist keine regulatorische Kennzahl.</td>
+            </tr>
+            <tr>
+              <td class="td-art">Art. 50 · Transparenzpflichten</td>
+              <td>Lokale Integritätsanker, dokumentierte Interaktionshistorie</td>
+              <td>Kennzeichnungspflicht gegenüber Endnutzern bleibt organisatorisch.</td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="warn-box">
+          <strong>Wichtiger Hinweis aus der bisherigen Arbeit:</strong> Gegenüber Kunden und Partnern
+          wird ausdrücklich <em>nicht</em> behauptet, „der EU AI Act zwinge KMU jetzt dazu“. Die
+          Aussage lautet stattdessen: Die Nutzung von KI wird zunehmend professionell geregelt;
+          Unternehmen brauchen je nach Einsatzfall unterschiedliche Formen von Transparenz,
+          Dokumentation, Kontrolle und Nachweisbarkeit — Zemala wird darauf geprüft, ob es dafür eine
+          einfache technische Infrastruktur bereitstellen kann.
+        </div>
+      </section>
+
+      <!-- ── WETTBEWERB ─────────────────────────── -->
+      <section id="wettbewerb" class="reveal">
+        <h2>Wettbewerbsumfeld</h2>
+        <p>
+          Die eigene Lösung wird bewusst ehrlich gegen bestehende Marktkategorien gestellt:
+        </p>
+        <div class="acc-list">
+          <div class="acc-item">
+            <button class="acc-btn" onclick="toggleAcc(this)">
+              <span>Enterprise Governance (z. B. Microsoft Purview)</span>
+              <span class="icon">▼</span>
+            </button>
+            <div class="acc-body">
+              <p>Kann AI-Interaktionen auditieren und entsprechende Aktivitäten in der jeweiligen
+              Herstellerumgebung erfassen. Für bestimmte nicht-herstellereigene KI-Anwendungen
+              existieren ebenfalls Auditmöglichkeiten, allerdings mit zusätzlichen Kostenmodellen —
+              und ökosystemgebunden.</p>
+            </div>
+          </div>
+          <div class="acc-item">
+            <button class="acc-btn" onclick="toggleAcc(this)">
+              <span>SIEM / Security / Observability (z. B. Splunk)</span>
+              <span class="icon">▼</span>
+            </button>
+            <div class="acc-body">
+              <p>Extrem leistungsfähig, lösen aber nicht zwingend das Problem eines kleinen
+              Unternehmens, das morgen eine überschaubare, lokale KI-Audit-Zelle installieren möchte.</p>
+            </div>
+          </div>
+          <div class="acc-item">
+            <button class="acc-btn" onclick="toggleAcc(this)">
+              <span>Herstellerinterne Logs</span>
+              <span class="icon">▼</span>
+            </button>
+            <div class="acc-body">
+              <p>Viele KI-Plattformen besitzen bereits eigene Aktivitäts- oder Auditfunktionen. Die
+              Audit-Zelle darf sich deshalb nicht allein über „Logging“ positionieren — der
+              eigentliche Unterschied liegt in einer herstellerunabhängigen, lokal kontrollierten
+              Nachweis- und Integritätsschicht, die über einen heterogenen KI-Fuhrpark (heute
+              ChatGPT, morgen Gemini, übermorgen Copilot) hinweg funktioniert.</p>
+            </div>
+          </div>
+        </div>
+        <p>
+          Die daraus abgeleitete Marktlücken-Hypothese: Zwischen einfachen Herstellerlogs auf der
+          einen und komplexen Enterprise-Governance-/Security-Plattformen auf der anderen Seite
+          könnte ein Markt für eine kleine, lokale, herstellerunabhängige KI-Kontrollzelle
+          existieren. Diese Hypothese ist ausdrücklich noch nicht bewiesen und muss getestet werden.
+        </p>
+      </section>
+
+      <!-- ── KENNZAHLEN ─────────────────────────── -->
+      <section id="kennzahlen" class="reveal">
+        <h2>Technische Kennzahlen</h2>
+        <p>
+          Die Systemleistung wird über mathematisch belegbare Kennzahlen sichtbar gemacht statt über
+          qualitative Aussagen:
+        </p>
+        <div class="metric-grid">
+          <div class="metric-card">
+            <div class="metric-amount">Hurst-Exponent (interner Referenzwert ≥ 0,95)</div>
+            <div class="metric-desc">Intern definierter Stabilitätsindikator; Schwellenwert und Aussagekraft werden empirisch validiert. Der Hurst-Exponent allein klassifiziert weder Modell-Drift noch chaotische Zustände zuverlässig — er ist kein etabliertes Diagnosekriterium dafür.</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-amount">Lokale Inferenzzeit ≈ 15 s</div>
+            <div class="metric-desc">Benchmark für die Effizienz der lokalen Verarbeitung auf Snapdragon 888 ohne Cloud-Latenz.</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-amount">Interner Überwachbarkeitsindikator (HOI 1.00)</div>
+            <div class="metric-desc">Eigendefiniertes, internes Metriken-Set zur Einschätzung der menschlichen Überwachbarkeit eines Prozesses; ausdrücklich keine gesetzliche Compliance-Kennzahl und kein Ersatz für eine rechtliche Bewertung.</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-amount">SHA-256 Hash-Kette</div>
+            <div class="metric-desc">Zeigt nachträgliche Veränderungen an gespeicherten Ledger-Einträgen an (manipulationsnachweisbar). Kein Schutz gegen Löschung oder Neuerzeugung der gesamten Ledger-Datei durch den lokalen Betreiber selbst.</div>
+          </div>
+        </div>
+        <p>
+          Wichtig zur Einordnung: Ein SHA-256-Hash beweist die Integrität eines bestimmten
+          gespeicherten Datenzustands unter definierten Annahmen — er beweist nicht, dass die
+          zugrunde liegende KI-Entscheidung inhaltlich richtig, vollständig oder authentisch war.
+        </p>
+      </section>
+
+      <!-- ── ABGRENZUNG ─────────────────────────── -->
+      <section id="abgrenzung" class="reveal">
+        <h2>Abgrenzung — Status „SPÄTER“ (nicht Bestandteil v0.1)</h2>
+        <p>
+          Um die Marktfähigkeit als fokussiertes Produkt zu sichern, wird eine harte Trennlinie
+          zwischen dem aktuellen Produktkern und allem anderen gezogen. „SPÄTER“ bedeutet dabei nicht
+          „verworfen“, sondern: bleibt im Inventar, bis ein konkreter Nutzen für Produkt, Kunde oder
+          Nachweis entsteht.
+        </p>
+        <table class="std-table">
+          <thead><tr><th>Kategorie</th><th>Elemente</th><th>Status</th></tr></thead>
+          <tbody>
+            <tr><td class="td-art">Produktkern</td><td>Audit-Zelle, lokaler Ledger, Integritäts-Check</td><td><span class="badge badge-ok">Fokus (Jetzt)</span></td></tr>
+            <tr><td class="td-art">Forschung</td><td>Semantic Compression, Logic Seeds, Zustand-Rekonstruktion</td><td><span class="badge badge-warn">Internes Modul</span></td></tr>
+            <tr><td class="td-art">Anwendungen</td><td>Gaming, Seniorenarbeit, Jugendprojekte, Bildung</td><td><span class="badge badge-req">Später (Inventar)</span></td></tr>
+            <tr><td class="td-art">Vision</td><td>Gesamte Zemala-Infrastruktur, AGI-Konzepte</td><td><span class="badge badge-req">Langfristige Architektur</span></td></tr>
+          </tbody>
+        </table>
+        <p>Konkret ausdrücklich <strong>nicht</strong> Bestandteil der Audit-Zelle v0.1:</p>
+        <ul>
+          <li>AGI (Artificial General Intelligence)</li>
+          <li>Pauschale Haftungsfreistellung</li>
+          <li>Allgemeine EU-AI-Act-Compliance-Garantie</li>
+          <li>Semantic Compression als Verkaufsversprechen</li>
+          <li>Die komplette Zemala-Infrastruktur</li>
+          <li>Branchenanwendungen: Gaming, Senioren-Pflege, Jugendhilfe, Bildungsprojekte</li>
+          <li>Reallabor als eigenständiges Geschäftsmodell</li>
+        </ul>
+      </section>
+
+      <!-- ── GESCHÄFTSMODELL ────────────────────── -->
+      <section id="geschaeftsmodell" class="reveal">
+        <h2>Geschäftsmodell &amp; Preise</h2>
+        <p>
+          Auch die Preisgestaltung wird zunächst als Hypothese behandelt und über drei Modelle
+          getestet — nicht sofort über ein Jahresabo, da der Kunde zuerst verstehen muss, was die
+          Lösung ihm bringt:
+        </p>
+        <div class="metric-grid">
+          <div class="metric-card">
+            <div class="metric-amount">Modell A — Einmalige Installation</div>
+            <div class="metric-desc">Installation, Einrichtung und Dokumentation als Fixpreis-Setup.</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-amount">Modell B — Jährliche Audit-Zelle</div>
+            <div class="metric-desc">Software + Updates + Support, kalkuliert 500 € – 2.000 € pro Jahr und Instanz.</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-amount">Modell C — Pilotprojekt</div>
+            <div class="metric-desc">30 Tage Testbetrieb für einen definierten Prozess, inklusive abschließendem Auditbericht.</div>
+          </div>
+        </div>
+        <p>
+          Der Pilotansatz gilt für die erste Markterprobung als voraussichtlich sinnvoller als ein
+          sofortiger Jahresabschluss, weil beide Seiten — Kunde und Anbieter — zunächst lernen
+          müssen, was tatsächlich gebraucht wird.
+        </p>
+      </section>
+
+      <!-- ── MARKTVALIDIERUNG ───────────────────── -->
+      <section id="validierung" class="reveal">
+        <h2>Marktvalidierung — Arbeitsstand zu den sechs Punkten</h2>
+        <p>
+          Die sechs Punkte aus der Rückmeldung von Neumann werden hier nicht erneut erklärt, sondern
+          als konkreter Arbeitsstand fortgeführt:
+        </p>
+        <div class="acc-list">
+          <div class="acc-item">
+            <button class="acc-btn" onclick="toggleAcc(this)"><span>1. Konkretes Problem</span><span class="icon">▼</span></button>
+            <div class="acc-body">
+              <p>Unternehmen setzen zunehmend unterschiedliche KI-Systeme in realen Arbeitsprozessen
+              ein. Das Problem ist weniger die Verfügbarkeit von KI als die fehlende durchgängige
+              Nachvollziehbarkeit eines konkreten Vorgangs. Bei einem späteren Audit muss
+              nachvollziehbar sein: welcher Vorgang ausgelöst wurde, wann er stattfand, welches
+              System bzw. Modell beteiligt war, welches Ergebnis entstand, welche technischen
+              Ereignisse dazugehörten, und ob der gespeicherte Nachweis nachträglich verändert
+              wurde. Zemala soll dafür eine zusätzliche technische Nachweisschicht bereitstellen.</p>
+            </div>
+          </div>
+          <div class="acc-item">
+            <button class="acc-btn" onclick="toggleAcc(this)"><span>2. Zahlender Kunde</span><span class="icon">▼</span></button>
+            <div class="acc-body">
+              <p>Erste Zielgruppenhypothese: KMU, die KI bereits in betrieblichen Prozessen einsetzen
+              und dafür eine einfache, nachvollziehbare technische Kontroll- und
+              Protokollierungslösung benötigen. Der konkrete Käufer muss noch validiert werden —
+              insbesondere die Unterscheidung zwischen Nutzer, Prozessverantwortlichem, technischem
+              Betreiber und Budgetentscheider. Damit wird die zu breite Aussage „KMU brauchen
+              KI-Compliance“ vermieden.</p>
+            </div>
+          </div>
+          <div class="acc-item">
+            <button class="acc-btn" onclick="toggleAcc(this)"><span>3. Bestehende Lösungen</span><span class="icon">▼</span></button>
+            <div class="acc-body">
+              <p>Es gibt bereits Audit-, Logging-, Governance- und Observability-Lösungen sowie
+              herstellereigene Protokollierungsfunktionen. Zemala kann sich deshalb nicht über
+              „wir können KI-Aktivitäten protokollieren“ differenzieren. Zu prüfende
+              Differenzierung: eine lokal kontrollierbare, einfache und möglichst
+              herstellerunabhängige Integritäts- und Nachweisschicht für definierte KI-Prozesse. Ob
+              diese Lücke tatsächlich existiert und ob Kunden dafür bezahlen, ist Gegenstand der
+              Marktvalidierung.</p>
+            </div>
+          </div>
+          <div class="acc-item">
+            <button class="acc-btn" onclick="toggleAcc(this)"><span>4. Marktlücke</span><span class="icon">▼</span></button>
+            <div class="acc-body">
+              <p>Ausdrücklich noch keine Tatsache, sondern eine zu prüfende Hypothese: ein Bereich
+              zwischen einfachen Hersteller-Logs und umfangreichen
+              Enterprise-Governance-/Security-Plattformen. Die Validierung erfolgt über reale
+              Unternehmen, nicht über Annahmen — siehe Fragenkatalog unten.</p>
+            </div>
+          </div>
+          <div class="acc-item">
+            <button class="acc-btn" onclick="toggleAcc(this)"><span>5. Erste verkaufbare Version</span><span class="icon">▼</span></button>
+            <div class="acc-body">
+              <p><strong>Zemala Audit-Zelle v0.1:</strong> Ein definierter KI-Prozess wird technisch
+              erfasst und in eine prüfbare Evidenzkette überführt — Event → Normalisierung →
+              SHA-256 → Ledger → Audit (Details und Feldliste siehe Abschnitt „Der neunstufige
+              Prozessablauf“). Die Oberfläche muss zunächst keine komplexe Governance-Plattform
+              sein, sondern eine klare Antwort liefern: PASS (Integritätskette entspricht dem
+              erwarteten Zustand) oder FAIL (Integritätsabweichung festgestellt). Referenztest: Z0.</p>
+            </div>
+          </div>
+          <div class="acc-item">
+            <button class="acc-btn" onclick="toggleAcc(this)"><span>6. Geschäftsmodell</span><span class="icon">▼</span></button>
+            <div class="acc-body">
+              <p>Die bisherigen Preisvorstellungen von 500–2.000 € pro Instanz und Jahr werden
+              zunächst nicht als feststehender Preis behandelt. Zuerst muss der wirtschaftliche Wert
+              anhand eines realen Piloten ermittelt werden. Erster kommerzieller Schritt: Pilot →
+              definierter KI-Prozess → technische Installation → dokumentierter Audit-Nachweis →
+              Auswertung → Preisvalidierung. Erst danach werden Installationsmodell, Jahreslizenz,
+              Support und weitere Varianten festgelegt.</p>
+            </div>
+          </div>
+        </div>
+
+        <h3>Arbeitsstand-Übersicht</h3>
+        <table class="std-table">
+          <thead><tr><th>Ebene</th><th>Arbeitsstand</th></tr></thead>
+          <tbody>
+            <tr><td class="td-art">Produkt</td><td>Audit-Zelle</td></tr>
+            <tr><td class="td-art">Problem</td><td>Fehlende nachvollziehbare technische Evidenz bei definierten KI-Prozessen</td></tr>
+            <tr><td class="td-art">Kunde</td><td>Noch zu validierendes KMU-Segment</td></tr>
+            <tr><td class="td-art">Wettbewerb</td><td>Vorhanden (Enterprise Governance, SIEM, Herstellerlogs)</td></tr>
+            <tr><td class="td-art">Lücke</td><td>Noch zu validierende lokale/herstellerunabhängige Kontrollschicht</td></tr>
+            <tr><td class="td-art">MVP</td><td>Event → Hash → Ledger → Audit</td></tr>
+            <tr><td class="td-art">Geschäftsmodell</td><td>Zunächst Pilot, danach Preisvalidierung</td></tr>
+            <tr><td class="td-art">Nachweis</td><td>Z0 + reale Testfälle</td></tr>
+          </tbody>
+        </table>
+
+        <h3>Fragenkatalog für die 10-Unternehmen-Abfrage</h3>
+        <p>Statt direkt „Würden Sie Zemala kaufen?“ zu fragen, werden konkrete Ist-Zustandsfragen gestellt:</p>
+        <div class="check-label" id="checkLabel">0 von 7 Fragen im Gesprächsleitfaden markiert</div>
+        <div class="check-progress"><div class="check-fill" id="checkFill"></div></div>
+        <ul class="checklist" id="checkList">
+          <li onclick="toggleCheck(this)"><div class="cb">✓</div><div>Welche KI wird bereits eingesetzt?</div></li>
+          <li onclick="toggleCheck(this)"><div class="cb">✓</div><div>In welchen Geschäftsprozessen?</div></li>
+          <li onclick="toggleCheck(this)"><div class="cb">✓</div><div>Was wird heute protokolliert?</div></li>
+          <li onclick="toggleCheck(this)"><div class="cb">✓</div><div>Was kann später tatsächlich rekonstruiert werden?</div></li>
+          <li onclick="toggleCheck(this)"><div class="cb">✓</div><div>Welche bestehenden Werkzeuge werden verwendet?</div></li>
+          <li onclick="toggleCheck(this)"><div class="cb">✓</div><div>Was kosten diese?</div></li>
+          <li onclick="toggleCheck(this)"><div class="cb">✓</div><div>Wo entsteht ein konkreter Mehraufwand oder ein Nachweisproblem?</div></li>
+        </ul>
+
+        <h3>Zwei unabhängige Evidenzstränge</h3>
+        <p>
+          Der nächste sinnvolle Block ist nicht der weitere Ausbau des Businessplans, sondern eine
+          kleine, präzise Interview-/Recherche-Matrix für die ersten 10 Unternehmen — parallel dazu
+          läuft die Z0-Audit-Zelle als technischer Beweis. Damit entstehen zwei unabhängige
+          Evidenzstränge:
+        </p>
+        <div class="role-grid">
+          <div class="role-card">
+            <div class="role-label">Strang 1</div>
+            <div class="role-title">Markt</div>
+            <div class="role-desc">„Jemand hat dieses Problem und würde dafür bezahlen.“</div>
+          </div>
+          <div class="role-card">
+            <div class="role-label">Strang 2</div>
+            <div class="role-title">Technik</div>
+            <div class="role-desc">„Zemala kann diesen definierten Nachweis tatsächlich erzeugen und eine Integritätsabweichung erkennen.“</div>
+          </div>
+        </div>
+        <div class="info-box">
+          Erst wenn beide Stränge tragen, wird daraus der nächste Lego-Stein.
+        </div>
+      </section>
+
+    </div><!-- /content -->
+  </div><!-- /doc-layout -->
+</div><!-- /article-wrap -->
+
+<!-- ─── CONTACT ───────────────────────────────── -->
+<div id="kontakt">
+  <div id="contact-section">
+    <div class="contact-inner">
+      <div>
+        <h2 style="font-size:1.3rem;margin-bottom:1.2rem">Kontakt &amp; Erstgespräch</h2>
+        <div class="contact-card" style="margin-bottom:1rem">
+          <h3>Projektleitung</h3>
+          <div class="contact-row"><strong>Name</strong>Alexander Georg Rossa</div>
+          <div class="contact-row"><strong>Funktion</strong>Projektleitung &amp; System-Architektur · Mit Sorgfalt und Liebe e.K.</div>
+          <div class="contact-row"><strong>Standort</strong>Allee 18, 25554 Wilster, Schleswig-Holstein</div>
+        </div>
+        <div class="contact-card">
+          <h3>Beratungskontext</h3>
+          <div class="qual-item">Betriebswirtschaftliche Begleitung: Entwicklungsgesellschaft Westholstein mbH</div>
+          <div class="qual-item">Ansprechpartner: Jörg Peter Neumann</div>
+          <div class="qual-item">Strukturhilfe: Gründerplattform (gruenderplattform.de)</div>
+        </div>
+      </div>
+      <div>
+        <h2 style="font-size:1.3rem;margin-bottom:1.2rem">Anfrage stellen</h2>
+        <div class="form-row">
+          <div class="form-field"><label>Name *</label><input type="text" id="fName" placeholder="Ihr Name" required></div>
+          <div class="form-field"><label>Organisation</label><input type="text" id="fOrg" placeholder="Unternehmen / Behörde"></div>
+        </div>
+        <div class="form-field"><label>E-Mail *</label><input type="email" id="fEmail" placeholder="kontakt@organisation.de" required></div>
+        <div class="form-field">
+          <label>Anliegen</label>
+          <select id="fTopic">
+            <option value="">Bitte wählen…</option>
+            <option>KMU · Interesse an Pilotprojekt</option>
+            <option>Fachliche Rückfrage zur Audit-Zelle</option>
+            <option>Beratung / Businessplan-Kontext</option>
+            <option>Sonstiges</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label>Nachricht</label>
+          <textarea id="fMsg" placeholder="Beschreiben Sie kurz Ihr Anliegen…"></textarea>
+        </div>
+        <button class="form-submit" onclick="submitForm(this)">Anfrage per E-Mail vorbereiten</button>
+        <p class="form-note">Öffnet Ihr Standard-E-Mail-Programm mit den eingegebenen Angaben. Dieses Formular versendet selbst keine Daten und speichert nichts serverseitig — es ist ein reiner Vorlagen-Generator für Ihre eigene E-Mail.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ─── FOOTER ───────────────────────────────── -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand">Zemala <span>· Mit Sorgfalt und Liebe e.K. · Reallabor Allee 18 · 25554 Wilster</span></div>
+    </div>
+    <div class="footer-sig">ZEMALA AUDIT-ZELLE // PRODUKTKONZEPT V0.1</div>
+  </div>
+</footer>
+
+<script>
+/* Accordion */
+function toggleAcc(btn){
+  const body=btn.nextElementSibling;
+  const isOpen=body.classList.contains('open');
+  btn.classList.toggle('open',!isOpen);
+  body.classList.toggle('open',!isOpen);
+}
+
+/* Checklist */
+function toggleCheck(li){
+  li.classList.toggle('checked');
+  updateCheckProgress();
+}
+function updateCheckProgress(){
+  const items=document.querySelectorAll('#checkList li');
+  const done=document.querySelectorAll('#checkList li.checked').length;
+  const total=items.length;
+  const pct=Math.round(done/total*100);
+  document.getElementById('checkFill').style.width=pct+'%';
+  document.getElementById('checkLabel').textContent=done+' von '+total+' Fragen im Gesprächsleitfaden markiert';
+}
+
+/* TOC active state */
+const sections=document.querySelectorAll('.content section[id]');
+const tocLinks=document.querySelectorAll('.toc a');
+const obs=new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){
+      tocLinks.forEach(l=>l.classList.remove('active'));
+      const active=document.querySelector('.toc a[href="#'+e.target.id+'"]');
+      if(active)active.classList.add('active');
+    }
+  });
+},{threshold:0.3});
+sections.forEach(s=>obs.observe(s));
+
+/* Reveal */
+const revObs=new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('vis')});
+},{threshold:0.08});
+document.querySelectorAll('.reveal').forEach(el=>revObs.observe(el));
+
+/* Form — erzeugt einen mailto-Link aus den eingegebenen Feldern.
+   Es findet keine serverseitige Verarbeitung statt; das Öffnen des
+   Mail-Programms übernimmt der Browser des Nutzers. */
+function submitForm(btn){
+  const nameEl=document.getElementById('fName');
+  const emailEl=document.getElementById('fEmail');
+  if(!nameEl.checkValidity()||!emailEl.checkValidity()){
+    nameEl.reportValidity();
+    emailEl.reportValidity();
+    return;
+  }
+  const name=nameEl.value;
+  const org=document.getElementById('fOrg').value||'(keine Organisation angegeben)';
+  const email=emailEl.value;
+  const topic=document.getElementById('fTopic').value||'(kein Anliegen ausgewählt)';
+  const msg=document.getElementById('fMsg').value||'';
+  const subject=encodeURIComponent('Anfrage Zemala Audit-Zelle: '+topic);
+  const body=encodeURIComponent(
+    'Name: '+name+'\n'+
+    'Organisation: '+org+'\n'+
+    'E-Mail: '+email+'\n'+
+    'Anliegen: '+topic+'\n\n'+
+    'Nachricht:\n'+msg
+  );
+  const contactAddress='rossa-alex@web.de';
+  window.location.href='mailto:'+contactAddress+'?subject='+subject+'&body='+body;
+  btn.textContent='✓ E-Mail-Programm geöffnet — bitte dort senden';
+}
+</script>
+</body>
+</html>

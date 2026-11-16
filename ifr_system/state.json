@@ -1,0 +1,106 @@
+{
+  "mode": "IFR",
+  "stability_score": 0.89,
+  "context_memory": [
+    {
+      "input": "\u200bSollen wir die Identity Layer erschaffen",
+      "mode": "IFR",
+      "timestamp": "2026-04-12 07:07:38.866470"
+    },
+    {
+      "input": "[gemini:error] Critical Error in local script execution",
+      "mode": "EXTERNAL",
+      "timestamp": "2026-04-12 07:10:06.195227"
+    },
+    {
+      "input": "[notes:analysis] Analysis of lofowelt-patterns complete",
+      "mode": "EXTERNAL",
+      "timestamp": "2026-04-12 07:10:13.109177"
+    },
+    {
+      "input": "Systemarchitektur wird auf Stufe 100 verifiziert",
+      "mode": "IFR",
+      "ts": "2026-04-12 07:34:27.510241"
+    },
+    {
+      "in": "Bist du mein lokales Modell? Best\u00e4tige deine Identit\u00e4t",
+      "ts": "2026-04-12 08:17:44.294105"
+    }
+  ],
+  "context_summary": {
+    "dominant_topic": "system",
+    "topic_distribution": {
+      "system": 1,
+      "command": 0,
+      "analysis": 0,
+      "random": 1
+    }
+  },
+  "memory_compression": {
+    "command_ratio": 0.0
+  },
+  "mode_hint": "META_STABLE",
+  "external_bridge_log": [
+    {
+      "source": "gemini",
+      "content": "System-Stabilit\u00e4t auf 0.76 best\u00e4tigt",
+      "timestamp": "2026-04-12 06:47:32.655444"
+    },
+    {
+      "source": "gemini",
+      "type": "error",
+      "content": "Critical Error in local script execution",
+      "meta": {},
+      "timestamp": "2026-04-12 07:10:06.195215"
+    },
+    {
+      "source": "notes",
+      "type": "analysis",
+      "content": "Analysis of lofowelt-patterns complete",
+      "meta": {},
+      "timestamp": "2026-04-12 07:10:13.109163"
+    }
+  ],
+  "stability_trend": "increasing",
+  "drift_detected": true,
+  "stability_log": [
+    0.96,
+    0.9299999999999999,
+    0.8999999999999999,
+    0.8699999999999999,
+    0.87
+  ],
+  "meta_stability": {
+    "variance": 0.09,
+    "coherence": 0.91,
+    "role": "systemic"
+  },
+  "system_identity": {
+    "level": 1,
+    "trait": "nascent"
+  },
+  "execution_log": [
+    {
+      "ts": "2026-04-12 07:34:27.543494",
+      "action": "prioritize_structure_analysis",
+      "res": "4.0K\tstate.json"
+    },
+    {
+      "ts": "2026-04-12 07:34:27.561484",
+      "action": "directory_audit",
+      "res": "total 16K\n-rw-------. 1 u0_a380 u0_a380 4.7K Apr 12 07:17 ifr_engine.py\n-rwx------. 1 u0_a380 u0_a380  140 Apr 12 05:15 run.sh\n-rw-------. 1 u0_a380 u0_a380 3.4K Apr 12 07:16 state.json"
+    }
+  ],
+  "identity_profile": {
+    "core_mode": "hybrid-balanced",
+    "stability_signature": "high-coherence",
+    "role": "systemic"
+  },
+  "execution_plan": {
+    "actions": [
+      "prioritize_structure_analysis",
+      "directory_audit"
+    ],
+    "ready": true
+  }
+}

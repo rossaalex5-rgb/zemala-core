@@ -1,0 +1,4 @@
+{"status": "genesis_block_v28_cyber_net", "takt": 3.47, "timestamp": 1785955182.693429}
+{"takt": 3.47, "takt_nummer": 1, "akku_prozent": 74.0, "akku_temperatur": 34.1, "marie_signal": "Aktiv", "payload": "Cyber-Net V28. Marie: Aktiv | Akku: 74.0% (34.1\u00b0C)", "sha256": "46c8de73a3951b58dac4f486e0e11510f32cdeb345a5fd04c7de678152fa4104", "timestamp": 1785955183.5548172}
+{"takt": 3.47, "takt_nummer": 2, "akku_prozent": 73.0, "akku_temperatur": 34.4, "marie_signal": "Aktiv", "payload": "Cyber-Net V28. Marie: Aktiv | Akku: 73.0% (34.4\u00b0C)", "sha256": "d7cfa322854c1ec1617bed0f9d4fe19d0170fbbb76373d3be8d8d5f3dfafbe19", "timestamp": 1785955192.8643517}
+{"takt": 3.47, "takt_nummer": 3, "akku_prozent": 73.0, "akku_temperatur": 34.4, "marie_signal": "Aktiv", "payload": "Cyber-Net V28. Marie: Aktiv | Akku: 73.0% (34.4\u00b0C)", "sha256": "265a97807b55dbc7f9130758b48f1dd1b564711b15acd43ce2828d7427b48572", "timestamp": 1785955202.2232864}

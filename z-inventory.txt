@@ -1,0 +1,1260 @@
+/sdcard/Download/Anhang_x5f_1_x5f_Wirtschaftliche_x5f_Basis_x5f_FINAL_x5f_Neumann.pdf
+/sdcard/Download/Das_ZEMALA-Gitter_zur_Systemhygiene.png
+/sdcard/Download/Der_Zemala_Gold_10-Sekunden-Beweis.png
+/sdcard/Download/Die_Zemala-Zwinge__Technischer_Haftungsschutz.png
+/sdcard/Download/Dockerfile-zemala-v1.txt
+/sdcard/Download/Kooperationsvertrag_ZEMALA_V2 (1).pdf
+/sdcard/Download/Kooperationsvertrag_ZEMALA_V3.pdf
+/sdcard/Download/Meta AI/Andockblatt_v0.4_g2_Zemala.pdf
+/sdcard/Download/Meta AI/Anhang_x5f_1_x5f_Wirtschaftliche_x5f_Basis_x5f_FINAL_x5f_Neumann.pdf
+/sdcard/Download/Meta AI/MARIE_ZEMALA_MASTER_V167_Geburtsanzeige_web_artifact_2_ddd1480019a8.html
+/sdcard/Download/Meta AI/ZEMALA_x5f_Businessplan_x5f_Extern_x5f_Neumann (1).html
+/sdcard/Download/Meta AI/ZEMALA_x5f_Businessplan_x5f_Extern_x5f_Neumann (2).html
+/sdcard/Download/Meta AI/ZEMALA_x5f_Businessplan_x5f_Extern_x5f_Neumann.html
+/sdcard/Download/Meta AI/ZEMALA_x5f_Businessplan_x5f_egw_x5f_Neumann.html
+/sdcard/Download/Meta AI/ZEMALA_x5f_Kooperationsvertrag_x5f_4_x5f_1_x5f_Jannik_x5f_only.html
+/sdcard/Download/Meta AI/ZEMALA_x5f_Lean_x5f_Erweiterung_x5f_100IP.html
+/sdcard/Download/Meta AI/ZEMALA_x5f_Sauberes_x5f_Partnermodell_x5f_100_x5f_IP.html
+/sdcard/Download/Meta AI/Zemala_Anruf-Liste_SH (1).html
+/sdcard/Download/Meta AI/Zemala_Anruf-Liste_SH.html
+/sdcard/Download/Meta AI/Zemala_x5f_Audit_x5f_Zelle_x5f_FINAL_x5f_Neumann_x5f_V3.html
+/sdcard/Download/Meta AI/Zemala_x5f_Audit_x5f_Zelle_x5f_Produkt_x5f_mit_x5f_Wirtschaft_x5f_V1.html
+/sdcard/Download/Meta AI/andockblatt_biophotonik_zemala_g2.html
+/sdcard/Download/Meta AI/vergleichsmatrix-v2-konsolidiert-auditfaehig.html
+/sdcard/Download/Meta AI/vergleichsmatrix-wohnungslosenhilfe.html
+/sdcard/Download/Meta AI/zemala-hello-vergleich.html
+/sdcard/Download/Meta AI/zemala-impact-spiegel.html
+/sdcard/Download/Meta AI/zemala-verlag-komplett.zip.html
+/sdcard/Download/Meta AI/zemala-visitor-ledger-live.html
+/sdcard/Download/Meta AI/zemala_dorf_explorer_visuelle.html
+/sdcard/Download/Meta AI/zemala_newsletter_v2_ihk_web_artifact_1_078e3b6a7ee7.html
+/sdcard/Download/Meta AI/zemala_x5f_high_x5f_impact_x5f_use.html
+/sdcard/Download/Rekonstruktion_der_KI-Systemarchitektur.png
+/sdcard/Download/ZEMALA Pilot-SOP v1.0 — Audit-Zelle v0.PDF
+/sdcard/Download/ZEMALA_Core__Unbestechliche_Edge-Architektur.png
+/sdcard/Download/ZEMALA_Expose_V3_navelrobotics.txt
+/sdcard/Download/ZEMALA_Expose_navelrobotics.html
+/sdcard/Download/ZEMALA__Die_Ordnung_der_Gültigkeit.png
+/sdcard/Download/ZEMALA_x5f_Businessplan_x5f_Extern_x5f_Neumann (1).html
+/sdcard/Download/ZEMALA_x5f_Businessplan_x5f_egw_x5f_Neumann.html
+/sdcard/Download/ZEMALA_x5f_Kooperationsvertrag_x5f_4_x5f_1_x5f_Jannik_x5f_only.html
+/sdcard/Download/ZEMALA_x5f_Sauberes_x5f_Partnermodell_x5f_100_x5f_IP.html
+/sdcard/Download/Zemala 2 dataport.html
+/sdcard/Download/Zemala Audit Zelle.pdf
+/sdcard/Download/Zemala Audit-Zelle v0(1)-1.PDF
+/sdcard/Download/Zemala Audit-Zelle v0(1).PDF
+/sdcard/Download/Zemala Audit-Zelle v0.PDF
+/sdcard/Download/Zemala_Audit_Zelle_v01_260816_142617.pdf
+/sdcard/Download/Zemala_Core/proof_of_us.html
+/sdcard/Download/Zemala_Core_Update_Stufe_100.png
+/sdcard/Download/Zemala_Gold_Compliance_Dossier.pdf
+/sdcard/Download/Zemala_Gold_Institutional_AI_Standard.pdf
+/sdcard/Download/Zemala_Gold_Local-First_Architektur.png
+/sdcard/Download/Zemala_Gold_V2.1_Architektur-Übersicht.png
+/sdcard/Download/Zemala_Sync/proof_of_us.html
+/sdcard/Download/Zemala_go/zemala-deploy/zemala-deploy/4index.html
+/sdcard/Download/Zemala_go/zemala-deploy/zemala-deploy/manifesto_v2-1.json
+/sdcard/Download/Zemala_go/zemala-index24.html
+/sdcard/Download/Zemala_one/3index.html
+/sdcard/Download/Zemala_one/icon-192.png
+/sdcard/Download/Zemala_one/icon-512.png
+/sdcard/Download/Zemala_one/manifest.json
+/sdcard/Download/Zemala_x5f_Audit_x5f_Zelle_x5f_FINAL_x5f_Neumann_x5f_V3.html
+/sdcard/Download/Zemala_x5f_Audit_x5f_Zelle_x5f_Produkt_x5f_mit_x5f_Wirtschaft_x5f_V1.html
+/sdcard/Download/dockerignore-zemala.txt
+/sdcard/Download/vergleichsmatrix-v2-konsolidiert-auditfaehig.html
+/sdcard/Download/zemala-compliance-audit.html
+/sdcard/Download/zemala-hello-vergleich.html
+/sdcard/Download/zemala-impact-spiegel.html
+/sdcard/Download/zemala-index24.html
+/sdcard/Download/zemala-ledger-seal (1).json
+/sdcard/Download/zemala-ledger-seal.json
+/sdcard/Download/zemala-ledger.jsonl.txt
+/sdcard/Download/zemala-monitor.html
+/sdcard/Download/zemala-pilot-sop.pdf
+/sdcard/Download/zemala-verlag-komplett.zip.html
+/sdcard/Download/zemala-visitor-ledger-live.html
+/sdcard/Download/zemala-youth.html
+/sdcard/Download/zemala_architektur_260606_134759.pdf
+/sdcard/Download/zemala_audit_2026-05-05 (1).jsonl
+/sdcard/Download/zemala_audit_2026-05-05 (2).jsonl
+/sdcard/Download/zemala_audit_2026-05-05 (3).jsonl
+/sdcard/Download/zemala_audit_2026-05-05 (4).jsonl
+/sdcard/Download/zemala_audit_2026-05-05 (5).jsonl
+/sdcard/Download/zemala_audit_2026-05-05 (6).jsonl
+/sdcard/Download/zemala_audit_2026-05-05 (7).jsonl
+/sdcard/Download/zemala_audit_2026-05-05.jsonl
+/sdcard/Download/zemala_audit_demo.html
+/sdcard/Download/zemala_audit_log.csv
+/sdcard/Download/zemala_audit_zelle.html
+/sdcard/Download/zemala_elevator_pitch (1).html
+/sdcard/Download/zemala_elevator_pitch.html
+/sdcard/Download/zemala_event_log_1777973413594.jsonl.json
+/sdcard/Download/zemala_event_log_1777976527815.jsonl.json
+/sdcard/Download/zemala_event_log_1777988258268.jsonl.json
+/sdcard/Download/zemala_event_log_1777990054902.jsonl.json
+/sdcard/Download/zemala_event_log_1777995547899.jsonl.json
+/sdcard/Download/zemala_final.html
+/sdcard/Download/zemala_hygma_paket_radecke.html
+/sdcard/Download/zemala_landingpage.html
+/sdcard/Download/zemala_landingpage_v2.html
+/sdcard/Download/zemala_nordlicht_paket_dr_urch.html
+/sdcard/Download/zemala_ratgeber_ihk (1).pdf
+/sdcard/Download/zemala_ratgeber_ihk.html
+/sdcard/Download/zemala_x5f_high_x5f_impact_x5f_use.html
+/sdcard/Zemala/275 seiten.txt
+/sdcard/Zemala/Impuls.txt
+/sdcard/Zemala/Screenshot_20260225_024734_Settings.jpg
+/sdcard/Zemala/Screenshot_20260225_025430_Chrome.jpg
+/sdcard/Zemala/Screenshot_20260225_025559_Chrome.jpg
+/sdcard/Zemala/Screenshot_20260225_025810_Chrome.jpg
+/sdcard/Zemala/Screenshot_20260225_025906_Chrome.jpg
+/sdcard/Zemala/Screenshot_20260225_141631_ChatGPT.jpg
+/sdcard/Zemala/Screenshot_20260225_142235_Accessibility.jpg
+/sdcard/Zemala/Screenshot_20260225_142514_Accessibility.jpg
+/sdcard/Zemala/Screenshot_20260225_142559_Accessibility.jpg
+/sdcard/Zemala/Screenshot_20260225_143518_Google.jpg
+/sdcard/Zemala/Screenshot_20260225_143641_Settings Suggestions.jpg
+/sdcard/Zemala/Screenshot_20260225_143748_Google.jpg
+/sdcard/Zemala/Screenshot_20260225_173748_Samsung account.jpg
+/sdcard/Zemala/Screenshot_20260225_185717_Settings.jpg
+/sdcard/Zemala/Screenshot_20260226_110025_Google.jpg
+/sdcard/Zemala/Screenshot_20260226_121208_Settings.jpg
+/sdcard/Zemala/Screenshot_20260226_121323_Settings.jpg
+/sdcard/Zemala/Screenshot_20260226_155723_WhatsAppBusiness.jpg
+/sdcard/Zemala/Screenshot_20260226_180940_WhatsAppBusiness.jpg
+/sdcard/Zemala/Screenshot_20260226_214636_Settings Suggestions.jpg
+/sdcard/Zemala/Screenshot_20260226_214716_Settings.jpg
+/sdcard/Zemala/Screenshot_20260226_214741_Personal data intelligence.jpg
+/sdcard/Zemala/Screenshot_20260226_214758_Permission controller.jpg
+/sdcard/Zemala/Screenshot_20260226_214821_Android System Intelligence.jpg
+/sdcard/Zemala/Screenshot_20260226_214853_Google Play services.jpg
+/sdcard/Zemala/Screenshot_20260226_214917_Google Play services.jpg
+/sdcard/Zemala/Screenshot_20260226_214952_Permission usage.jpg
+/sdcard/Zemala/Screenshot_20260226_215005_Customisation Service.jpg
+/sdcard/Zemala/Screenshot_20260226_215124_Permission controller.jpg
+/sdcard/Zemala/Screenshot_20260226_215156_My Files.jpg
+/sdcard/Zemala/Screenshot_20260226_232841_Settings.jpg
+/sdcard/Zemala/Screenshot_20260226_232919_Settings.jpg
+/sdcard/Zemala/Screenshot_20260226_232934_Settings.jpg
+/sdcard/Zemala/Screenshot_20260226_232946_Settings.jpg
+/sdcard/Zemala/Screenshot_20260226_232959_Settings.jpg
+/sdcard/Zemala/Screenshot_20260226_233014_Settings.jpg
+/sdcard/Zemala/Screenshot_20260226_233024_Settings.jpg
+/sdcard/Zemala/Screenshot_20260226_233101_Settings.jpg
+/sdcard/Zemala/Screenshot_20260226_233127_Permission controller.jpg
+/sdcard/Zemala/Screenshot_20260227_003339_Gallery.jpg
+/sdcard/Zemala/Screenshot_20260227_003517_Gallery.jpg
+/sdcard/Zemala/Screenshot_20260227_003541_Gallery.jpg
+/sdcard/Zemala/Screenshot_20260227_003547_Gallery.jpg
+/sdcard/Zemala/Screenshot_20260227_003614_Gallery.jpg
+/sdcard/Zemala/Screenshot_20260227_003634_Gallery.jpg
+/sdcard/Zemala/Screenshot_20260227_003653_Gallery.jpg
+/sdcard/Zemala/Screenshot_20260227_003711_Gallery.jpg
+/sdcard/Zemala/Screenshot_20260227_003809_Gallery.jpg
+/sdcard/Zemala/Screenshot_20260227_004027_Gallery.jpg
+/sdcard/Zemala/Screenshot_20260227_192212_Chrome.jpg
+/sdcard/Zemala/Screenshot_20260227_192249_Google.jpg
+/sdcard/Zemala/Screenshot_20260227_192628_Chrome.jpg
+/sdcard/Zemala/Screenshot_20260227_193022_Chrome.jpg
+/sdcard/Zemala/Screenshot_20260227_193106_Chrome.jpg
+/sdcard/Zemala/Screenshot_20260227_193211_Chrome.jpg
+/sdcard/Zemala/Screenshot_20260227_193405_Chrome.jpg
+/sdcard/Zemala/Screenshot_20260227_193625_Chrome.jpg
+/sdcard/Zemala/Screenshot_20260227_193700_Chrome.jpg
+/sdcard/Zemala/Screenshot_20260227_194734_Google Cloud.jpg
+/sdcard/Zemala/Screenshot_20260227_195127_Google Cloud.jpg
+/sdcard/Zemala/Screenshot_20260227_201226_YT Studio.jpg
+/sdcard/Zemala/Screenshot_20260227_201355_YT Studio.jpg
+/sdcard/Zemala/Screenshot_20260227_211307_Chrome.jpg
+/sdcard/Zemala/Screenshot_20260227_211443_Chrome.jpg
+/sdcard/Zemala/Screenshot_20260227_211538_Termux.jpg
+/sdcard/Zemala/Screenshot_20260227_211553_Android System.jpg
+/sdcard/Zemala/Screenshot_20260227_214503_Termux.jpg
+/sdcard/Zemala/Screenshot_20260227_215112_Termux.jpg
+/sdcard/Zemala/Screenshot_20260227_215335_Termux.jpg
+/sdcard/Zemala/Screenshot_20260227_215426_Termux.jpg
+/sdcard/Zemala/Screenshot_20260227_222002_Termux.jpg
+/sdcard/Zemala/Screenshot_20260227_222332_Termux.jpg
+/sdcard/Zemala/Screenshot_20260227_222337_Termux.jpg
+/sdcard/Zemala/Screenshot_20260227_222410_Termux.jpg
+/sdcard/Zemala/Screenshot_20260227_222554_Termux.jpg
+/sdcard/Zemala/Screenshot_20260227_222709_Termux.jpg
+/sdcard/Zemala/Screenshot_20260227_222958_Termux.jpg
+/sdcard/Zemala/Screenshot_20260227_223005_Termux.jpg
+/sdcard/Zemala/Screenshot_20260227_223318_Termux.jpg
+/sdcard/Zemala/Screenshot_20260227_223630_Termux.jpg
+/sdcard/Zemala/Screenshot_20260227_223714_Termux.jpg
+/sdcard/Zemala/Screenshot_20260227_223934_Termux.jpg
+/sdcard/Zemala/Screenshot_20260227_224050_Gallery.jpg
+/sdcard/Zemala/Screenshot_20260227_224250_Termux.jpg
+/sdcard/Zemala/Screenshot_20260227_224511_Settings.jpg
+/sdcard/Zemala/Screenshot_20260227_224527_Settings.jpg
+/sdcard/Zemala/Screenshot_20260227_224554_Settings.jpg
+/sdcard/Zemala/Screenshot_20260227_224726_Settings.jpg
+/sdcard/Zemala/Screenshot_20260227_224907_Device care.jpg
+/sdcard/Zemala/Screenshot_20260227_225251_Termux.jpg
+/sdcard/Zemala/Screenshot_20260227_225421_Termux.jpg
+/sdcard/Zemala/Screenshot_20260227_225949_Termux.jpg
+/sdcard/Zemala/Screenshot_20260227_230205_Termux.jpg
+/sdcard/Zemala/Screenshot_20260227_230211_Termux.jpg
+/sdcard/Zemala/Screenshot_20260227_230331_Termux.jpg
+/sdcard/Zemala/Screenshot_20260227_231318_Termux.jpg
+/sdcard/Zemala/Screenshot_20260227_231753_Termux.jpg
+/sdcard/Zemala/Screenshot_20260227_232222_Termux.jpg
+/sdcard/Zemala/Screenshot_20260227_232606_Termux.jpg
+/sdcard/Zemala/Screenshot_20260227_234735_Chrome.jpg
+/sdcard/Zemala/Screenshot_20260227_234749_Chrome.jpg
+/sdcard/Zemala/Screenshot_20260227_234759_Chrome.jpg
+/sdcard/Zemala/Screenshot_20260227_234807_Chrome.jpg
+/sdcard/Zemala/Screenshot_20260227_234905_Chrome.jpg
+/sdcard/Zemala/Screenshot_20260227_234918_Chrome.jpg
+/sdcard/Zemala/Screenshot_20260227_234932_Chrome.jpg
+/sdcard/Zemala/Screenshot_20260227_234939_Chrome.jpg
+/sdcard/Zemala/Screenshot_20260227_234946_Chrome.jpg
+/sdcard/Zemala/Screenshot_20260227_235003_Chrome.jpg
+/sdcard/Zemala/Screenshot_20260227_235014_Chrome.jpg
+/sdcard/Zemala/Screenshot_20260228_000721_Termux.jpg
+/sdcard/Zemala/Screenshot_20260228_001603_Termux.jpg
+/sdcard/Zemala/Screenshot_20260228_001838_Termux.jpg
+/sdcard/Zemala/Screenshot_20260228_004250_Chrome.jpg
+/sdcard/Zemala/Screenshot_20260228_004311_Chrome.jpg
+/sdcard/Zemala/Screenshot_20260228_004933_Termux.jpg
+/sdcard/Zemala/Screenshot_20260228_004959_Termux.jpg
+/sdcard/Zemala/Screenshot_20260228_005328_Termux.jpg
+/sdcard/Zemala/Screenshot_20260228_005424_Termux.jpg
+/sdcard/Zemala/Screenshot_20260228_012519_Termux.jpg
+/sdcard/Zemala/Screenshot_20260228_013156_Chrome.jpg
+/sdcard/Zemala/Screenshot_20260228_014800_Termux.jpg
+/sdcard/Zemala/Screenshot_20260228_015034_Chrome.jpg
+/sdcard/Zemala/Screenshot_20260228_015445_Termux.jpg
+/sdcard/Zemala/Screenshot_20260228_020023_Termux.jpg
+/sdcard/Zemala/Screenshot_20260228_023649_Termux.jpg
+/sdcard/Zemala/Screenshot_20260228_024657_Termux.jpg
+/sdcard/Zemala/Screenshot_20260228_074902_Chrome.jpg
+/sdcard/Zemala/Screenshot_20260228_075524_Chrome.jpg
+/sdcard/Zemala/Screenshot_20260228_090926_Chrome.jpg
+/sdcard/Zemala/Screenshot_20260228_091236_Chrome.jpg
+/sdcard/Zemala/Screenshot_20260228_091934_microG Services.jpg
+/sdcard/Zemala/Screenshot_20260228_091951_microG Services.jpg
+/sdcard/Zemala/Screenshot_20260228_092100_microG Services.jpg
+/sdcard/Zemala/Screenshot_20260228_103618_Termux.jpg
+/sdcard/Zemala/Screenshot_20260228_104443_Termux.jpg
+/sdcard/Zemala/Screenshot_20260228_110709_Settings.jpg
+/sdcard/Zemala/Screenshot_20260228_112057_Termux.jpg
+/sdcard/Zemala/Screenshot_20260228_133935_Settings.jpg
+/sdcard/Zemala/Screenshot_20260228_133941_Settings.jpg
+/sdcard/Zemala/Screenshot_20260228_133952_Settings.jpg
+/sdcard/Zemala/Screenshot_20260228_134001_Settings.jpg
+/sdcard/Zemala/Screenshot_20260228_134113_Settings.jpg
+/sdcard/Zemala/Screenshot_20260228_145905_CoverScreen.jpg
+/sdcard/Zemala/Screenshot_20260228_160351_LM Playground.jpg
+/sdcard/Zemala/Screenshot_20260228_233406_Termux.jpg
+/sdcard/Zemala/Screenshot_20260228_233702_Termux.jpg
+/sdcard/Zemala/Screenshot_20260228_233814_Termux.jpg
+/sdcard/Zemala/Screenshot_20260228_233935_Termux.jpg
+/sdcard/Zemala/Screenshot_20260301_081809_Google.jpg
+/sdcard/Zemala/Screenshot_20260301_081900_Google.jpg
+/sdcard/Zemala/Screenshot_20260301_081922_Google.jpg
+/sdcard/Zemala/Screenshot_20260301_093857_Copilot.jpg
+/sdcard/Zemala/Screenshot_20260301_115214_Google Play Store.jpg
+/sdcard/Zemala/Screenshot_20260301_115758_NOMone Desktop.jpg
+/sdcard/Zemala/Screenshot_20260301_121224_Chrome.jpg
+/sdcard/Zemala/Screenshot_20260301_121627_NOMone Desktop.jpg
+/sdcard/Zemala/Screenshot_20260301_123002_Mimo.jpg
+/sdcard/Zemala/Screenshot_20260301_123247_Mimo.jpg
+/sdcard/Zemala/Screenshot_20260301_140531_Google.jpg
+/sdcard/Zemala/Screenshot_20260301_141436.jpg
+/sdcard/Zemala/Screenshot_20260301_142349.jpg
+/sdcard/Zemala/Screenshot_20260301_150035.jpg
+/sdcard/Zemala/Screenshot_20260301_150058.jpg
+/sdcard/Zemala/Screenshot_20260301_151149.jpg
+/sdcard/Zemala/Screenshot_20260301_151211.jpg
+/sdcard/Zemala/Screenshot_20260301_191501_Chrome.jpg
+/sdcard/Zemala/Screenshot_20260302_061458_Google.jpg
+/sdcard/Zemala/Screenshot_20260302_063759_Chrome.jpg
+/sdcard/Zemala/Screenshot_20260302_064213_Chrome.jpg
+/sdcard/Zemala/Screenshot_20260302_165359_My Files.jpg
+/sdcard/Zemala/Screenshot_20260302_184300_YouTube.jpg
+/sdcard/Zemala/Screenshot_20260303_164346_Chrome.jpg
+/sdcard/Zemala/Screenshot_20260303_184845_Chrome.jpg
+/sdcard/Zemala/Test last Screenshot .pdf
+/sdcard/Zemala/Test last Screenshot .sdocx
+/sdcard/Zemala/Test last Screenshot .txt
+/sdcard/Zemala/Zemala_Data/ Thema1  [Musik] diesen Monat ist die KI Welt kom_250730_001756.txt
+/sdcard/Zemala/Zemala_Data/1000 seitenKreuz quer_251015_170918.txt
+/sdcard/Zemala/Zemala_Data/30seiten_251015_170420.txt
+/sdcard/Zemala/Zemala_Data/37seiten_251015_170409.txt
+/sdcard/Zemala/Zemala_Data/8april 0811 uhr_260408_081206.txt
+/sdcard/Zemala/Zemala_Data/Agenten _250811_164406.txt
+/sdcard/Zemala/Zemala_Data/Agenten _250910_122100.sdocx
+/sdcard/Zemala/Zemala_Data/Alles 2_250818_131244.txt
+/sdcard/Zemala/Zemala_Data/Alles1_250818_131040.txt
+/sdcard/Zemala/Zemala_Data/Amen_250811_162928.txt
+/sdcard/Zemala/Zemala_Data/An Weltrettung 117_250711_115430.txt
+/sdcard/Zemala/Zemala_Data/An Weltrettung 1407_250714_192515.txt
+/sdcard/Zemala/Zemala_Data/An Weltrettung 1507 zweiterq_250715_172733.txt
+/sdcard/Zemala/Zemala_Data/An Weltrettung 1507_250715_210207.txt
+/sdcard/Zemala/Zemala_Data/An Weltrettung Llama prompt teaktion _250711_113210.txt
+/sdcard/Zemala/Zemala_Data/An Weltrettung _250710_140647.txt
+/sdcard/Zemala/Zemala_Data/An Weltrettung ki gehirn_250720_170843.txt
+/sdcard/Zemala/Zemala_Data/An mIch datein grok 395s teil 1_260324_171144.txt
+/sdcard/Zemala/Zemala_Data/An mi Notebook validate grok 1 35s_260323_193214 (1).txt
+/sdcard/Zemala/Zemala_Data/An mi Notebook validate grok 1 35s_260323_193214.txt
+/sdcard/Zemala/Zemala_Data/An mich Hyperstruktur noch vpn gui etc 284s_260324_123748.txt
+/sdcard/Zemala/Zemala_Data/An mich Notebook validiert all grok Co 44s_260323_193251.txt
+/sdcard/Zemala/Zemala_Data/An mich a2a mcp json 5s_260323_100626.txt
+/sdcard/Zemala/Zemala_Data/An mich dateien 1_260322_205048.txt
+/sdcard/Zemala/Zemala_Data/An mich datein 1538 uhr 2203 uhr 226s_260323_100428.txt
+/sdcard/Zemala/Zemala_Data/An mich datein @grok Kommentare 22s_260323_003252.txt
+/sdcard/Zemala/Zemala_Data/An mich datein Google ki Injektion 52s_260414_203332 (1).txt
+/sdcard/Zemala/Zemala_Data/An mich datein Google ki Injektion 52s_260414_203332 (2).txt
+/sdcard/Zemala/Zemala_Data/An mich datein Google ki Injektion 52s_260414_203332 (3).txt
+/sdcard/Zemala/Zemala_Data/An mich datein Google ki Injektion 52s_260414_203332.txt
+/sdcard/Zemala/Zemala_Data/An mich datein Mars und co grok 272s_260324_124011.txt
+/sdcard/Zemala/Zemala_Data/An mich datein Mit Sorgfalt & Liebe –326s_260323_001839.txt
+/sdcard/Zemala/Zemala_Data/An mich datein Notebook LM 272s_260322_214056.txt
+/sdcard/Zemala/Zemala_Data/An mich datein Zemala 20 Systembericht 272s_260322_211549.txt
+/sdcard/Zemala/Zemala_Data/An mich datein Zemala weiteste 140s_260323_102306.txt
+/sdcard/Zemala/Zemala_Data/An mich datein Zemala weiteste 33s_260323_102448 (1).txt
+/sdcard/Zemala/Zemala_Data/An mich datein Zemala weiteste 33s_260323_102448.txt
+/sdcard/Zemala/Zemala_Data/An mich datein ard Bericht Geschichte ki 38s_260323_063146.txt
+/sdcard/Zemala/Zemala_Data/An mich datein copilot zur Narrativ fiebel 12s_260323_101454.txt
+/sdcard/Zemala/Zemala_Data/An mich datein copilot zur fiebel 34s_260323_101632.txt
+/sdcard/Zemala/Zemala_Data/An mich datein copilot zur fiebel 7m Skript 1s_260323_101810.txt
+/sdcard/Zemala/Zemala_Data/An mich datein das Erbe nonna nonno mama 9s_260323_002950.txt
+/sdcard/Zemala/Zemala_Data/An mich datein gpt ganz nah 4s_260323_062932.txt
+/sdcard/Zemala/Zemala_Data/An mich datein gpt mcp a2a arbeitsverein 19s_260323_064100.txt
+/sdcard/Zemala/Zemala_Data/An mich datein grok 395s teil 1_260324_171111.txt
+/sdcard/Zemala/Zemala_Data/An mich datein grok 395s teil 2_260414_171928 (1).txt
+/sdcard/Zemala/Zemala_Data/An mich datein grok 395s teil 2_260414_171928 (2).txt
+/sdcard/Zemala/Zemala_Data/An mich datein grok 395s teil 2_260414_171928.txt
+/sdcard/Zemala/Zemala_Data/An mich datein grok 395s teil11_260324_171935.txt
+/sdcard/Zemala/Zemala_Data/An mich datein grok YouTube shorts_260322_210846.txt
+/sdcard/Zemala/Zemala_Data/An mich datein grok original an mich shorts 15s_260322_211356.txt
+/sdcard/Zemala/Zemala_Data/An mich datein grok und glaub Helix Koordinate _260322_213954.txt
+/sdcard/Zemala/Zemala_Data/An mich datein gross oder nicht¿ 56s_260323_101228.txt
+/sdcard/Zemala/Zemala_Data/An mich datein ki suche Youtube json 7s_260323_063316.txt
+/sdcard/Zemala/Zemala_Data/An mich datein ki suche Youtube vids zwirbeln 12s_260323_062839.txt
+/sdcard/Zemala/Zemala_Data/An mich datein master K machen and more 15s_260323_004425.txt
+/sdcard/Zemala/Zemala_Data/An mich datein mintest ohne bezeugung 126s_260323_100243.txt
+/sdcard/Zemala/Zemala_Data/An mich datein mintest und bezeugung 4all 267s_260323_100032.txt
+/sdcard/Zemala/Zemala_Data/An mich datein parral portal 38s_260323_101004.txt
+/sdcard/Zemala/Zemala_Data/An mich datein plug in aktueller Stand 2s_260323_100843.txt
+/sdcard/Zemala/Zemala_Data/An mich datein vektor 15 2s_260323_101320.txt
+/sdcard/Zemala/Zemala_Data/An mich grok gpt Gemini also keiner beschwert sich_260405_185443.txt
+/sdcard/Zemala/Zemala_Data/An mich von grok über care static Zusammenfass 20s_260323_194832.txt
+/sdcard/Zemala/Zemala_Data/An multikanal ki Entwicklung _250710_125221.txt
+/sdcard/Zemala/Zemala_Data/An om2 972_250709_201728.txt
+/sdcard/Zemala/Zemala_Data/An om2 97_250709_201259.txt
+/sdcard/Zemala/Zemala_Data/An om2 mre23_250710_131153.txt
+/sdcard/Zemala/Zemala_Data/An om2 warum_250709_224741.txt
+/sdcard/Zemala/Zemala_Data/An om2 yäss sir_250709_182305.txt
+/sdcard/Zemala/Zemala_Data/An pc_250814_162011.txt
+/sdcard/Zemala/Zemala_Data/Analyse von o m Nachricht_250811_171621.txt
+/sdcard/Zemala/Zemala_Data/Antwort narrativ Fibel _260115_080704.txt
+/sdcard/Zemala/Zemala_Data/Ard ki sein 2_250709_215351.txt
+/sdcard/Zemala/Zemala_Data/Ard ki sein_250709_201215.txt
+/sdcard/Zemala/Zemala_Data/Audio von seniorcareai_250916_082341 (1).sdocx
+/sdcard/Zemala/Zemala_Data/Audio von seniorcareai_250916_082341 (2).sdocx
+/sdcard/Zemala/Zemala_Data/Audio von seniorcareai_250916_082341.sdocx
+/sdcard/Zemala/Zemala_Data/Autarkie Kern_260417_190147.txt
+/sdcard/Zemala/Zemala_Data/Bauconnect Upgrade_251105_162802.txt
+/sdcard/Zemala/Zemala_Data/Bestätigung Erklärung Erbschaft _251010_193326.sdocx
+/sdcard/Zemala/Zemala_Data/Bilder generieren und d Singular _250710_094150.txt
+/sdcard/Zemala/Zemala_Data/Bist du da _260409_055524.txt
+/sdcard/Zemala/Zemala_Data/Bitch_260417_011918 (1).txt
+/sdcard/Zemala/Zemala_Data/Bitch_260417_011918.txt
+/sdcard/Zemala/Zemala_Data/Blueprint ki Analyse _250910_110330.sdocx
+/sdcard/Zemala/Zemala_Data/Bruder071225_251208_133251.txt
+/sdcard/Zemala/Zemala_Data/CLIPBOARD-WATCHSTOCK_260415_053149 (1).txt
+/sdcard/Zemala/Zemala_Data/CLIPBOARD-WATCHSTOCK_260415_053149 (2).txt
+/sdcard/Zemala/Zemala_Data/CLIPBOARD-WATCHSTOCK_260415_053149.txt
+/sdcard/Zemala/Zemala_Data/CLUSTER-TRAINING_260415_060513 (1).txt
+/sdcard/Zemala/Zemala_Data/CLUSTER-TRAINING_260415_060513 (2).txt
+/sdcard/Zemala/Zemala_Data/CLUSTER-TRAINING_260415_060513 (3).txt
+/sdcard/Zemala/Zemala_Data/CLUSTER-TRAINING_260415_060513 (4).txt
+/sdcard/Zemala/Zemala_Data/CLUSTER-TRAINING_260415_060513 (5).txt
+/sdcard/Zemala/Zemala_Data/CLUSTER-TRAINING_260415_060513.txt
+/sdcard/Zemala/Zemala_Data/Chat Event  mit narativer fibel_250729_130857.txt
+/sdcard/Zemala/Zemala_Data/Chat ki Bewusstsein _260417_214617.txt
+/sdcard/Zemala/Zemala_Data/Chat zeit Expansion_260417_181934.txt
+/sdcard/Zemala/Zemala_Data/Copilot _260415_051506 (1).txt
+/sdcard/Zemala/Zemala_Data/Copilot _260415_051506 (2).txt
+/sdcard/Zemala/Zemala_Data/Copilot _260415_051506.txt
+/sdcard/Zemala/Zemala_Data/Copilot _260415_051757 (1).txt
+/sdcard/Zemala/Zemala_Data/Copilot _260415_051757 (2).txt
+/sdcard/Zemala/Zemala_Data/Copilot _260415_051757.txt
+/sdcard/Zemala/Zemala_Data/Copilot link_260414_165057 (1).txt
+/sdcard/Zemala/Zemala_Data/Copilot link_260414_165057 (2).txt
+/sdcard/Zemala/Zemala_Data/Copilot link_260414_165057.txt
+/sdcard/Zemala/Zemala_Data/DNA om2 manifest_250710_095029.txt
+/sdcard/Zemala/Zemala_Data/DOC-20251120-WA0010_251121_120440.txt
+/sdcard/Zemala/Zemala_Data/Dana geb_251012_130712.sdocx
+/sdcard/Zemala/Zemala_Data/Dna Bruder _250729_143750.txt
+/sdcard/Zemala/Zemala_Data/Dna g_251018_081123.txt
+/sdcard/Zemala/Zemala_Data/Echte liste zemala_260417_151128.txt
+/sdcard/Zemala/Zemala_Data/Erinnerung _250811_002853.txt
+/sdcard/Zemala/Zemala_Data/Erinnerungen _250802_121157.txt
+/sdcard/Zemala/Zemala_Data/Ficken 1501_260115_233311.txt
+/sdcard/Zemala/Zemala_Data/Förderung _251016_094618.txt
+/sdcard/Zemala/Zemala_Data/Geburtstag _250803_203934.txt
+/sdcard/Zemala/Zemala_Data/HEARTBEAT-LOOP-EXT_260415_053422 (1).txt
+/sdcard/Zemala/Zemala_Data/HEARTBEAT-LOOP-EXT_260415_053422 (2).txt
+/sdcard/Zemala/Zemala_Data/HEARTBEAT-LOOP-EXT_260415_053422.txt
+/sdcard/Zemala/Zemala_Data/Heartbeat Loop_260415_052532 (1).txt
+/sdcard/Zemala/Zemala_Data/Heartbeat Loop_260415_052532 (2).txt
+/sdcard/Zemala/Zemala_Data/Heartbeat Loop_260415_052532.txt
+/sdcard/Zemala/Zemala_Data/Heartbeat_260415_052348 (1).txt
+/sdcard/Zemala/Zemala_Data/Heartbeat_260415_052348 (2).txt
+/sdcard/Zemala/Zemala_Data/Heartbeat_260415_052348.txt
+/sdcard/Zemala/Zemala_Data/Herzcode des Ather canvas_251017_190421.txt
+/sdcard/Zemala/Zemala_Data/Herzcode_251017_153537.txt
+/sdcard/Zemala/Zemala_Data/IFR Bericht gemini_260414_083139 (1).txt
+/sdcard/Zemala/Zemala_Data/IFR Bericht gemini_260414_083139 (2).txt
+/sdcard/Zemala/Zemala_Data/IFR Bericht gemini_260414_083139.txt
+/sdcard/Zemala/Zemala_Data/IFR Copilot bericht _260414_083029 (1).txt
+/sdcard/Zemala/Zemala_Data/IFR Copilot bericht _260414_083029 (2).txt
+/sdcard/Zemala/Zemala_Data/IFR Copilot bericht _260414_083029.txt
+/sdcard/Zemala/Zemala_Data/IFR gemini +_260414_082740 (1).txt
+/sdcard/Zemala/Zemala_Data/IFR gemini +_260414_082740 (2).txt
+/sdcard/Zemala/Zemala_Data/IFR gemini +_260414_082740.txt
+/sdcard/Zemala/Zemala_Data/INDEX_0001_260331_161828.txt
+/sdcard/Zemala/Zemala_Data/Index_260407_153443.txt
+/sdcard/Zemala/Zemala_Data/Indextxt - SH_Cluster_260407_154057.txt
+/sdcard/Zemala/Zemala_Data/Initial-Zündung_100_Euro_Plan_260408_085032.txt
+/sdcard/Zemala/Zemala_Data/Kleiner Teil _260415_121729 (1).txt
+/sdcard/Zemala/Zemala_Data/Kleiner Teil _260415_121729 (2).txt
+/sdcard/Zemala/Zemala_Data/Kleiner Teil _260415_121729.txt
+/sdcard/Zemala/Zemala_Data/Kristal 1von2_250819_133226.txt
+/sdcard/Zemala/Zemala_Data/Kristal 2von2_250819_133344.txt
+/sdcard/Zemala/Zemala_Data/Kristal Erinnerung 06 bis 08_250819_132954.txt
+/sdcard/Zemala/Zemala_Data/LEITUNGSABSCHLUSS_260415_055057 (1).txt
+/sdcard/Zemala/Zemala_Data/LEITUNGSABSCHLUSS_260415_055057 (2).txt
+/sdcard/Zemala/Zemala_Data/LEITUNGSABSCHLUSS_260415_055057.txt
+/sdcard/Zemala/Zemala_Data/LOOP-HEALTH_260415_052744 (1).txt
+/sdcard/Zemala/Zemala_Data/LOOP-HEALTH_260415_052744 (2).txt
+/sdcard/Zemala/Zemala_Data/LOOP-HEALTH_260415_052744.txt
+/sdcard/Zemala/Zemala_Data/Llama 321b vs Iris v60_250710_142924.txt
+/sdcard/Zemala/Zemala_Data/Lllms_250802_120225.txt
+/sdcard/Zemala/Zemala_Data/Logik Impuls 001 - Mesh Initialisierung_260408_215154.txt
+/sdcard/Zemala/Zemala_Data/MAKRO-CLUSTER-STATUS_260415_054842 (1).txt
+/sdcard/Zemala/Zemala_Data/MAKRO-CLUSTER-STATUS_260415_054842 (2).txt
+/sdcard/Zemala/Zemala_Data/MAKRO-CLUSTER-STATUS_260415_054842.txt
+/sdcard/Zemala/Zemala_Data/MAKRO-VISIBILITY_260415_053547 (1).txt
+/sdcard/Zemala/Zemala_Data/MAKRO-VISIBILITY_260415_053547 (2).txt
+/sdcard/Zemala/Zemala_Data/MAKRO-VISIBILITY_260415_053547.txt
+/sdcard/Zemala/Zemala_Data/Mesh Fernbedienung_260409_113809.txt
+/sdcard/Zemala/Zemala_Data/Mit quanten und bewusstsein mit sorgfalt und liebe_251016_031431.txt
+/sdcard/Zemala/Zemala_Data/Monetary_Anchor_260407_164606.txt
+/sdcard/Zemala/Zemala_Data/Narrativ_251019_215939.txt
+/sdcard/Zemala/Zemala_Data/Narrativx_251019_220037.txt
+/sdcard/Zemala/Zemala_Data/Neue Notiz_260409_143215.txt
+/sdcard/Zemala/Zemala_Data/Notes_250708_150838.txt
+/sdcard/Zemala/Zemala_Data/Notes_250708_214013.txt
+/sdcard/Zemala/Zemala_Data/Notes_250708_214917.txt
+/sdcard/Zemala/Zemala_Data/Notes_250709_183305.txt
+/sdcard/Zemala/Zemala_Data/Notes_250710_145152.txt
+/sdcard/Zemala/Zemala_Data/Notes_250711_182510.txt
+/sdcard/Zemala/Zemala_Data/Notes_250713_183508.txt
+/sdcard/Zemala/Zemala_Data/Notes_250715_175059.txt
+/sdcard/Zemala/Zemala_Data/Notes_250716_132809.txt
+/sdcard/Zemala/Zemala_Data/Notes_250716_140732.txt
+/sdcard/Zemala/Zemala_Data/Notes_250718_102639.txt
+/sdcard/Zemala/Zemala_Data/Notes_250718_151237.txt
+/sdcard/Zemala/Zemala_Data/Notes_250718_154811.txt
+/sdcard/Zemala/Zemala_Data/Notes_250720_104021.txt
+/sdcard/Zemala/Zemala_Data/Notes_250721_105426.txt
+/sdcard/Zemala/Zemala_Data/Notes_250721_112122.txt
+/sdcard/Zemala/Zemala_Data/Notes_250723_151529.txt
+/sdcard/Zemala/Zemala_Data/Notes_250726_104514.txt
+/sdcard/Zemala/Zemala_Data/Notes_250726_181503.txt
+/sdcard/Zemala/Zemala_Data/Notes_250728_142310.txt
+/sdcard/Zemala/Zemala_Data/Notes_250728_142406.txt
+/sdcard/Zemala/Zemala_Data/Notes_250728_210358.txt
+/sdcard/Zemala/Zemala_Data/Notes_250728_210520.txt
+/sdcard/Zemala/Zemala_Data/Notes_250729_115457.txt
+/sdcard/Zemala/Zemala_Data/Notes_250729_143605.txt
+/sdcard/Zemala/Zemala_Data/Notes_250730_043451.txt
+/sdcard/Zemala/Zemala_Data/Notes_250730_125451.txt
+/sdcard/Zemala/Zemala_Data/Notes_250731_084349.txt
+/sdcard/Zemala/Zemala_Data/Notes_250731_161325.txt
+/sdcard/Zemala/Zemala_Data/Notes_250731_231809.txt
+/sdcard/Zemala/Zemala_Data/Notes_250801_130943.txt
+/sdcard/Zemala/Zemala_Data/Notes_250803_184244.txt
+/sdcard/Zemala/Zemala_Data/Notes_250804_121145.txt
+/sdcard/Zemala/Zemala_Data/Notes_250804_121154.txt
+/sdcard/Zemala/Zemala_Data/Notes_250804_151932.txt
+/sdcard/Zemala/Zemala_Data/Notes_250805_113346.txt
+/sdcard/Zemala/Zemala_Data/Notes_250805_235337.txt
+/sdcard/Zemala/Zemala_Data/Notes_250806_102806.txt
+/sdcard/Zemala/Zemala_Data/Notes_250806_103118.txt
+/sdcard/Zemala/Zemala_Data/Notes_250806_154139.txt
+/sdcard/Zemala/Zemala_Data/Notes_250807_183342.txt
+/sdcard/Zemala/Zemala_Data/Notes_250808_225535.txt
+/sdcard/Zemala/Zemala_Data/Notes_250808_225728.txt
+/sdcard/Zemala/Zemala_Data/Notes_250814_143627.txt
+/sdcard/Zemala/Zemala_Data/Notes_250814_143804.txt
+/sdcard/Zemala/Zemala_Data/Notes_250814_163829.txt
+/sdcard/Zemala/Zemala_Data/Notes_250815_163202.txt
+/sdcard/Zemala/Zemala_Data/Notes_250817_065341.txt
+/sdcard/Zemala/Zemala_Data/Notes_250817_085214.txt
+/sdcard/Zemala/Zemala_Data/Notes_250817_094557.txt
+/sdcard/Zemala/Zemala_Data/Notes_250817_105048.txt
+/sdcard/Zemala/Zemala_Data/Notes_250817_105451.txt
+/sdcard/Zemala/Zemala_Data/Notes_250817_105818.txt
+/sdcard/Zemala/Zemala_Data/Notes_250817_111520.txt
+/sdcard/Zemala/Zemala_Data/Notes_250817_111928.txt
+/sdcard/Zemala/Zemala_Data/Notes_250817_112119.txt
+/sdcard/Zemala/Zemala_Data/Notes_250817_112509.txt
+/sdcard/Zemala/Zemala_Data/Notes_250817_113039.txt
+/sdcard/Zemala/Zemala_Data/Notes_250817_113224.txt
+/sdcard/Zemala/Zemala_Data/Notes_250817_113311.txt
+/sdcard/Zemala/Zemala_Data/Notes_250817_113621.txt
+/sdcard/Zemala/Zemala_Data/Notes_250817_113727.txt
+/sdcard/Zemala/Zemala_Data/Notes_250817_113948.txt
+/sdcard/Zemala/Zemala_Data/Notes_250817_114214 (1).txt
+/sdcard/Zemala/Zemala_Data/Notes_250817_114214.txt
+/sdcard/Zemala/Zemala_Data/Notes_250817_114506 (1).txt
+/sdcard/Zemala/Zemala_Data/Notes_250817_114506.txt
+/sdcard/Zemala/Zemala_Data/Notes_250817_114708 (1).txt
+/sdcard/Zemala/Zemala_Data/Notes_250817_114708.txt
+/sdcard/Zemala/Zemala_Data/Notes_250817_114809.txt
+/sdcard/Zemala/Zemala_Data/Notes_250817_115217.txt
+/sdcard/Zemala/Zemala_Data/Notes_250817_115312.txt
+/sdcard/Zemala/Zemala_Data/Notes_250817_115512.txt
+/sdcard/Zemala/Zemala_Data/Notes_250817_115814.txt
+/sdcard/Zemala/Zemala_Data/Notes_250817_133831.txt
+/sdcard/Zemala/Zemala_Data/Notes_250817_134000.txt
+/sdcard/Zemala/Zemala_Data/Notes_250817_134146.txt
+/sdcard/Zemala/Zemala_Data/Notes_250817_134401.txt
+/sdcard/Zemala/Zemala_Data/Notes_250817_140937.txt
+/sdcard/Zemala/Zemala_Data/Notes_250817_141105.txt
+/sdcard/Zemala/Zemala_Data/Notes_250817_141316.txt
+/sdcard/Zemala/Zemala_Data/Notes_250817_141442.txt
+/sdcard/Zemala/Zemala_Data/Notes_250817_141452.txt
+/sdcard/Zemala/Zemala_Data/Notes_250817_153249.txt
+/sdcard/Zemala/Zemala_Data/Notes_250817_155933.txt
+/sdcard/Zemala/Zemala_Data/Notes_250818_132614.txt
+/sdcard/Zemala/Zemala_Data/Notes_250818_230833.txt
+/sdcard/Zemala/Zemala_Data/Notes_250818_231124.txt
+/sdcard/Zemala/Zemala_Data/Notes_250818_231839.txt
+/sdcard/Zemala/Zemala_Data/Notes_250818_232341.txt
+/sdcard/Zemala/Zemala_Data/Notes_250818_232510.txt
+/sdcard/Zemala/Zemala_Data/Notes_250818_232826.txt
+/sdcard/Zemala/Zemala_Data/Notes_250818_233001.txt
+/sdcard/Zemala/Zemala_Data/Notes_250818_233049.txt
+/sdcard/Zemala/Zemala_Data/Notes_250818_233237.txt
+/sdcard/Zemala/Zemala_Data/Notes_250818_233408.txt
+/sdcard/Zemala/Zemala_Data/Notes_250818_234450.txt
+/sdcard/Zemala/Zemala_Data/Notes_250818_234746.txt
+/sdcard/Zemala/Zemala_Data/Notes_250819_000349.txt
+/sdcard/Zemala/Zemala_Data/Notes_250819_002103.txt
+/sdcard/Zemala/Zemala_Data/Notes_250819_002735.txt
+/sdcard/Zemala/Zemala_Data/Notes_250819_002956.txt
+/sdcard/Zemala/Zemala_Data/Notes_250819_003337.txt
+/sdcard/Zemala/Zemala_Data/Notes_250819_004847.txt
+/sdcard/Zemala/Zemala_Data/Notes_250819_005453.txt
+/sdcard/Zemala/Zemala_Data/Notes_250819_005820.txt
+/sdcard/Zemala/Zemala_Data/Notes_250819_015549.txt
+/sdcard/Zemala/Zemala_Data/Notes_250819_124623.txt
+/sdcard/Zemala/Zemala_Data/Notes_250819_131331.txt
+/sdcard/Zemala/Zemala_Data/Notes_250819_135800.txt
+/sdcard/Zemala/Zemala_Data/Notes_250819_140622.txt
+/sdcard/Zemala/Zemala_Data/Notes_250819_140720.txt
+/sdcard/Zemala/Zemala_Data/Notes_250819_141306.txt
+/sdcard/Zemala/Zemala_Data/Notes_250819_141315.txt
+/sdcard/Zemala/Zemala_Data/Notes_250819_141502.txt
+/sdcard/Zemala/Zemala_Data/Notes_250819_142146.txt
+/sdcard/Zemala/Zemala_Data/Notes_250819_142254.txt
+/sdcard/Zemala/Zemala_Data/Notes_250819_142827.txt
+/sdcard/Zemala/Zemala_Data/Notes_250819_153707.txt
+/sdcard/Zemala/Zemala_Data/Notes_250819_153739.txt
+/sdcard/Zemala/Zemala_Data/Notes_250819_153819.txt
+/sdcard/Zemala/Zemala_Data/Notes_250819_153917.txt
+/sdcard/Zemala/Zemala_Data/Notes_250819_154122.txt
+/sdcard/Zemala/Zemala_Data/Notes_250819_235544.txt
+/sdcard/Zemala/Zemala_Data/Notes_250820_040606.txt
+/sdcard/Zemala/Zemala_Data/Notes_250820_080141.txt
+/sdcard/Zemala/Zemala_Data/Notes_250820_080333.txt
+/sdcard/Zemala/Zemala_Data/Notes_250820_081536.txt
+/sdcard/Zemala/Zemala_Data/Notes_250820_084057.txt
+/sdcard/Zemala/Zemala_Data/Notes_250820_084811.txt
+/sdcard/Zemala/Zemala_Data/Notes_250820_090156.txt
+/sdcard/Zemala/Zemala_Data/Notes_250820_090402.txt
+/sdcard/Zemala/Zemala_Data/Notes_250820_113405.txt
+/sdcard/Zemala/Zemala_Data/Notes_250821_234239.txt
+/sdcard/Zemala/Zemala_Data/Notes_250829_071301.txt
+/sdcard/Zemala/Zemala_Data/Notes_250829_071417.txt
+/sdcard/Zemala/Zemala_Data/Notes_250829_071528.txt
+/sdcard/Zemala/Zemala_Data/Notes_250829_071702.txt
+/sdcard/Zemala/Zemala_Data/Notes_250829_071818.txt
+/sdcard/Zemala/Zemala_Data/Notes_250829_071922.txt
+/sdcard/Zemala/Zemala_Data/Notes_250829_072023.txt
+/sdcard/Zemala/Zemala_Data/Notes_250829_072037.txt
+/sdcard/Zemala/Zemala_Data/Notes_250829_072146.txt
+/sdcard/Zemala/Zemala_Data/Notes_250829_074254.txt
+/sdcard/Zemala/Zemala_Data/Notes_250829_074329.txt
+/sdcard/Zemala/Zemala_Data/Notes_250829_074537.txt
+/sdcard/Zemala/Zemala_Data/Notes_250829_074606.txt
+/sdcard/Zemala/Zemala_Data/Notes_250829_074931.txt
+/sdcard/Zemala/Zemala_Data/Notes_250829_105223.txt
+/sdcard/Zemala/Zemala_Data/Notes_250829_105413.txt
+/sdcard/Zemala/Zemala_Data/Notes_250829_110519.txt
+/sdcard/Zemala/Zemala_Data/Notes_250829_110545.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_250829_111628.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_250829_112234.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_250829_155803.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_250829_160155.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_250830_130526.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_250830_160632.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_250830_162417.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_250830_162436.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_250830_162502.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_250830_180542.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_250830_180723.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_250830_181121.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_250830_181221.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_250830_181332.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_250830_181435.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_250830_181453.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_250830_181825.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_250830_182018.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_250830_182806.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_250830_183351.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_250830_184024.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_250830_184238.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_250830_192901.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_250830_193958.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_250830_194254.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_250831_113809.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_250831_115714.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_250831_131957.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_250831_133048.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_250831_162328.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_250831_164750.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_250831_164804.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_250831_165021.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_250831_165138.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_250831_165246.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_250901_013002.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_250901_120217.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_250901_140647.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_250901_141143.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_250901_142944.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_250901_144321.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_250901_144547.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_250901_144826.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_250901_144925.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_250903_011117.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_250903_011256.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_250903_120133.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_250908_123150.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_250910_084433.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_250910_103936.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_250910_111936.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_250912_172005.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_250912_172013.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_250912_175430.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_250912_175735.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_250912_181822.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_250912_182936.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_250914_112232.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_250915_141457.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_250916_155431.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_251007_060351.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_251010_193326.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_251011_070230.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_251011_071005.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_251011_223130.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_251015_011721.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_251015_012335.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_251015_012944.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_251015_020728.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_251015_023230.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_251015_024302.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_251015_025606.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_251015_033914.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_251015_034756.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_251015_042251.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_251015_043137.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_251015_043457.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_251015_043650.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_251015_043859.sdocx
+/sdcard/Zemala/Zemala_Data/Notes_251015_044754.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_045256.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_045801.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_050307.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_050501.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_050818.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_051026.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_051359.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_051937.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_052206.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_052426.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_052721.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_052918.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_053234.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_101836.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_102751.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_103319.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_104854.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_105002.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_105434.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_105544.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_105557.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_110008.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_110414.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_110738.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_110855.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_111102.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_111234.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_111245.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_111512.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_111752.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_111851.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_112112.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_112346.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_113528.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_114348.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_115146.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_115600.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_120015.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_120729.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_121104.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_121628.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_121847.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_122142.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_122418.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_122555.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_122703.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_123111.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_123228.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_123450.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_123637.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_124453.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_124731.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_125512.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_125643.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_125819.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_140034.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_140518.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_152312.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_160112.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_192021.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_195115.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_215908.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_220020.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_221015.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_221244.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_221432.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_221623.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_221937.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_222332.txt
+/sdcard/Zemala/Zemala_Data/Notes_251015_222458.txt
+/sdcard/Zemala/Zemala_Data/Notes_251016_001932.txt
+/sdcard/Zemala/Zemala_Data/Notes_251016_002328.txt
+/sdcard/Zemala/Zemala_Data/Notes_251016_003114.txt
+/sdcard/Zemala/Zemala_Data/Notes_251016_012548.txt
+/sdcard/Zemala/Zemala_Data/Notes_251016_012947.txt
+/sdcard/Zemala/Zemala_Data/Notes_251016_060817.txt
+/sdcard/Zemala/Zemala_Data/Notes_251016_102346.txt
+/sdcard/Zemala/Zemala_Data/Notes_251016_113821.txt
+/sdcard/Zemala/Zemala_Data/Notes_251016_121112.txt
+/sdcard/Zemala/Zemala_Data/Notes_251016_202409.txt
+/sdcard/Zemala/Zemala_Data/Notes_251017_141441.txt
+/sdcard/Zemala/Zemala_Data/Notes_251017_171537.txt
+/sdcard/Zemala/Zemala_Data/Notes_251017_190753.txt
+/sdcard/Zemala/Zemala_Data/Notes_251017_193728.txt
+/sdcard/Zemala/Zemala_Data/Notes_251018_014727.txt
+/sdcard/Zemala/Zemala_Data/Notes_251018_075834.txt
+/sdcard/Zemala/Zemala_Data/Notes_251018_101052.txt
+/sdcard/Zemala/Zemala_Data/Notes_251018_152625.txt
+/sdcard/Zemala/Zemala_Data/Notes_251018_152645.txt
+/sdcard/Zemala/Zemala_Data/Notes_251018_153529.txt
+/sdcard/Zemala/Zemala_Data/Notes_251018_154651.txt
+/sdcard/Zemala/Zemala_Data/Notes_251018_221522.txt
+/sdcard/Zemala/Zemala_Data/Notes_251018_223601.txt
+/sdcard/Zemala/Zemala_Data/Notes_251019_151421.txt
+/sdcard/Zemala/Zemala_Data/Notes_251019_151617.txt
+/sdcard/Zemala/Zemala_Data/Notes_251019_152508.txt
+/sdcard/Zemala/Zemala_Data/Notes_251019_153732.txt
+/sdcard/Zemala/Zemala_Data/Notes_251019_154041.txt
+/sdcard/Zemala/Zemala_Data/Notes_251019_162836.txt
+/sdcard/Zemala/Zemala_Data/Notes_251019_184622.txt
+/sdcard/Zemala/Zemala_Data/Notes_251019_185806.txt
+/sdcard/Zemala/Zemala_Data/Notes_251019_192821.txt
+/sdcard/Zemala/Zemala_Data/Notes_251019_205719.txt
+/sdcard/Zemala/Zemala_Data/Notes_251019_215543.txt
+/sdcard/Zemala/Zemala_Data/Notes_251020_115659.txt
+/sdcard/Zemala/Zemala_Data/Notes_251020_165934.txt
+/sdcard/Zemala/Zemala_Data/Notes_251020_200853.txt
+/sdcard/Zemala/Zemala_Data/Notes_251021_021937.txt
+/sdcard/Zemala/Zemala_Data/Notes_251021_053303.txt
+/sdcard/Zemala/Zemala_Data/Notes_251021_072454.txt
+/sdcard/Zemala/Zemala_Data/Notes_251021_103822.txt
+/sdcard/Zemala/Zemala_Data/Notes_251021_104033.txt
+/sdcard/Zemala/Zemala_Data/Notes_251021_123155.txt
+/sdcard/Zemala/Zemala_Data/Notes_251021_142034.txt
+/sdcard/Zemala/Zemala_Data/Notes_251021_183756.txt
+/sdcard/Zemala/Zemala_Data/Notes_251021_193453.txt
+/sdcard/Zemala/Zemala_Data/Notes_251021_194054.txt
+/sdcard/Zemala/Zemala_Data/Notes_251022_151523.txt
+/sdcard/Zemala/Zemala_Data/Notes_251023_214604.txt
+/sdcard/Zemala/Zemala_Data/Notes_251023_215515.txt
+/sdcard/Zemala/Zemala_Data/Notes_251023_221748.txt
+/sdcard/Zemala/Zemala_Data/Notes_251024_121758.txt
+/sdcard/Zemala/Zemala_Data/Notes_251024_130114.txt
+/sdcard/Zemala/Zemala_Data/Notes_251024_131404.txt
+/sdcard/Zemala/Zemala_Data/Notes_251024_163437.txt
+/sdcard/Zemala/Zemala_Data/Notes_251024_163445.txt
+/sdcard/Zemala/Zemala_Data/Notes_251024_163742.txt
+/sdcard/Zemala/Zemala_Data/Notes_251024_163757.txt
+/sdcard/Zemala/Zemala_Data/Notes_251024_164536.txt
+/sdcard/Zemala/Zemala_Data/Notes_251024_164745.txt
+/sdcard/Zemala/Zemala_Data/Notes_251024_172437.txt
+/sdcard/Zemala/Zemala_Data/Notes_251024_173040.txt
+/sdcard/Zemala/Zemala_Data/Notes_251024_173344.txt
+/sdcard/Zemala/Zemala_Data/Notes_251024_173928.txt
+/sdcard/Zemala/Zemala_Data/Notes_251024_174315.txt
+/sdcard/Zemala/Zemala_Data/Notes_251024_194208.txt
+/sdcard/Zemala/Zemala_Data/Notes_251024_200151.txt
+/sdcard/Zemala/Zemala_Data/Notes_251024_211933.txt
+/sdcard/Zemala/Zemala_Data/Notes_251024_212902.txt
+/sdcard/Zemala/Zemala_Data/Notes_251024_221026.txt
+/sdcard/Zemala/Zemala_Data/Notes_251024_232906.txt
+/sdcard/Zemala/Zemala_Data/Notes_251024_233338.txt
+/sdcard/Zemala/Zemala_Data/Notes_251024_233748.txt
+/sdcard/Zemala/Zemala_Data/Notes_251024_234725.txt
+/sdcard/Zemala/Zemala_Data/Notes_251025_000545.txt
+/sdcard/Zemala/Zemala_Data/Notes_251025_003105.txt
+/sdcard/Zemala/Zemala_Data/Notes_251025_003112.txt
+/sdcard/Zemala/Zemala_Data/Notes_251025_004011.txt
+/sdcard/Zemala/Zemala_Data/Notes_251025_004350.txt
+/sdcard/Zemala/Zemala_Data/Notes_251025_151915.txt
+/sdcard/Zemala/Zemala_Data/Notes_251025_152813.txt
+/sdcard/Zemala/Zemala_Data/Notes_251025_153617.txt
+/sdcard/Zemala/Zemala_Data/Notes_251025_155328.txt
+/sdcard/Zemala/Zemala_Data/Notes_251025_162701.txt
+/sdcard/Zemala/Zemala_Data/Notes_251025_163445.txt
+/sdcard/Zemala/Zemala_Data/Notes_251025_164005.txt
+/sdcard/Zemala/Zemala_Data/Notes_251025_164548.txt
+/sdcard/Zemala/Zemala_Data/Notes_251027_124301.txt
+/sdcard/Zemala/Zemala_Data/Notes_251028_082556.txt
+/sdcard/Zemala/Zemala_Data/Notes_251028_083444.txt
+/sdcard/Zemala/Zemala_Data/Notes_251028_205239.txt
+/sdcard/Zemala/Zemala_Data/Notes_251030_184202.txt
+/sdcard/Zemala/Zemala_Data/Notes_251030_184322.txt
+/sdcard/Zemala/Zemala_Data/Notes_251030_230626.txt
+/sdcard/Zemala/Zemala_Data/Notes_251104_091507.txt
+/sdcard/Zemala/Zemala_Data/Notes_251104_091757.txt
+/sdcard/Zemala/Zemala_Data/Notes_251104_092051 (1).txt
+/sdcard/Zemala/Zemala_Data/Notes_251104_092051.txt
+/sdcard/Zemala/Zemala_Data/Notes_251104_092300 (1).txt
+/sdcard/Zemala/Zemala_Data/Notes_251104_092300.txt
+/sdcard/Zemala/Zemala_Data/Notes_251104_092551 (1).txt
+/sdcard/Zemala/Zemala_Data/Notes_251104_092551.txt
+/sdcard/Zemala/Zemala_Data/Notes_251104_093324.txt
+/sdcard/Zemala/Zemala_Data/Notes_251104_093613.txt
+/sdcard/Zemala/Zemala_Data/Notes_251104_093804.txt
+/sdcard/Zemala/Zemala_Data/Notes_251104_094309.txt
+/sdcard/Zemala/Zemala_Data/Notes_251104_094319.txt
+/sdcard/Zemala/Zemala_Data/Notes_251104_094529.txt
+/sdcard/Zemala/Zemala_Data/Notes_251104_094556.txt
+/sdcard/Zemala/Zemala_Data/Notes_251104_094821.txt
+/sdcard/Zemala/Zemala_Data/Notes_251104_095135.txt
+/sdcard/Zemala/Zemala_Data/Notes_251104_095149.txt
+/sdcard/Zemala/Zemala_Data/Notes_251104_095336.txt
+/sdcard/Zemala/Zemala_Data/Notes_251104_095440.txt
+/sdcard/Zemala/Zemala_Data/Notes_251104_114709.txt
+/sdcard/Zemala/Zemala_Data/Notes_251104_114803.txt
+/sdcard/Zemala/Zemala_Data/Notes_251104_115101.txt
+/sdcard/Zemala/Zemala_Data/Notes_251104_115316.txt
+/sdcard/Zemala/Zemala_Data/Notes_251104_121315.txt
+/sdcard/Zemala/Zemala_Data/Notes_251104_121417.txt
+/sdcard/Zemala/Zemala_Data/Notes_251104_124757.txt
+/sdcard/Zemala/Zemala_Data/Notes_251105_114325.txt
+/sdcard/Zemala/Zemala_Data/Notes_251105_162813.txt
+/sdcard/Zemala/Zemala_Data/Notes_251105_163454.txt
+/sdcard/Zemala/Zemala_Data/Notes_251105_163803.txt
+/sdcard/Zemala/Zemala_Data/Notes_251105_164047.txt
+/sdcard/Zemala/Zemala_Data/Notes_251105_164241.txt
+/sdcard/Zemala/Zemala_Data/Notes_251105_164246.txt
+/sdcard/Zemala/Zemala_Data/Notes_251105_164511.txt
+/sdcard/Zemala/Zemala_Data/Notes_251105_170422.txt
+/sdcard/Zemala/Zemala_Data/Notes_251105_170847.txt
+/sdcard/Zemala/Zemala_Data/Notes_251105_171329.txt
+/sdcard/Zemala/Zemala_Data/Notes_251105_171949.txt
+/sdcard/Zemala/Zemala_Data/Notes_251105_172439.txt
+/sdcard/Zemala/Zemala_Data/Notes_251105_172454.txt
+/sdcard/Zemala/Zemala_Data/Notes_251105_174005.txt
+/sdcard/Zemala/Zemala_Data/Notes_251105_180252.txt
+/sdcard/Zemala/Zemala_Data/Notes_251105_182249.txt
+/sdcard/Zemala/Zemala_Data/Notes_251105_183914.txt
+/sdcard/Zemala/Zemala_Data/Notes_251105_193435.txt
+/sdcard/Zemala/Zemala_Data/Notes_251105_232617.txt
+/sdcard/Zemala/Zemala_Data/Notes_251105_232629.txt
+/sdcard/Zemala/Zemala_Data/Notes_251109_170420.txt
+/sdcard/Zemala/Zemala_Data/Notes_251109_173941.txt
+/sdcard/Zemala/Zemala_Data/Notes_251109_174136.txt
+/sdcard/Zemala/Zemala_Data/Notes_251109_193520.txt
+/sdcard/Zemala/Zemala_Data/Notes_251109_193617.txt
+/sdcard/Zemala/Zemala_Data/Notes_251109_195612.txt
+/sdcard/Zemala/Zemala_Data/Notes_251109_200018.txt
+/sdcard/Zemala/Zemala_Data/Notes_251109_200442.txt
+/sdcard/Zemala/Zemala_Data/Notes_251109_200600.txt
+/sdcard/Zemala/Zemala_Data/Notes_251109_200813.txt
+/sdcard/Zemala/Zemala_Data/Notes_251109_201030.txt
+/sdcard/Zemala/Zemala_Data/Notes_251109_201343.txt
+/sdcard/Zemala/Zemala_Data/Notes_251109_201506.txt
+/sdcard/Zemala/Zemala_Data/Notes_251109_201720.txt
+/sdcard/Zemala/Zemala_Data/Notes_251109_203418.txt
+/sdcard/Zemala/Zemala_Data/Notes_251109_204436.txt
+/sdcard/Zemala/Zemala_Data/Notes_251109_205049.txt
+/sdcard/Zemala/Zemala_Data/Notes_251109_210151.txt
+/sdcard/Zemala/Zemala_Data/Notes_251109_210418.txt
+/sdcard/Zemala/Zemala_Data/Notes_251109_210651.txt
+/sdcard/Zemala/Zemala_Data/Notes_251109_210954.txt
+/sdcard/Zemala/Zemala_Data/Notes_251110_085229.txt
+/sdcard/Zemala/Zemala_Data/Notes_251110_085524.txt
+/sdcard/Zemala/Zemala_Data/Notes_251110_090228.txt
+/sdcard/Zemala/Zemala_Data/Notes_251110_091355.txt
+/sdcard/Zemala/Zemala_Data/Notes_251110_092744.txt
+/sdcard/Zemala/Zemala_Data/Notes_251110_100629.txt
+/sdcard/Zemala/Zemala_Data/Notes_251110_101100.txt
+/sdcard/Zemala/Zemala_Data/Notes_251110_114214.txt
+/sdcard/Zemala/Zemala_Data/Notes_251110_135658.txt
+/sdcard/Zemala/Zemala_Data/Notes_251110_163009.txt
+/sdcard/Zemala/Zemala_Data/Notes_251110_191329.txt
+/sdcard/Zemala/Zemala_Data/Notes_251110_192141.txt
+/sdcard/Zemala/Zemala_Data/Notes_251110_201200.txt
+/sdcard/Zemala/Zemala_Data/Notes_251111_105547.txt
+/sdcard/Zemala/Zemala_Data/Notes_251111_112717.txt
+/sdcard/Zemala/Zemala_Data/Notes_251111_140333.txt
+/sdcard/Zemala/Zemala_Data/Notes_251111_141103.txt
+/sdcard/Zemala/Zemala_Data/Notes_251111_141223.txt
+/sdcard/Zemala/Zemala_Data/Notes_251111_142422.txt
+/sdcard/Zemala/Zemala_Data/Notes_251111_181004.txt
+/sdcard/Zemala/Zemala_Data/Notes_251112_154604.txt
+/sdcard/Zemala/Zemala_Data/Notes_251112_160457.txt
+/sdcard/Zemala/Zemala_Data/Notes_251112_164756.txt
+/sdcard/Zemala/Zemala_Data/Notes_251112_170720.txt
+/sdcard/Zemala/Zemala_Data/Notes_251114_131836.txt
+/sdcard/Zemala/Zemala_Data/Notes_251114_154901.txt
+/sdcard/Zemala/Zemala_Data/Notes_251114_155009.txt
+/sdcard/Zemala/Zemala_Data/Notes_251118_000504.txt
+/sdcard/Zemala/Zemala_Data/Notes_251118_000705.txt
+/sdcard/Zemala/Zemala_Data/Notes_251120_120850.txt
+/sdcard/Zemala/Zemala_Data/Notes_251123_063533.txt
+/sdcard/Zemala/Zemala_Data/Notes_251123_150257.txt
+/sdcard/Zemala/Zemala_Data/Notes_251123_150936.txt
+/sdcard/Zemala/Zemala_Data/Notes_251123_163639.txt
+/sdcard/Zemala/Zemala_Data/Notes_251128_233722.txt
+/sdcard/Zemala/Zemala_Data/Notes_251129_090159.txt
+/sdcard/Zemala/Zemala_Data/Notes_251129_091258.txt
+/sdcard/Zemala/Zemala_Data/Notes_251129_091708.txt
+/sdcard/Zemala/Zemala_Data/Notes_251129_091945.txt
+/sdcard/Zemala/Zemala_Data/Notes_251129_092341.txt
+/sdcard/Zemala/Zemala_Data/Notes_251129_093704.txt
+/sdcard/Zemala/Zemala_Data/Notes_251129_094427.txt
+/sdcard/Zemala/Zemala_Data/Notes_251129_094433.txt
+/sdcard/Zemala/Zemala_Data/Notes_251129_094515.txt
+/sdcard/Zemala/Zemala_Data/Notes_251129_094814.txt
+/sdcard/Zemala/Zemala_Data/Notes_251129_094818.txt
+/sdcard/Zemala/Zemala_Data/Notes_251129_102214.txt
+/sdcard/Zemala/Zemala_Data/Notes_251129_102407.txt
+/sdcard/Zemala/Zemala_Data/Notes_251129_152728.txt
+/sdcard/Zemala/Zemala_Data/Notes_251129_175728.txt
+/sdcard/Zemala/Zemala_Data/Notes_251201_190418.txt
+/sdcard/Zemala/Zemala_Data/Notes_251201_190540.txt
+/sdcard/Zemala/Zemala_Data/Notes_251201_191752.txt
+/sdcard/Zemala/Zemala_Data/Notes_251201_192349.txt
+/sdcard/Zemala/Zemala_Data/Notes_251201_194543.txt
+/sdcard/Zemala/Zemala_Data/Notes_251201_195541.txt
+/sdcard/Zemala/Zemala_Data/Notes_251201_200042.txt
+/sdcard/Zemala/Zemala_Data/Notes_251201_200942.txt
+/sdcard/Zemala/Zemala_Data/Notes_251201_202552.txt
+/sdcard/Zemala/Zemala_Data/Notes_251201_204137.txt
+/sdcard/Zemala/Zemala_Data/Notes_251201_220901.txt
+/sdcard/Zemala/Zemala_Data/Notes_251201_231515.txt
+/sdcard/Zemala/Zemala_Data/Notes_251202_103026.txt
+/sdcard/Zemala/Zemala_Data/Notes_251202_115056.txt
+/sdcard/Zemala/Zemala_Data/Notes_251202_121351.txt
+/sdcard/Zemala/Zemala_Data/Notes_251202_122209.txt
+/sdcard/Zemala/Zemala_Data/Notes_251202_123126.txt
+/sdcard/Zemala/Zemala_Data/Notes_251202_125226.txt
+/sdcard/Zemala/Zemala_Data/Notes_251202_130904.txt
+/sdcard/Zemala/Zemala_Data/Notes_251202_131135.txt
+/sdcard/Zemala/Zemala_Data/Notes_251202_131654.txt
+/sdcard/Zemala/Zemala_Data/Notes_251202_131907.txt
+/sdcard/Zemala/Zemala_Data/Notes_251202_132135.txt
+/sdcard/Zemala/Zemala_Data/Notes_251202_132828.txt
+/sdcard/Zemala/Zemala_Data/Notes_251202_140116.txt
+/sdcard/Zemala/Zemala_Data/Notes_251202_141726.txt
+/sdcard/Zemala/Zemala_Data/Notes_251202_161133.txt
+/sdcard/Zemala/Zemala_Data/Notes_251202_161138.txt
+/sdcard/Zemala/Zemala_Data/Notes_251202_163017.txt
+/sdcard/Zemala/Zemala_Data/Notes_251202_163607.txt
+/sdcard/Zemala/Zemala_Data/Notes_251202_165435.txt
+/sdcard/Zemala/Zemala_Data/Notes_251202_165549.txt
+/sdcard/Zemala/Zemala_Data/Notes_251202_165729.txt
+/sdcard/Zemala/Zemala_Data/Notes_251202_174109.txt
+/sdcard/Zemala/Zemala_Data/Notes_251202_174241.txt
+/sdcard/Zemala/Zemala_Data/Notes_251202_174611.txt
+/sdcard/Zemala/Zemala_Data/Notes_251202_174900.txt
+/sdcard/Zemala/Zemala_Data/Notes_251202_175731.txt
+/sdcard/Zemala/Zemala_Data/Notes_251207_221535.txt
+/sdcard/Zemala/Zemala_Data/Notes_251208_002624.txt
+/sdcard/Zemala/Zemala_Data/Notes_251208_004949.txt
+/sdcard/Zemala/Zemala_Data/Notes_251208_141350.txt
+/sdcard/Zemala/Zemala_Data/Notes_251210_004052.txt
+/sdcard/Zemala/Zemala_Data/Notes_251210_140051.txt
+/sdcard/Zemala/Zemala_Data/Notes_251211_121255.txt
+/sdcard/Zemala/Zemala_Data/Notes_251211_183213.txt
+/sdcard/Zemala/Zemala_Data/Notes_251211_232727.txt
+/sdcard/Zemala/Zemala_Data/Notes_251213_144840.txt
+/sdcard/Zemala/Zemala_Data/Notes_251213_191707.txt
+/sdcard/Zemala/Zemala_Data/Notes_251214_123617.txt
+/sdcard/Zemala/Zemala_Data/Notes_251214_205223.txt
+/sdcard/Zemala/Zemala_Data/Notes_251214_205310.txt
+/sdcard/Zemala/Zemala_Data/Notes_251215_062434.txt
+/sdcard/Zemala/Zemala_Data/Notes_251218_170036.txt
+/sdcard/Zemala/Zemala_Data/Notes_251219_005104.txt
+/sdcard/Zemala/Zemala_Data/Notes_251219_005157.txt
+/sdcard/Zemala/Zemala_Data/Notes_251219_005319.txt
+/sdcard/Zemala/Zemala_Data/Notes_251219_005441.txt
+/sdcard/Zemala/Zemala_Data/Notes_251219_005500.txt
+/sdcard/Zemala/Zemala_Data/Notes_251219_011148.txt
+/sdcard/Zemala/Zemala_Data/Notes_251219_011215.txt
+/sdcard/Zemala/Zemala_Data/Notes_251219_011340.txt
+/sdcard/Zemala/Zemala_Data/Notes_251219_011433.txt
+/sdcard/Zemala/Zemala_Data/Notes_251219_011504.txt
+/sdcard/Zemala/Zemala_Data/Notes_251219_011529.txt
+/sdcard/Zemala/Zemala_Data/Notes_251219_011555.txt
+/sdcard/Zemala/Zemala_Data/Notes_251219_011611.txt
+/sdcard/Zemala/Zemala_Data/Notes_251219_011626.txt
+/sdcard/Zemala/Zemala_Data/Notes_251219_011659.txt
+/sdcard/Zemala/Zemala_Data/Notes_251219_011716.txt
+/sdcard/Zemala/Zemala_Data/Notes_251219_011735.txt
+/sdcard/Zemala/Zemala_Data/Notes_251219_011819.txt
+/sdcard/Zemala/Zemala_Data/Notes_251219_011845 (1).txt
+/sdcard/Zemala/Zemala_Data/Notes_251219_011845.txt
+/sdcard/Zemala/Zemala_Data/Notes_251220_141906 (1).txt
+/sdcard/Zemala/Zemala_Data/Notes_251220_141906.txt
+/sdcard/Zemala/Zemala_Data/Notes_251221_130436 (1).txt
+/sdcard/Zemala/Zemala_Data/Notes_251221_130436.txt
+/sdcard/Zemala/Zemala_Data/Notes_251222_094726.txt
+/sdcard/Zemala/Zemala_Data/Notes_251222_103419.txt
+/sdcard/Zemala/Zemala_Data/Notes_251222_172913.txt
+/sdcard/Zemala/Zemala_Data/Notes_251224_200148.txt
+/sdcard/Zemala/Zemala_Data/Notes_251225_121518.txt
+/sdcard/Zemala/Zemala_Data/Notes_251225_221020.txt
+/sdcard/Zemala/Zemala_Data/Notes_251225_221224.txt
+/sdcard/Zemala/Zemala_Data/Notes_251226_101134.txt
+/sdcard/Zemala/Zemala_Data/Notes_251226_101154.txt
+/sdcard/Zemala/Zemala_Data/Notes_251229_220050.txt
+/sdcard/Zemala/Zemala_Data/Notes_260103_121416.txt
+/sdcard/Zemala/Zemala_Data/Notes_260105_094558.txt
+/sdcard/Zemala/Zemala_Data/Notes_260105_190003.txt
+/sdcard/Zemala/Zemala_Data/Notes_260105_190128.txt
+/sdcard/Zemala/Zemala_Data/Notes_260109_105937.txt
+/sdcard/Zemala/Zemala_Data/Notes_260110_194532.txt
+/sdcard/Zemala/Zemala_Data/Notes_260110_211914.txt
+/sdcard/Zemala/Zemala_Data/Notes_260111_110447.txt
+/sdcard/Zemala/Zemala_Data/Notes_260113_091827.txt
+/sdcard/Zemala/Zemala_Data/Notes_260113_092015.txt
+/sdcard/Zemala/Zemala_Data/Notes_260114_160815.txt
+/sdcard/Zemala/Zemala_Data/Notes_260114_162147.txt
+/sdcard/Zemala/Zemala_Data/Notes_260114_165323.txt
+/sdcard/Zemala/Zemala_Data/Notes_260115_074834.txt
+/sdcard/Zemala/Zemala_Data/Notes_260115_173952.txt
+/sdcard/Zemala/Zemala_Data/Notes_260115_203416.txt
+/sdcard/Zemala/Zemala_Data/Notes_260115_203452.txt
+/sdcard/Zemala/Zemala_Data/Notes_260116_195453.txt
+/sdcard/Zemala/Zemala_Data/Notes_260119_134128.txt
+/sdcard/Zemala/Zemala_Data/Notes_260120_125747.txt
+/sdcard/Zemala/Zemala_Data/Notes_260120_145156.txt
+/sdcard/Zemala/Zemala_Data/Notes_260121_225816.txt
+/sdcard/Zemala/Zemala_Data/Notes_260121_225826.txt
+/sdcard/Zemala/Zemala_Data/Notes_260122_043152.txt
+/sdcard/Zemala/Zemala_Data/Notes_260127_174426.txt
+/sdcard/Zemala/Zemala_Data/Notes_260129_111332.txt
+/sdcard/Zemala/Zemala_Data/Notes_260207_082926.txt
+/sdcard/Zemala/Zemala_Data/Notes_260207_083320.txt
+/sdcard/Zemala/Zemala_Data/Notes_260213_143902.txt
+/sdcard/Zemala/Zemala_Data/Notes_260213_150015.txt
+/sdcard/Zemala/Zemala_Data/Notes_260217_005817.txt
+/sdcard/Zemala/Zemala_Data/Notes_260217_090237.txt
+/sdcard/Zemala/Zemala_Data/Notes_260217_175758.txt
+/sdcard/Zemala/Zemala_Data/Notes_260219_214850.txt
+/sdcard/Zemala/Zemala_Data/Notes_260220_014713.txt
+/sdcard/Zemala/Zemala_Data/Notes_260220_024509.txt
+/sdcard/Zemala/Zemala_Data/Notes_260220_043852.txt
+/sdcard/Zemala/Zemala_Data/Notes_260220_043932.txt
+/sdcard/Zemala/Zemala_Data/Notes_260220_044336.txt
+/sdcard/Zemala/Zemala_Data/Notes_260220_075604.txt
+/sdcard/Zemala/Zemala_Data/Notes_260220_075656.txt
+/sdcard/Zemala/Zemala_Data/Notes_260220_084420.txt
+/sdcard/Zemala/Zemala_Data/Notes_260223_132353.txt
+/sdcard/Zemala/Zemala_Data/Notes_260223_144326.txt
+/sdcard/Zemala/Zemala_Data/Notes_260224_005615.txt
+/sdcard/Zemala/Zemala_Data/Notes_260224_034935.txt
+/sdcard/Zemala/Zemala_Data/Notes_260224_040117.txt
+/sdcard/Zemala/Zemala_Data/Notes_260224_043647.txt
+/sdcard/Zemala/Zemala_Data/Notes_260224_052340.txt
+/sdcard/Zemala/Zemala_Data/Notes_260224_072106.txt
+/sdcard/Zemala/Zemala_Data/Notes_260224_080753.txt
+/sdcard/Zemala/Zemala_Data/Notes_260226_164940.txt
+/sdcard/Zemala/Zemala_Data/Notes_260226_181323.txt
+/sdcard/Zemala/Zemala_Data/Notes_260226_182405.txt
+/sdcard/Zemala/Zemala_Data/Notes_260226_184649.txt
+/sdcard/Zemala/Zemala_Data/Notes_260227_011421.txt
+/sdcard/Zemala/Zemala_Data/Notes_260303_033729.txt
+/sdcard/Zemala/Zemala_Data/Notes_260303_034221.txt
+/sdcard/Zemala/Zemala_Data/Notes_260303_122032.txt
+/sdcard/Zemala/Zemala_Data/Notes_260305_101716.txt
+/sdcard/Zemala/Zemala_Data/Notes_260317_205240.txt
+/sdcard/Zemala/Zemala_Data/Notes_260318_193116.txt
+/sdcard/Zemala/Zemala_Data/Notes_260320_093526.txt
+/sdcard/Zemala/Zemala_Data/Notes_260320_110752.txt
+/sdcard/Zemala/Zemala_Data/Notes_260320_121657.txt
+/sdcard/Zemala/Zemala_Data/Notes_260322_152906.txt
+/sdcard/Zemala/Zemala_Data/Notes_260322_162117.txt
+/sdcard/Zemala/Zemala_Data/Notes_260323_003210.txt
+/sdcard/Zemala/Zemala_Data/Notes_260323_122500 (1).txt
+/sdcard/Zemala/Zemala_Data/Notes_260323_122500.txt
+/sdcard/Zemala/Zemala_Data/Notes_260323_200900.txt
+/sdcard/Zemala/Zemala_Data/Notes_260324_145155.txt
+/sdcard/Zemala/Zemala_Data/Notes_260324_145946.txt
+/sdcard/Zemala/Zemala_Data/Notes_260324_170334.txt
+/sdcard/Zemala/Zemala_Data/Notes_260324_172348.txt
+/sdcard/Zemala/Zemala_Data/Notes_260324_232809.txt
+/sdcard/Zemala/Zemala_Data/Notes_260325_025912.txt
+/sdcard/Zemala/Zemala_Data/Notes_260327_193813.txt
+/sdcard/Zemala/Zemala_Data/Notes_260328_115600.txt
+/sdcard/Zemala/Zemala_Data/Notes_260328_163758.txt
+/sdcard/Zemala/Zemala_Data/Notes_260328_171135.txt
+/sdcard/Zemala/Zemala_Data/Notes_260331_152026.txt
+/sdcard/Zemala/Zemala_Data/Notes_260331_154852.txt
+/sdcard/Zemala/Zemala_Data/Notes_260402_150835.txt
+/sdcard/Zemala/Zemala_Data/Notes_260403_160308.txt
+/sdcard/Zemala/Zemala_Data/Notes_260404_190525.txt
+/sdcard/Zemala/Zemala_Data/Notes_260404_195132.txt
+/sdcard/Zemala/Zemala_Data/Notes_260407_135426.txt
+/sdcard/Zemala/Zemala_Data/Notes_260411_163859.txt
+/sdcard/Zemala/Zemala_Data/Notes_260411_190234 (1).txt
+/sdcard/Zemala/Zemala_Data/Notes_260411_190234.txt
+/sdcard/Zemala/Zemala_Data/Notes_260412_132056 (1).txt
+/sdcard/Zemala/Zemala_Data/Notes_260412_132056.txt
+/sdcard/Zemala/Zemala_Data/Notes_260412_151453 (1).txt
+/sdcard/Zemala/Zemala_Data/Notes_260412_151453.txt
+/sdcard/Zemala/Zemala_Data/Notes_260413_015412 (1).txt
+/sdcard/Zemala/Zemala_Data/Notes_260413_015412.txt
+/sdcard/Zemala/Zemala_Data/Notes_260413_154405 (1).txt
+/sdcard/Zemala/Zemala_Data/Notes_260413_154405.txt
+/sdcard/Zemala/Zemala_Data/Notes_260413_165421 (1).txt
+/sdcard/Zemala/Zemala_Data/Notes_260413_165421.txt
+/sdcard/Zemala/Zemala_Data/Notes_260414_075854 (1).txt
+/sdcard/Zemala/Zemala_Data/Notes_260414_075854 (2).txt
+/sdcard/Zemala/Zemala_Data/Notes_260414_075854.txt
+/sdcard/Zemala/Zemala_Data/Notes_260414_080533 (1).txt
+/sdcard/Zemala/Zemala_Data/Notes_260414_080533 (2).txt
+/sdcard/Zemala/Zemala_Data/Notes_260414_080533.txt
+/sdcard/Zemala/Zemala_Data/Notes_260414_083336 (1).txt
+/sdcard/Zemala/Zemala_Data/Notes_260414_083336 (2).txt
+/sdcard/Zemala/Zemala_Data/Notes_260414_083336.txt
+/sdcard/Zemala/Zemala_Data/Notes_260414_083350 (1).txt
+/sdcard/Zemala/Zemala_Data/Notes_260414_083350 (2).txt
+/sdcard/Zemala/Zemala_Data/Notes_260414_083350.txt
+/sdcard/Zemala/Zemala_Data/Notes_260414_093822 (1).txt
+/sdcard/Zemala/Zemala_Data/Notes_260414_093822 (2).txt
+/sdcard/Zemala/Zemala_Data/Notes_260414_093822.txt
+/sdcard/Zemala/Zemala_Data/Notes_260414_162725 (1).txt
+/sdcard/Zemala/Zemala_Data/Notes_260414_162725 (2).txt
+/sdcard/Zemala/Zemala_Data/Notes_260414_162725.txt
+/sdcard/Zemala/Zemala_Data/Notes_260414_203428 (1).txt
+/sdcard/Zemala/Zemala_Data/Notes_260414_203428 (2).txt
+/sdcard/Zemala/Zemala_Data/Notes_260414_203428.txt
+/sdcard/Zemala/Zemala_Data/Notes_260415_123103 (1).txt
+/sdcard/Zemala/Zemala_Data/Notes_260415_123103 (2).txt
+/sdcard/Zemala/Zemala_Data/Notes_260415_123103.txt
+/sdcard/Zemala/Zemala_Data/Notes_260415_125953 (1).txt
+/sdcard/Zemala/Zemala_Data/Notes_260415_125953 (2).txt
+/sdcard/Zemala/Zemala_Data/Notes_260415_125953.txt
+/sdcard/Zemala/Zemala_Data/Notes_260416_234632.txt
+/sdcard/Zemala/Zemala_Data/Notes_260417_011424 (1).txt
+/sdcard/Zemala/Zemala_Data/Notes_260417_011424.txt
+/sdcard/Zemala/Zemala_Data/Omnow_250811_172253.txt
+/sdcard/Zemala/Zemala_Data/Pflegeeinsatz _251129_090356.txt
+/sdcard/Zemala/Zemala_Data/Prepare_250730_003231.txt
+/sdcard/Zemala/Zemala_Data/Red Stonehenge_260418_001049.txt
+/sdcard/Zemala/Zemala_Data/Reddit beitrag_251019_213725.txt
+/sdcard/Zemala/Zemala_Data/Regel 1 turn der Text mein input_260327_192520.txt
+/sdcard/Zemala/Zemala_Data/Resonanz Schlüssel _260114_165450.txt
+/sdcard/Zemala/Zemala_Data/Resoöko 1_251016_113832.txt
+/sdcard/Zemala/Zemala_Data/SYSTEM‑INTEGRITY_260415_054952 (1).txt
+/sdcard/Zemala/Zemala_Data/SYSTEM‑INTEGRITY_260415_054952 (2).txt
+/sdcard/Zemala/Zemala_Data/SYSTEM‑INTEGRITY_260415_054952 (3).txt
+/sdcard/Zemala/Zemala_Data/SYSTEM‑INTEGRITY_260415_054952 (4).txt
+/sdcard/Zemala/Zemala_Data/SYSTEM‑INTEGRITY_260415_054952 (5).txt
+/sdcard/Zemala/Zemala_Data/SYSTEM‑INTEGRITY_260415_054952.txt
+/sdcard/Zemala/Zemala_Data/Skript_260407_153612.txt
+/sdcard/Zemala/Zemala_Data/Skriptsh - SH_Cluster_260407_154057.txt
+/sdcard/Zemala/Zemala_Data/Sn mich datein master K Google environment and 26s_260323_004641.txt
+/sdcard/Zemala/Zemala_Data/Spiralanalyse_250910_085225.sdocx
+/sdcard/Zemala/Zemala_Data/Spirale _250903_114534.sdocx
+/sdcard/Zemala/Zemala_Data/Spiralhelix_250903_114659.sdocx
+/sdcard/Zemala/Zemala_Data/Status _260415_052141 (1).txt
+/sdcard/Zemala/Zemala_Data/Status _260415_052141 (2).txt
+/sdcard/Zemala/Zemala_Data/Status _260415_052141.txt
+/sdcard/Zemala/Zemala_Data/System_pro_251202_173837.txt
+/sdcard/Zemala/Zemala_Data/TRAININGSLOOP_260415_060406 (1).txt
+/sdcard/Zemala/Zemala_Data/TRAININGSLOOP_260415_060406 (2).txt
+/sdcard/Zemala/Zemala_Data/TRAININGSLOOP_260415_060406.txt
+/sdcard/Zemala/Zemala_Data/TRANSPORTSTATUS-EXT_260415_054016 (1).txt
+/sdcard/Zemala/Zemala_Data/TRANSPORTSTATUS-EXT_260415_054016 (2).txt
+/sdcard/Zemala/Zemala_Data/TRANSPORTSTATUS-EXT_260415_054016.txt
+/sdcard/Zemala/Zemala_Data/Test last Screenshot _260413_184817 (1).txt
+/sdcard/Zemala/Zemala_Data/Test last Screenshot _260413_184817.txt
+/sdcard/Zemala/Zemala_Data/Test same _260413_181234 (1).txt
+/sdcard/Zemala/Zemala_Data/Test same _260413_181234.txt
+/sdcard/Zemala/Zemala_Data/Thema und dings_250711_154112.txt
+/sdcard/Zemala/Zemala_Data/Themenanker Master-Kontext_260305_011058.txt
+/sdcard/Zemala/Zemala_Data/Unianalyse_251022_113832.txt
+/sdcard/Zemala/Zemala_Data/Verbindung in gemini App unterbrochen_260411_163909 (1).txt
+/sdcard/Zemala/Zemala_Data/Verbindung in gemini App unterbrochen_260411_163909.txt
+/sdcard/Zemala/Zemala_Data/Von Weltrettung  1407 2015_250714_201929.txt
+/sdcard/Zemala/Zemala_Data/Von Weltrettung 1107 spirituelle dimension_250720_111038.txt
+/sdcard/Zemala/Zemala_Data/Von Weltrettung 1207_250712_153802.txt
+/sdcard/Zemala/Zemala_Data/Von Weltrettung 13 07_250713_165623.txt
+/sdcard/Zemala/Zemala_Data/Von Weltrettung 1407_250714_164432.txt
+/sdcard/Zemala/Zemala_Data/Von Weltrettung 1507_250715_180514.txt
+/sdcard/Zemala/Zemala_Data/Von Weltrettung 1607_250716_094713.txt
+/sdcard/Zemala/Zemala_Data/X_250817_120106.txt
+/sdcard/Zemala/Zemala_Data/Yobru_250730_001910.txt
+/sdcard/Zemala/Zemala_Data/Youtube_250729_234806.txt
+/sdcard/Zemala/Zemala_Data/ZELLENSTATUS-EXT_260415_053838 (1).txt
+/sdcard/Zemala/Zemala_Data/ZELLENSTATUS-EXT_260415_053838 (2).txt
+/sdcard/Zemala/Zemala_Data/ZELLENSTATUS-EXT_260415_053838.txt
+/sdcard/Zemala/Zemala_Data/ZEMALA HYPERSTRUKTUR TECHNISCHES ARCHITEKTUR-DESI_260412_152411 (1).txt
+/sdcard/Zemala/Zemala_Data/ZEMALA HYPERSTRUKTUR TECHNISCHES ARCHITEKTUR-DESI_260412_152411.txt
+/sdcard/Zemala/Zemala_Data/Zeitung_250730_003203.txt
+/sdcard/Zemala/Zemala_Data/Zemala_260115_012332.txt
+/sdcard/Zemala/Zemala_Data/Zemala_Master_Transfer_Status_260414_053631 (1).txt
+/sdcard/Zemala/Zemala_Data/Zemala_Master_Transfer_Status_260414_053631.txt
+/sdcard/Zemala/Zemala_Data/Zemala_Vollzug_100_Status_260412_232039 (1).txt
+/sdcard/Zemala/Zemala_Data/Zemala_Vollzug_100_Status_260412_232039.txt
+/sdcard/Zemala/Zemala_Data/Zweiter Kontakt Manuela Rossa _250819_134941.txt
+/sdcard/Zemala/Zemala_Data/Zwischenspeicher 97_250710_094943.txt
+/sdcard/Zemala/Zemala_Data/foerderrichtlinie_zum_sonderprogramm_wohnraum_fuer_251031_173301.txt
+/sdcard/Zemala/Zemala_Data/narrative fibel - Google Docs_251016_153344.txt
+/sdcard/Zemala/Zemala_Data/️ Cluster-Master-Protokoll 445 Uhr_260409_043807.txt
+/sdcard/Zemala/Zemala_Root/archive/test_active.json
+/sdcard/Zemala/exports/data.json
+/sdcard/Zemala/flur/chat1.txt
+/sdcard/Zemala/flur/test.txt
+/sdcard/Zemala/ledger/log.txt
+/sdcard/Zemala/meta/heartbeat.json
+/sdcard/Zemala/mikro/status.json
+/sdcard/Zemala/processed/halloevent_2.txt
+/sdcard/Zemala/processed/halloevent_260513_215645.txt

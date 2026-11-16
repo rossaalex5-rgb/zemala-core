@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ZEMALA GOLD - MARIE COCKPIT</title>
+    <style>
+        body { font-family: monospace; background: #050505; color: #fbbc05; max-width: 800px; margin: auto; padding: 20px; }
+        #chatbox { border: 1px solid #d4af37; height: 400px; overflow-y: scroll; padding: 20px; background: #0a0a0a; margin-bottom: 20px; border-radius: 8px; }
+        .msg { margin-bottom: 15px; padding: 10px; border-radius: 5px; }
+        .user { background: #1a1a1a; text-align: right; color: #ffffff; }
+        .bot { border-left: 5px solid #d4af37; background: #0f0f0f; }
+        input { width: 80%; padding: 12px; background: #111; border: 1px solid #333; color: gold; border-radius: 5px; }
+        button { padding: 12px; background: #d4af37; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <h1>ZEMALA // MARIE COCKPIT</h1>
+    <div id="chatbox"></div>
+    <form onsubmit="send(event)">
+        <input type="text" id="msgIn" placeholder="Befehl..." autocomplete="off">
+        <button type="submit">SENDEN</button>
+    </form>
+    <script>
+        function send(e) {
+            e.preventDefault();
+            var input = document.getElementById("msgIn");
+            var box = document.getElementById("chatbox");
+            if (!input.value.trim()) return;
+            box.innerHTML += '<div class="msg user"><b>DU:</b> ' + input.value + '</div>';
+            var fd = new FormData(); fd.append("prompt", input.value);
+            input.value = "";
+            fetch("/ask", { method: "POST", body: fd })
+            .then(r => r.json()).then(d => {
+                box.innerHTML += '<div class="msg bot"><b>MARIE:</b> ' + d.response + '</div>';
+                box.scrollTop = box.scrollHeight;
+            });
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "task_id": "test001",
+  "tasktype": "jsontransform",
+  "input": {
+    "message": "Hello World"
+  },
+  "allowed_actions": ["transform"],
+  "outputformat": "json",
+  "allow_escalation": true
+}

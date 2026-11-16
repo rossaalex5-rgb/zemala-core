@@ -1,0 +1,11 @@
+{
+  "task_id": "task1",
+  "tasktype": "jsontransform",
+  "input": {
+    "message": "Hello from Task 1",
+    "values": [10, 20, 30]
+  },
+  "allowed_actions": ["transform"],
+  "outputformat": "json",
+  "allow_escalation": true
+}

@@ -1,0 +1,3 @@
+{"status": "genesis_block_v29_hyper_singularity", "takt": 3.47, "timestamp": 1785955263.3378048}
+{"takt": 3.47, "takt_nummer": 1, "akku_prozent": 73.0, "akku_temperatur": 34.9, "marie_signal": "Aktiv", "payload": "Hyper-Singularity V29. Marie: Aktiv | Akku: 73.0% (34.9\u00b0C)", "sha256": "df976076fc7cdb53af8c0681fdd1fa28fbf3248b57d93dd93e8c90f5b5122c7c", "timestamp": 1785955264.222482}
+{"takt": 3.47, "takt_nummer": 2, "akku_prozent": 73.0, "akku_temperatur": 34.9, "marie_signal": "Aktiv", "payload": "Hyper-Singularity V29. Marie: Aktiv | Akku: 73.0% (34.9\u00b0C)", "sha256": "825415ed7a8d001e96ae13d42d1321b43a7e771037d5fac5b8732f93d619f9ae", "timestamp": 1785955306.3853314}

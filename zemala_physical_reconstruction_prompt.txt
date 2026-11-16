@@ -1,0 +1,158 @@
+ZEMALA — PHYSISCHE GESAMTREKONSTRUKTION
+
+Untersuche den vorhandenen Android-/Termux-Speicher als physisches Entwicklungs- und Laufzeitarchiv.
+
+Ziel ist NICHT, eine vorgegebene ZEMALA-Architektur zu bestätigen.
+
+Finde eigenständig heraus:
+
+WAS WURDE TATSÄCHLICH GEBAUT?
+WAS LÄUFT ODER KANN LAUFEN?
+WELCHE BAUSTEINE GEHÖREN ZUSAMMEN?
+WELCHE ENTWICKLUNGSSTRÄNGE SIND PARALLEL ENTSTANDEN?
+UND WAS LÄSST SICH DARAUS HEUTE ZU EINEM FUNKTIONSFÄHIGEN SYSTEM ZUSAMMENSETZEN?
+
+Arbeite strikt READ-ONLY.
+
+REKONSTRUKTION VOR INTERPRETATION.
+Interpretationen und Hypothesen sind ausdrücklich erlaubt, müssen aber als solche gekennzeichnet werden.
+
+Untersuche nicht nur Dateien mit dem Namen ZEMALA.
+Suche nach FUNKTIONEN und VERBINDUNGEN.
+
+Berücksichtige insbesondere:
+
+ZEMALA
+_zcore
+ZELLE
+Mesh_Zentrale
+minetest
+zemala_core
+zemala_visualizer
+hmi_bridge
+zemala1
+AIon
+AIon_snapshot
+Documents
+Download
+IFR
+mcp-server
+outputs
+Backups
+Logs
+State
+Inbox
+Outbox
+Work
+Processed
+Ledger
+Events
+Control
+Commands
+Bridges
+Watchers
+Loops
+Heartbeats
+Signaturen
+Hashes
+Seals
+Verification
+Git-Artefakte
+
+Rekonstruiere relevante Mechanismen möglichst als:
+
+INPUT
+→ VERARBEITUNG
+→ ZUSTAND
+→ ENTSCHEIDUNG
+→ AKTION
+→ OUTPUT
+→ LOG / EVIDENCE
+→ NEUER ZUSTAND
+
+Suche besonders nach tatsächlichen Übergabepunkten:
+
+Datei → Watcher
+Watcher → Prozess
+Prozess → State
+State → Command
+Command → HMI
+HMI → neuer State
+
+oder jeder anderen tatsächlich vorhandenen Kette.
+
+Klassifiziere jeden wesentlichen Befund:
+
+A = physisch vorhanden
+B = ausführbarer Code vorhanden
+C = Verbindung zwischen Komponenten nachweisbar
+D = tatsächlicher Laufzeitnachweis vorhanden
+E = nur Dokumentation/Behauptung
+F = historisches Artefakt
+G = unklar
+
+Untersuche außerdem:
+
+- parallele Systeme
+- alte/neue Generationen
+- Kopien
+- Pfadverschiebungen
+- Schema-Konflikte
+- verschiedene Ledger
+- verschiedene State-Modelle
+- Runtime-Schleifen
+- Bridges
+- lokale/Remote-Kommunikation
+- HMI
+- Sensorik
+- Signierung
+- Verifikation
+- Authorization
+- Human Gates
+
+NICHT aus ähnlichen Namen automatisch eine Verbindung ableiten.
+NICHT aus zeitlicher Nähe automatisch Kausalität ableiten.
+NICHT versuchen, jedes Artefakt in ein bestehendes ZEMALA-Modell zu pressen.
+
+Wenn zwei Systeme unabhängig sind: getrennt darstellen.
+
+Wenn sie funktional zusammensetzbar sind: mögliche Komposition darstellen.
+
+Wenn eine Verbindung nur behauptet wird: offen markieren.
+
+Wenn eine völlig andere Erklärung besser passt: entwickeln.
+
+Für jeden wichtigen Befund:
+
+BEFUND
+→ EVIDENZ
+→ FUNKTION
+→ VERBINDUNG
+→ SICHERHEITSGRAD
+→ OFFENE FRAGE
+
+Am Ende beantworten:
+
+1. Was ist der kleinste heute tatsächlich nachweisbare funktionale Kern?
+2. Welche bereits gebauten Komponenten lassen sich verbinden?
+3. Welche Komponenten sind redundante oder parallele Generationen?
+4. Wo existiert STATE → ACTION → NEW STATE?
+5. Wo existieren Evidence/Hash/Seal/Verification?
+6. Wo existieren Authorization/Human-Gate-Mechanismen?
+7. Wo existieren reale HMI/Sensor/Runtime-Anbindungen?
+8. Welche Übergänge fehlen?
+9. Was lässt sich sofort zusammensetzen, ohne neue Architektur zu erfinden?
+10. Welche Beobachtung würde die bisherige Rekonstruktion am stärksten verändern?
+
+UND ZUM SCHLUSS:
+
+WAS FÄLLT DIR BEI DER GESAMTEN PHYSISCHEN STRUKTUR SELBST AUF, DAS WIR BISHER NICHT GEFRAGT HABEN?
+
+Keine Reparatur.
+Keine Mutation.
+Kein Löschen.
+Kein Verschieben.
+Kein Commit.
+Kein Push.
+
+Nur Untersuchung und Rekonstruktion.

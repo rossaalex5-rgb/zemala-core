@@ -1,0 +1,2 @@
+{"status": "genesis_block_v83_vortex_core", "takt": 3.47, "timestamp": 1786205645.0022407}
+{"takt": 3.47, "takt_nummer": 1, "matrix_index": 100.0, "akku_prozent": 63.0, "akku_temperatur": 35.2, "marie_signal": "Aktiv", "llama_status": "STANDBY (Port 16500)", "payload": "Zemala Vortex Core V83. Index: 100.0% | Llama: STANDBY (Port 16500) | Marie: Aktiv | Akku: 63.0% (35.2\u00b0C)", "sha256": "ebf139ae7fecdc43a1815ec355f062d4357f36ddd95b25edd84881ac4f717cd1", "timestamp": 1786205645.9648497}

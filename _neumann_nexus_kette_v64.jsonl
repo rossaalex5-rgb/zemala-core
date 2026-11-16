@@ -1,0 +1,2 @@
+{"status": "genesis_block_v64_alpha_core", "takt": 3.47, "timestamp": 1786204298.6138592}
+{"takt": 3.47, "takt_nummer": 1, "matrix_index": 99.7, "akku_prozent": 71.0, "akku_temperatur": 35.0, "marie_signal": "Aktiv", "llama_status": "STANDBY (Port 16500)", "payload": "Zemala Alpha Core V64. Index: 99.7% | Llama: STANDBY (Port 16500) | Marie: Aktiv | Akku: 71.0% (35.0\u00b0C)", "sha256": "bd3911027d160accbefb72be5be1761039accf4f52501a1c1637e57eb330f1b4", "timestamp": 1786204299.8431945}

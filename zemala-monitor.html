@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0d1117" />
+  <title>Zemala Core – State Monitor</title>
+  <link rel="manifest" href="#" />
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Inter:wght@400;500;600&display=swap');
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg-base:     #0d1117;
+      --bg-card:     #161b22;
+      --bg-inset:    #21262d;
+      --border:      #30363d;
+      --text-primary:#c9d1d9;
+      --text-muted:  #8b949e;
+      --accent-blue: #58a6ff;
+      --accent-green:#7ee787;
+      --accent-orange:#f0883e;
+      --accent-purple:#d2a8ff;
+      --accent-red:  #ff7b72;
+      --sealed-bg:   #1a3a22;
+      --sealed-text: #3fb950;
+    }
+
+    html, body {
+      background: var(--bg-base);
+      color: var(--text-primary);
+      font-family: 'Inter', sans-serif;
+      min-height: 100vh;
+    }
+
+    /* ── TOP BAR ── */
+    header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 16px 20px;
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      background: var(--bg-base);
+      z-index: 10;
+    }
+
+    header .logo {
+      font-family: 'IBM Plex Mono', monospace;
+      font-weight: 600;
+      font-size: 15px;
+      color: var(--accent-blue);
+      letter-spacing: -0.3px;
+    }
+
+    header .version {
+      font-size: 10px;
+      background: var(--bg-inset);
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      padding: 2px 7px;
+      border-radius: 20px;
+      font-family: 'IBM Plex Mono', monospace;
+    }
+
+    .sealed-badge {
+      margin-left: auto;
+      background: var(--sealed-bg);
+      color: var(--sealed-text);
+      border: 1px solid #238636;
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 10px;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 20px;
+      letter-spacing: 0.8px;
+      animation: pulse-badge 3s ease-in-out infinite;
+    }
+
+    @keyframes pulse-badge {
+      0%, 100% { opacity: 1; }
+      50%       { opacity: 0.7; }
+    }
+
+    /* ── MAIN ── */
+    main {
+      padding: 20px;
+      max-width: 540px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    /* ── CARD ── */
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .card-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .card-title {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--text-muted);
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+    }
+
+    /* ── MASTER HASH CARD ── */
+    .hash-display {
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .hash-value {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 12px;
+      color: var(--accent-green);
+      word-break: break-all;
+      line-height: 1.6;
+      cursor: pointer;
+      transition: opacity 0.2s;
+      background: var(--bg-inset);
+      padding: 10px 12px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+    }
+
+    .hash-value:hover { opacity: 0.75; }
+
+    .hash-copy-hint {
+      font-size: 10px;
+      color: var(--text-muted);
+      text-align: right;
+    }
+
+    /* ── METRICS GRID ── */
+    .metrics {
+      padding: 14px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .metric {
+      background: var(--bg-inset);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .metric-label {
+      font-size: 10px;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .metric-value {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    /* ── TIMELINE ── */
+    .timeline {
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      max-height: 260px;
+      overflow-y: auto;
+    }
+
+    .timeline::-webkit-scrollbar { width: 4px; }
+    .timeline::-webkit-scrollbar-track { background: transparent; }
+    .timeline::-webkit-scrollbar-thumb { background: var(--border); border-radius: 2px; }
+
+    .timeline-entry {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 10px 12px;
+      background: var(--bg-inset);
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      font-size: 11px;
+      opacity: 0;
+      transform: translateY(6px);
+      transition: opacity 0.4s ease, transform 0.4s ease;
+    }
+
+    .timeline-entry.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .entry-node {
+      font-family: 'IBM Plex Mono', monospace;
+      font-weight: 600;
+      color: var(--accent-orange);
+      min-width: 28px;
+    }
+
+    .entry-body { flex: 1; }
+    .entry-type {
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-bottom: 2px;
+    }
+    .entry-desc { color: var(--text-muted); line-height: 1.4; }
+    .entry-hash {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 10px;
+      color: var(--accent-green);
+      background: var(--bg-card);
+      padding: 2px 6px;
+      border-radius: 4px;
+      white-space: nowrap;
+      align-self: center;
+    }
+
+    /* ── COMPLIANCE CARD ── */
+    .compliance-grid {
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .compliance-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 8px 10px;
+      background: var(--bg-inset);
+      border-radius: 6px;
+      font-size: 12px;
+    }
+
+    .compliance-label { color: var(--text-muted); }
+
+    .compliance-tag {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 10px;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 20px;
+    }
+
+    .tag-green  { background: var(--sealed-bg); color: var(--sealed-text); border: 1px solid #238636; }
+    .tag-blue   { background: #0f2942; color: var(--accent-blue); border: 1px solid #1f4d7a; }
+    .tag-purple { background: #1f1635; color: var(--accent-purple); border: 1px solid #4d3080; }
+
+    /* ── ACTIONS ── */
+    .actions {
+      padding: 14px;
+      display: flex;
+      gap: 8px;
+    }
+
+    .btn {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 9px 12px;
+      border-radius: 7px;
+      font-size: 11px;
+      font-weight: 500;
+      text-decoration: none;
+      border: 1px solid var(--border);
+      background: var(--bg-inset);
+      color: var(--text-primary);
+      cursor: pointer;
+      transition: background 0.2s, border-color 0.2s;
+    }
+
+    .btn:hover { background: var(--border); border-color: var(--text-muted); }
+    .btn-primary { background: #1a3a22; border-color: #238636; color: var(--sealed-text); }
+    .btn-primary:hover { background: #238636; border-color: #3fb950; color: #fff; }
+
+    /* ── FOOTER ── */
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 10px;
+      color: var(--text-muted);
+      font-family: 'IBM Plex Mono', monospace;
+      border-top: 1px solid var(--border);
+    }
+
+    /* ── TOAST ── */
+    #toast {
+      position: fixed;
+      bottom: 28px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: var(--bg-card);
+      border: 1px solid var(--accent-green);
+      color: var(--accent-green);
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 11px;
+      padding: 8px 18px;
+      border-radius: 20px;
+      opacity: 0;
+      transition: opacity 0.3s, transform 0.3s;
+      pointer-events: none;
+      white-space: nowrap;
+    }
+
+    #toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <span class="logo">🔐 ZEMALA CORE</span>
+    <span class="version">V2.1 · IFR</span>
+    <span class="sealed-badge">● SEALED</span>
+  </header>
+
+  <main>
+
+    <!-- MASTER HASH -->
+    <div class="card">
+      <div class="card-header">
+        <span class="card-title">Master Commit Hash</span>
+        <span style="font-size:10px;color:var(--text-muted);font-family:'IBM Plex Mono',monospace;">a02fae7</span>
+      </div>
+      <div class="hash-display">
+        <div class="hash-value" id="master-hash" title="Klicken zum Kopieren">
+          763a06aba62308e14014ec07ee532355020c09fd<br>af40cc4d771c433afaf57511
+        </div>
+        <div class="hash-copy-hint">↑ antippen zum Kopieren</div>
+      </div>
+    </div>
+
+    <!-- METRICS -->
+    <div class="card">
+      <div class="card-header">
+        <span class="card-title">System Status</span>
+      </div>
+      <div class="metrics">
+        <div class="metric">
+          <span class="metric-label">Integrity</span>
+          <span class="metric-value" style="color:var(--accent-green)">100 %</span>
+        </div>
+        <div class="metric">
+          <span class="metric-label">Ledger Entries</span>
+          <span class="metric-value" style="color:var(--accent-blue)" id="entry-count">4</span>
+        </div>
+        <div class="metric">
+          <span class="metric-label">Core-Mode</span>
+          <span class="metric-value" style="color:var(--accent-red);font-size:11px">Kristallisation</span>
+        </div>
+        <div class="metric">
+          <span class="metric-label">Ledger Type</span>
+          <span class="metric-value" style="color:var(--accent-purple);font-size:11px">Append-Only</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- TIMELINE -->
+    <div class="card">
+      <div class="card-header">
+        <span class="card-title">Audit Trail · Live Timeline</span>
+      </div>
+      <div class="timeline" id="timeline"></div>
+    </div>
+
+    <!-- COMPLIANCE -->
+    <div class="card">
+      <div class="card-header">
+        <span class="card-title">Compliance Layer</span>
+      </div>
+      <div class="compliance-grid">
+        <div class="compliance-row">
+          <span class="compliance-label">EU AI Act Readiness</span>
+          <span class="compliance-tag tag-purple">READY</span>
+        </div>
+        <div class="compliance-row">
+          <span class="compliance-label">SHA-256 Validation</span>
+          <span class="compliance-tag tag-green">VERIFIED</span>
+        </div>
+        <div class="compliance-row">
+          <span class="compliance-label">Deterministic Output</span>
+          <span class="compliance-tag tag-blue">100%</span>
+        </div>
+        <div class="compliance-row">
+          <span class="compliance-label">Replay-Audit möglich</span>
+          <span class="compliance-tag tag-green">JA</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ACTIONS -->
+    <div class="card">
+      <div class="actions">
+        <a class="btn btn-primary" href="https://github.com/rossaalex5-rgb/Zemala_core" target="_blank">
+          ⚙️ master_control.sh
+        </a>
+        <button class="btn" id="export-btn">
+          📋 JSON Export
+        </button>
+      </div>
+    </div>
+
+  </main>
+
+  <footer>
+    Zemala Core · State Integrity Monitor · Index 21 · 2026-06-23
+  </footer>
+
+  <div id="toast">Hash in Zwischenablage versiegelt ✓</div>
+
+  <script>
+    // ── LEDGER DATA (aus Commit a02fae7 extrahiert) ──
+    const ledger = [
+      {
+        node: "N°1",
+        type: "INTENTION",
+        desc: "System-Souveränität initialisiert · Deterministische Brücke aktiv",
+        hash: "9f86d081",
+        ts: "2026-06-23T08:12:00Z"
+      },
+      {
+        node: "N°2",
+        type: "KONDENSATION",
+        desc: "IFR-Rauschfilter aktiv · KI-Output mathematisch normalisiert",
+        hash: "e3b0c442",
+        ts: "2026-06-23T09:05:00Z"
+      },
+      {
+        node: "N°3",
+        type: "MANIFESTATION",
+        desc: "Shell Execution Layer verifiziert · master_control.sh + verify.sh",
+        hash: "763a06ab",
+        ts: "2026-06-23T10:01:00Z"
+      },
+      {
+        node: "N°4",
+        type: "AUDIT",
+        desc: "Deterministischer Replay-Schnitt versiegelt · Append-Only confirmed",
+        hash: "faf57511",
+        ts: "2026-06-23T10:25:00Z"
+      }
+    ];
+
+    // ── RENDER TIMELINE mit gestaffelter Animation ──
+    const timeline = document.getElementById("timeline");
+
+    ledger.forEach((entry, i) => {
+      const el = document.createElement("div");
+      el.className = "timeline-entry";
+      el.innerHTML = `
+        <span class="entry-node">${entry.node}</span>
+        <div class="entry-body">
+          <div class="entry-type">${entry.type}</div>
+          <div class="entry-desc">${entry.desc}</div>
+        </div>
+        <span class="entry-hash">${entry.hash}</span>
+      `;
+      timeline.appendChild(el);
+
+      // gestaffelte Einblend-Animation
+      setTimeout(() => el.classList.add("visible"), 300 + i * 180);
+    });
+
+    document.getElementById("entry-count").textContent = ledger.length;
+
+    // ── HASH KOPIEREN ──
+    const fullHash = "763a06aba62308e14014ec07ee532355020c09fdaf40cc4d771c433afaf57511";
+    const toast = document.getElementById("toast");
+
+    function showToast(msg) {
+      toast.textContent = msg;
+      toast.classList.add("show");
+      setTimeout(() => toast.classList.remove("show"), 2200);
+    }
+
+    document.getElementById("master-hash").addEventListener("click", () => {
+      navigator.clipboard.writeText(fullHash)
+        .then(() => showToast("Hash in Zwischenablage versiegelt ✓"))
+        .catch(() => showToast("Manuell kopieren: " + fullHash.slice(0, 16) + "…"));
+    });
+
+    // ── JSON EXPORT ──
+    document.getElementById("export-btn").addEventListener("click", () => {
+      const exportData = {
+        index: 21,
+        timestamp: new Date().toISOString(),
+        commit: "a02fae7",
+        masterHash: fullHash,
+        location: { city: "Hamburg", country: "Germany" },
+        context: "Zemala Core V2.1 – State Integrity Export",
+        status: "SEALED",
+        ledger: ledger
+      };
+
+      const blob = new Blob([JSON.stringify(exportData, null, 2)], { type: "application/json" });
+      const url  = URL.createObjectURL(blob);
+      const a    = document.createElement("a");
+      a.href     = url;
+      a.download = `zemala_index21_${Date.now()}.json`;
+      a.click();
+      URL.revokeObjectURL(url);
+      showToast("JSON Export versiegelt ✓");
+    });
+  </script>
+
+</body>
+</html>

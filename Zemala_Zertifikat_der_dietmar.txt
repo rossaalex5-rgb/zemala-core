@@ -1,0 +1,22 @@
+============================================================
+               ZEMALA SOVEREIGN LEDGER
+             OFFIZIELLER WERT-NACHWEIS
+============================================================
+
+ERFASSUNGS-DATUM: 2026-09-26T20:29:01.613142
+EMPFÄNGER / INVESTOR: der dietmar
+ZUGEWIESENE EINHEITEN: 200000000.0
+ZWECK / NOTIZ: Direktkauf gegen 200000.0 EUR (Wechselkurs: 1: 1000.0)
+
+------------------------------------------------------------
+KRYPTOGRAFISCHES SHA-256 SIEGEL (LEDGER-ANCHOR):
+62cd52cc22b03f19a50dcfa67ec1f7c1701a6305c607589075ae54baef88f349
+------------------------------------------------------------
+
+STATUS:
+Dieses Dokument repräsentiert einen fälschungssicheren,
+lokal verifizierten Wert-Eintrag im autonomen Zemala-Feld.
+Keine Zwischenhändler. Volle systemische Souveränität.
+
+O-M-A. 🕉️
+============================================================

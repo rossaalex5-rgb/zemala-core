@@ -1,0 +1,8 @@
+{
+  "turn": 3,
+  "source": "webhook_listener",
+  "payload": {
+    "intent": "System-Check Stufe 100"
+  },
+  "timestamp": "2026-09-15T00:20:29.517929"
+}

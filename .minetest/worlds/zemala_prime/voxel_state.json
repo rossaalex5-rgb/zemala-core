@@ -1,0 +1,78 @@
+{
+  "status": "12_OF_12_PASS",
+  "total_blocks": 12,
+  "blocks": [
+    {
+      "sequence": 1,
+      "node_id": "zemala-core-node",
+      "event_type": "genesis",
+      "seal": "c1dab8e3a5d300df8d3fd27cb3f896c961c27b587505ffcdacf46870a57b05d2"
+    },
+    {
+      "sequence": 2,
+      "node_id": "zemala-core-node",
+      "event_type": "clean_run",
+      "seal": "f1f8ba767957b3cf41b65c641f5906b026c40c1c4ea226a7349c36425f637415"
+    },
+    {
+      "sequence": 3,
+      "node_id": "zemala-core-node",
+      "event_type": "architecture_update",
+      "seal": "35ab3b9764a3fc2a6d75a4248299fe90aa76f50b8f65909773213683baa3cd3d"
+    },
+    {
+      "sequence": 4,
+      "node_id": "zemala-core-node",
+      "event_type": "idempotence_governance",
+      "seal": "9bb29b80fb708395500e627a2da9de89a075ad83fffedf474378c83ec5b92be1"
+    },
+    {
+      "sequence": 5,
+      "node_id": "zemala-core-node",
+      "event_type": "state_verification_governance",
+      "seal": "992d3c8a2a0b32487d1a0ee1b46907771d18e525db4ef46f83cf7fbbd119eb7e"
+    },
+    {
+      "sequence": 6,
+      "node_id": "zemala-core-node",
+      "event_type": "fault_tolerance_governance",
+      "seal": "c2139c6bd916310c1d5970fa0ed0435b4a17bcc58f9c1c7fdc6b2d697415d5ef"
+    },
+    {
+      "sequence": 7,
+      "node_id": "zemala-core-node",
+      "event_type": "access_control_governance",
+      "seal": "1334e308101ef7d7c5ce2796fbfd5ceefb57d5444ad275efab9278e5096a396e"
+    },
+    {
+      "sequence": 8,
+      "node_id": "zemala-core-node",
+      "event_type": "external_metric_ingest",
+      "seal": "afcb3c539501dbdb7f81bf292ad86a187fb4dd76ac43846489c9678bd3e3afdf"
+    },
+    {
+      "sequence": 9,
+      "node_id": "zemala-core-node",
+      "event_type": "external_metric_ingest",
+      "seal": "047295d7c37eb2905e47b8a45d7a5511a83403edcaa7f9522f2488800df53617"
+    },
+    {
+      "sequence": 10,
+      "node_id": "zemala-core-node",
+      "event_type": "external_metric_ingest",
+      "seal": "422bb1e2b81d1a2983bdb6821089036eca21ef6d39daaff7182096a90dc1aa03"
+    },
+    {
+      "sequence": 11,
+      "node_id": "zemala-core-node",
+      "event_type": "ledger_block",
+      "seal": "c38ea6f87514a61a42cd4c91f016af69f8c9bdaab71993d1605baad0ae03c093"
+    },
+    {
+      "sequence": 12,
+      "node_id": "zemala-core-node",
+      "event_type": "integration_test",
+      "seal": "4df4c7bdcf6083c8cb35218b1b60b4fa1f4fd5af789cb69b3ece75270a3aa4aa"
+    }
+  ]
+}

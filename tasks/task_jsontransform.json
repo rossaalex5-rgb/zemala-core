@@ -1,0 +1,11 @@
+{
+  "task_id": "json001",
+  "tasktype": "jsontransform",
+  "input": {
+    "message": "Transformiere diese Nachricht",
+    "value": 42
+  },
+  "allowed_actions": ["transform"],
+  "outputformat": "json",
+  "allow_escalation": true
+}

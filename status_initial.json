@@ -1,0 +1,16 @@
+{
+    "version": "100.0",
+    "takt_intervall": 3.47,
+    "gesamte_takte": 156,
+    "matrix_index": 100.0,
+    "letzter_hardware_wert": 74.0,
+    "letzte_temperatur": 30.7,
+    "letzter_sha256": "c381b29041a8e7078bf4474c24ced8b7ecea3a0c141aa67c013f81ac3102af18",
+    "letzter_sync_status": "SYNC OK @ Takt 156",
+    "ketten_status": "VALID",
+    "letztes_marie_signal": "Aktiv",
+    "llama_status": "STANDBY (Port 16500)",
+    "dashboard_url": "http://127.0.0.1:3447/",
+    "system_status": "ZEMALA STUFE 100 - MASTER-CORE VOLLENDET [O-M-A]",
+    "letzte_aktualisierung": 1789660056.1585975
+}

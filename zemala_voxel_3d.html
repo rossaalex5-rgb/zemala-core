@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>ZEMALA 3D Voxel Sovereign Chain</title>
+    <style>
+        body {
+            margin: 0;
+            background-color: #050505;
+            color: #00ffcc;
+            font-family: monospace;
+            overflow: hidden;
+        }
+        #info {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            z-index: 100;
+            background: rgba(0, 0, 0, 0.8);
+            padding: 15px;
+            border: 1px solid #00ffcc;
+            border-radius: 6px;
+            pointer-events: none;
+            max-width: 350px;
+        }
+        h1 {
+            margin: 0 0 5px 0;
+            font-size: 18px;
+            color: #58a6ff;
+        }
+        .sub {
+            font-size: 12px;
+            color: #8b949e;
+        }
+        #canvas-container {
+            width: 100vw;
+            height: 100vh;
+        }
+    </style>
+    <!-- Three.js CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+    <div id="info">
+        <h1>ZEMALA 3D Voxel Matrix</h1>
+        <div class="sub">Spatial Ledger Chain (12 Blocks)</div>
+        <div id="details" style="margin-top: 10px; font-size: 11px; color: #7ee787;">Hover over a voxel block...</div>
+    </div>
+    <div id="canvas-container"></div>
+
+    <script>
+        const ledgerData = [{"index": 0, "timestamp": "2026-11-16T11:48:32.251116+00:00", "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000", "payload": {"event": "genesis", "status": "initialized"}, "hash": "c1dab8e3a5d300df8d3fd27cb3f896c961c27b587505ffcdacf46870a57b05d2"}, {"index": 1, "timestamp": "2026-11-16T11:48:32.251561+00:00", "previous_hash": "c1dab8e3a5d300df8d3fd27cb3f896c961c27b587505ffcdacf46870a57b05d2", "payload": {"event": "clean_run", "message": "Sauberer Durchlauf erfolgreich initialisiert."}, "hash": "f1f8ba767957b3cf41b65c641f5906b026c40c1c4ea226a7349c36425f637415"}, {"index": 2, "timestamp": "2026-11-16T11:49:56.251355+00:00", "previous_hash": "f1f8ba767957b3cf41b65c641f5906b026c40c1c4ea226a7349c36425f637415", "payload": {"event": "architecture_update", "rules": ["Explicit composition and delegation over inheritance", "Strict type safety and zero warnings/bypasses", "Module decoupling via explicit interfaces and isolated state layers", "Immutable ledger validation for state transitions"], "decoupling_laws": ["Law I: Zero circular dependencies between core domain and infrastructure", "Law II: Asynchronous message passing via structured JSONL pipes", "Law III: Complete functional purity in stateless transformation layers"]}, "hash": "35ab3b9764a3fc2a6d75a4248299fe90aa76f50b8f65909773213683baa3cd3d"}, {"index": 3, "timestamp": "2026-11-16T11:50:36.279263+00:00", "previous_hash": "35ab3b9764a3fc2a6d75a4248299fe90aa76f50b8f65909773213683baa3cd3d", "payload": {"event": "idempotence_governance", "rules": ["Idempotent state transitions: f(f(x)) == f(x)", "Deterministic payload hashing and replay protection to eliminate drift", "Jitter suppression via synchronized temporal bounding and state locking"]}, "hash": "9bb29b80fb708395500e627a2da9de89a075ad83fffedf474378c83ec5b92be1"}, {"index": 4, "timestamp": "2026-11-16T11:51:41.548454+00:00", "previous_hash": "9bb29b80fb708395500e627a2da9de89a075ad83fffedf474378c83ec5b92be1", "payload": {"event": "state_verification_governance", "rules": ["Merkle tree root hashing for hierarchical state validation", "Cryptographic proof verification for distributed sub-ledger nodes", "Continuous cryptographic auditing and tamper-evident root seals"]}, "hash": "992d3c8a2a0b32487d1a0ee1b46907771d18e525db4ef46f83cf7fbbd119eb7e"}, {"index": 5, "timestamp": "2026-11-16T11:58:30.321528+00:00", "previous_hash": "992d3c8a2a0b32487d1a0ee1b46907771d18e525db4ef46f83cf7fbbd119eb7e", "payload": {"event": "fault_tolerance_governance", "rules": ["Automatic circuit breaker tripping upon consecutive node timeout or verification failure", "Graceful degradation and isolated fallback states for downstream consumers", "Deterministic recovery protocols with exponential backoff and quorum validation"]}, "hash": "c2139c6bd916310c1d5970fa0ed0435b4a17bcc58f9c1c7fdc6b2d697415d5ef"}, {"index": 6, "timestamp": "2026-11-16T11:59:27.911133+00:00", "previous_hash": "c2139c6bd916310c1d5970fa0ed0435b4a17bcc58f9c1c7fdc6b2d697415d5ef", "payload": {"event": "access_control_governance", "rules": ["Role-Based Access Control (RBAC) with cryptographic permission tokens", "Immutable audit trails for authorization checks and administrative mutations", "Zero-trust boundary enforcement across distributed sub-node communications"]}, "hash": "1334e308101ef7d7c5ce2796fbfd5ceefb57d5444ad275efab9278e5096a396e"}, {"index": 7, "timestamp": "2026-11-16T12:20:04.699782+00:00", "previous_hash": "1334e308101ef7d7c5ce2796fbfd5ceefb57d5444ad275efab9278e5096a396e", "payload": {"event": "external_metric_ingest", "record": {"timestamp": "2026-11-16T12:16:10.859241+00:00", "node_id": "node-alpha-01", "metric_name": "cpu_utilization", "metric_value": 14.5}}, "hash": "afcb3c539501dbdb7f81bf292ad86a187fb4dd76ac43846489c9678bd3e3afdf"}, {"index": 8, "timestamp": "2026-11-16T12:20:04.699883+00:00", "previous_hash": "afcb3c539501dbdb7f81bf292ad86a187fb4dd76ac43846489c9678bd3e3afdf", "payload": {"event": "external_metric_ingest", "record": {"timestamp": "2026-11-16T12:16:10.859472+00:00", "node_id": "node-alpha-01", "metric_name": "memory_free_mb", "metric_value": 2048.0}}, "hash": "047295d7c37eb2905e47b8a45d7a5511a83403edcaa7f9522f2488800df53617"}, {"index": 9, "timestamp": "2026-11-16T12:20:04.699928+00:00", "previous_hash": "047295d7c37eb2905e47b8a45d7a5511a83403edcaa7f9522f2488800df53617", "payload": {"event": "external_metric_ingest", "record": {"timestamp": "2026-11-16T12:16:10.859540+00:00", "node_id": "node-alpha-01", "metric_name": "ledger_sync_latency_ms", "metric_value": 1.2}}, "hash": "422bb1e2b81d1a2983bdb6821089036eca21ef6d39daaff7182096a90dc1aa03"}, {"index": 10, "timestamp": "2026-11-16T16:24:33Z", "previous_hash": "422bb1e2b81d1a2983bdb6821089036eca21ef6d39daaff7182096a90dc1aa03", "payload": {"action": "TEST_INGEST", "source": "CLI_VERIFICATION"}, "hash": "c38ea6f87514a61a42cd4c91f016af69f8c9bdaab71993d1605baad0ae03c093", "status": "PASS"}, {"index": 11, "timestamp": "2026-11-16T16:46:49.952205+00:00", "previous_hash": "c38ea6f87514a61a42cd4c91f016af69f8c9bdaab71993d1605baad0ae03c093", "payload": {"event": "integration_test", "status": "autonomous", "value": 100.0}, "hash": "4df4c7bdcf6083c8cb35218b1b60b4fa1f4fd5af789cb69b3ece75270a3aa4aa"}];
+
+        // Scene Setup
+        const scene = new THREE.Scene();
+        scene.background = new THREE.Color(0x050505);
+        scene.fog = new THREE.FogExp2(0x050505, 0.05);
+
+        const camera = new THREE.PerspectiveCamera(60, window.innerWidth / window.innerHeight, 0.1, 1000);
+        camera.position.set(0, 5, 15);
+
+        const renderer = new THREE.WebGLRenderer({ antialias: true });
+        renderer.setSize(window.innerWidth, window.innerHeight);
+        document.getElementById('canvas-container').appendChild(renderer.domElement);
+
+        // Lighting
+        const ambientLight = new THREE.AmbientLight(0xffffff, 0.6);
+        scene.add(ambientLight);
+
+        const pointLight = new THREE.PointLight(0x58a6ff, 1.5, 50);
+        pointLight.position.set(0, 10, 10);
+        scene.add(pointLight);
+
+        // Voxel Blocks Generation
+        const blocks = [];
+        const group = new THREE.Group();
+        scene.add(group);
+
+        const boxGeo = new THREE.BoxGeometry(1.8, 1.8, 1.8);
+        const wireGeo = new THREE.EdgesGeometry(boxGeo);
+
+        ledgerData.forEach((block, index) => {
+            const x = (index - ledgerData.length / 2) * 3.0;
+            const y = Math.sin(index * 0.5) * 2.0;
+            const z = 0;
+
+            const color = index === 0 ? 0xff7b72 : (index % 2 === 0 ? 0x58a6ff : 0x7ee787);
+            const material = new THREE.MeshPhongMaterial({
+                color: color,
+                emissive: color,
+                emissiveIntensity: 0.2,
+                transparent: true,
+                opacity: 0.9,
+                shininess: 100
+            });
+
+            const cube = new THREE.Mesh(boxGeo, material);
+            cube.position.set(x, y, z);
+
+            const wireMat = new THREE.LineBasicMaterial({ color: 0xffffff, linewidth: 2 });
+            const wireframe = new THREE.LineSegments(wireGeo, wireMat);
+            cube.add(wireframe);
+
+            cube.userData = { block: block, index: index };
+            group.add(cube);
+            blocks.push(cube);
+
+            if (index > 0) {
+                const prevX = (index - 1 - ledgerData.length / 2) * 3.0;
+                const prevY = Math.sin((index - 1) * 0.5) * 2.0;
+                const points = [
+                    new THREE.Vector3(prevX, prevY, 0),
+                    new THREE.Vector3(x, y, z)
+                ];
+                const lineGeo = new THREE.BufferGeometry().setFromPoints(points);
+                const lineMat = new THREE.LineBasicMaterial({ color: 0x30363d, linewidth: 2 });
+                const line = new THREE.Line(lineGeo, lineMat);
+                group.add(line);
+            }
+        });
+
+        // Raycasting for Interaction
+        const raycaster = new THREE.Raycaster();
+        const mouse = new THREE.Vector2();
+        const detailsEl = document.getElementById('details');
+
+        window.addEventListener('mousemove', (event) => {
+            mouse.x = (event.clientX / window.innerWidth) * 2 - 1;
+            mouse.y = -(event.clientY / window.innerHeight) * 2 + 1;
+
+            raycaster.setFromCamera(mouse, camera);
+            const intersects = raycaster.intersectObjects(blocks);
+
+            if (intersects.length > 0) {
+                const d = intersects[0].object.userData;
+                const actionStr = d.block.payload.action || d.block.payload.event || 'GENESIS';
+                detailsEl.innerHTML = "<strong>BLOCK #" + d.block.index + "</strong><br>" +
+                                      "Time: " + d.block.timestamp + "<br>" +
+                                      "Hash: " + d.block.hash.substring(0, 16) + "...<br>" +
+                                      "Action: " + actionStr;
+                intersects[0].object.scale.set(1.2, 1.2, 1.2);
+            } else {
+                blocks.forEach(b => b.scale.set(1, 1, 1));
+            }
+        });
+
+        window.addEventListener('resize', () => {
+            camera.aspect = window.innerWidth / window.innerHeight;
+            camera.updateProjectionMatrix();
+            renderer.setSize(window.innerWidth, window.innerHeight);
+        });
+
+        let angle = 0;
+        function animate() {
+            requestAnimationFrame(animate);
+            angle += 0.005;
+            group.rotation.y = angle * 0.5;
+            renderer.render(scene, camera);
+        }
+        animate();
+    </script>
+</body>
+</html>

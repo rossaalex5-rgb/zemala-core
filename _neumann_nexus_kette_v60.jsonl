@@ -1,0 +1,2 @@
+{"status": "genesis_block_v60_infinity_core", "takt": 3.47, "timestamp": 1786204079.5284684}
+{"takt": 3.47, "takt_nummer": 1, "matrix_index": 98.1, "akku_prozent": 73.0, "akku_temperatur": 35.6, "marie_signal": "Aktiv", "llama_status": "STANDBY (Port 16500)", "payload": "Zemala Infinity Core V60. Index: 98.1% | Llama: STANDBY (Port 16500) | Marie: Aktiv | Akku: 73.0% (35.6\u00b0C)", "sha256": "45b28f61248408a0811e137f78b1f940dd7746eb22046c4672961f1ca6a48382", "timestamp": 1786204080.7815015}

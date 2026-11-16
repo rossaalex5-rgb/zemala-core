@@ -1,0 +1,11 @@
+{
+  "task_id": "script001",
+  "tasktype": "scriptgenerate",
+  "input": {
+    "language": "python",
+    "purpose": "Erstelle ein Skript, das eine Liste von Zahlen quadriert"
+  },
+  "allowed_actions": ["generate_script"],
+  "outputformat": "python_script",
+  "allow_escalation": true
+}

@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zemala · Nordlicht-Paket · Dr. Thomas Urch</title>
+<style>
+:root {
+  --ihk:      #004B87;
+  --ihk-dark: #00356B;
+  --ihk-lt:   #EBF2F9;
+  --text:     #1A1A1A;
+  --muted:    #555;
+  --border:   #E0E0E0;
+  --bg-gray:  #F5F5F5;
+  --green:    #2E7D4F;
+  --green-bg: #EEF7F2;
+  --red:      #C0392B;
+  --red-bg:   #FDECEA;
+  --amber:    #9A6000;
+  --amber-bg: #FEF7E6;
+  --max-w:    900px;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:#fff;color:var(--text);font-family:'Segoe UI',Arial,sans-serif;font-size:14px;line-height:1.7;padding:2rem 1rem}
+h1{font-size:1.6rem;font-weight:700;color:var(--ihk-dark);margin-bottom:.5rem}
+h2{font-size:1.15rem;font-weight:700;color:var(--ihk-dark);margin-bottom:.8rem;margin-top:1.5rem}
+h3{font-size:.95rem;font-weight:700;color:var(--ihk-dark);margin-bottom:.5rem;margin-top:1rem}
+p{margin-bottom:.8rem;font-size:.9rem}
+ul{padding-left:1.4rem;margin-bottom:.8rem}
+li{margin-bottom:.3rem;font-size:.9rem}
+strong{font-weight:700}
+
+.wrap{max-width:var(--max-w);margin:0 auto}
+
+/* Nav */
+.doc-nav{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:2rem;border-bottom:3px solid var(--ihk);padding-bottom:1rem}
+.doc-nav a{font-size:.75rem;font-weight:700;color:var(--ihk);border:1px solid var(--ihk);padding:4px 12px;text-decoration:none;border-radius:2px;transition:background .15s,color .15s}
+.doc-nav a:hover{background:var(--ihk);color:#fff}
+
+/* Header */
+.pkg-header{background:linear-gradient(135deg,#001f42,#004B87 60%,#006bb3);color:#fff;padding:2rem;margin-bottom:2rem;border-radius:2px}
+.pkg-header .label{font-size:.65rem;letter-spacing:.15em;text-transform:uppercase;opacity:.6;margin-bottom:.3rem}
+.pkg-header h1{color:#fff;font-size:1.5rem;margin-bottom:.8rem}
+.pkg-header .meta{font-size:.8rem;opacity:.8;display:flex;flex-wrap:wrap;gap:1rem}
+.pkg-header .meta span{display:flex;align-items:center;gap:.3rem}
+
+/* Document sections */
+.doc-section{border:1px solid var(--border);margin-bottom:2.5rem;border-radius:2px}
+.doc-section-header{background:var(--ihk);color:#fff;padding:1rem 1.5rem;display:flex;align-items:center;gap:.8rem}
+.doc-section-header .badge-num{background:rgba(255,255,255,.2);font-size:.7rem;font-weight:700;padding:2px 8px;border-radius:2px;letter-spacing:.05em}
+.doc-section-header h2{color:#fff;margin:0;font-size:1rem}
+.doc-section-body{padding:1.5rem}
+
+/* Sys-pos box */
+.sys-pos{background:var(--ihk-lt);border-left:4px solid var(--ihk);padding:.9rem 1.1rem;margin-bottom:1.3rem;font-size:.82rem;color:var(--ihk-dark)}
+.sys-pos strong{color:var(--ihk-dark)}
+
+/* Risk warnings */
+.risk-box{background:var(--red-bg);border-left:4px solid var(--red);padding:.8rem 1rem;margin:1rem 0;font-size:.85rem}
+.risk-box strong{color:var(--red)}
+.warn-box{background:var(--amber-bg);border-left:4px solid var(--amber);padding:.8rem 1rem;margin:1rem 0;font-size:.85rem}
+.warn-box strong{color:var(--amber)}
+.ok-box{background:var(--green-bg);border-left:4px solid var(--green);padding:.8rem 1rem;margin:1rem 0;font-size:.85rem}
+.ok-box strong{color:var(--green)}
+
+/* Email block */
+.email-meta{background:var(--bg-gray);padding:.9rem 1.1rem;font-size:.82rem;margin-bottom:1.2rem;border:1px solid var(--border)}
+.email-meta .row{display:flex;gap:.5rem;margin-bottom:.2rem}
+.email-meta .row .lbl{font-weight:700;color:var(--muted);min-width:70px}
+.email-body{font-size:.9rem;line-height:1.75;white-space:pre-line}
+
+/* Table */
+table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.82rem}
+th{background:var(--bg-gray);color:var(--muted);font-weight:700;font-size:.72rem;text-transform:uppercase;letter-spacing:.07em;padding:.6rem .9rem;border:1px solid var(--border);text-align:left}
+td{padding:.65rem .9rem;border:1px solid var(--border);vertical-align:top}
+tr:nth-child(even) td{background:#FAFAFA}
+
+/* Checklist */
+.check-list{list-style:none;padding:0}
+.check-list li{display:flex;gap:.8rem;padding:.6rem .8rem;border-bottom:1px solid var(--border);font-size:.85rem;align-items:flex-start}
+.check-list li:last-child{border-bottom:none}
+.check-list .cb{flex-shrink:0;width:18px;height:18px;border:2px solid var(--border);border-radius:2px;margin-top:.1rem}
+.pri-1{color:var(--red);font-weight:700;font-size:.72rem;flex-shrink:0;padding-top:.15rem}
+.pri-2{color:var(--amber);font-weight:700;font-size:.72rem;flex-shrink:0;padding-top:.15rem}
+.pri-3{color:var(--green);font-weight:700;font-size:.72rem;flex-shrink:0;padding-top:.15rem}
+
+/* FAQ */
+.faq-item{border:1px solid var(--border);margin-bottom:-1px}
+.faq-q{padding:.85rem 1.1rem;font-weight:700;font-size:.88rem;color:var(--ihk-dark);background:var(--bg-gray)}
+.faq-a{padding:.8rem 1.1rem;font-size:.85rem;color:var(--muted);line-height:1.6}
+
+/* Hash badge */
+.hash-badge{font-family:monospace;font-size:.72rem;color:var(--muted);background:var(--bg-gray);border:1px solid var(--border);padding:.4rem .8rem;margin-top:1.2rem;display:flex;align-items:center;gap:.5rem}
+.hash-badge .lbl{font-weight:700;color:var(--text);font-family:sans-serif;text-transform:uppercase;font-size:.65rem;letter-spacing:.08em}
+
+/* Todo list at bottom of each doc */
+.todo-block{background:#F0F0F0;padding:.9rem 1rem;margin-top:1.3rem;font-size:.82rem}
+.todo-block .todo-title{font-weight:700;font-size:.7rem;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin-bottom:.5rem}
+.todo-block ol{padding-left:1.2rem}
+.todo-block li{margin-bottom:.25rem}
+
+/* Onepager cols */
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin:1rem 0}
+@media(max-width:600px){.two-col{grid-template-columns:1fr}}
+
+/* Footer */
+.pkg-footer{border-top:3px solid var(--ihk);padding:1.5rem 0 0;font-size:.78rem;color:var(--muted);margin-top:2rem}
+.pkg-footer strong{color:var(--text)}
+
+/* Print */
+@media print{
+  .doc-nav{display:none}
+  .doc-section{page-break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<!-- NAV -->
+<div class="doc-nav">
+  <a href="#email">A · E-Mail</a>
+  <a href="#onepager">B · One-Pager</a>
+  <a href="#tldr">C · TL;DR Behörde</a>
+  <a href="#faq">D · FAQ</a>
+  <a href="#checkliste">E · Checkliste</a>
+</div>
+
+<!-- HEADER -->
+<div class="pkg-header">
+  <div class="label">Zemala · Compliance durch Architektur · Vertraulich</div>
+  <h1>Nordlicht-Paket — Dr. Thomas Urch</h1>
+  <div class="meta">
+    <span>📅 Erstellt: 10. Juni 2026</span>
+    <span>📍 Standort: Wilster, SH</span>
+    <span>⚖️ Rahmen: EU AI Act · DSGVO</span>
+    <span>🏗️ Zemala Pathfinder v1</span>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════════════ -->
+<!-- A · E-MAIL                                    -->
+<!-- ══════════════════════════════════════════════ -->
+<div class="doc-section" id="email">
+  <div class="doc-section-header">
+    <span class="badge-num">OUTPUT A</span>
+    <h2>E-Mail an Dr. Thomas Urch</h2>
+  </div>
+  <div class="doc-section-body">
+
+    <div class="sys-pos">
+      <strong>System-Positionierung:</strong> Dr. Thomas Urch ist Allgemeinmediziner und Betreiber einer Wohneinheit (Nordlicht) im Raum Wilster. Er fungiert im AI-Act-Sinne als <em>Betreiber</em> — er nutzt oder plant zu nutzen, entwickelt aber keine eigenen KI-Systeme. Der Pflegekontext bedeutet: hohe Datenschutzsensibilität (besondere Datenkategorien, Art. 9 DSGVO), mögliche Nähe zu Hochrisiko-KI (Art. 22 Anhang III), und starkes Interesse an Human Oversight.
+    </div>
+
+    <div class="email-meta">
+      <div class="row"><span class="lbl">An:</span><span>Dr. Thomas Urch &lt;[E-Mail einfügen]&gt;</span></div>
+      <div class="row"><span class="lbl">Von:</span><span>Alexander Georg Rossa · Mit Sorgfalt und Liebe e.K. · Allee 18, 25554 Wilster</span></div>
+      <div class="row"><span class="lbl">Betreff:</span><span>Nordlicht · KI-Pilotprojekt Sturzprävention — 30-Minuten-Termin + Unterlagen</span></div>
+      <div class="row"><span class="lbl">Anhänge:</span><span>IHK-Ratgeber AI Act (PDF) · Zemala-Compliance-Ratgeber (PDF) · Dieses Paket</span></div>
+    </div>
+
+    <div class="email-body">Sehr geehrter Herr Dr. Urch,
+
+ich freue mich, mich mit einem konkreten Angebot bei Ihnen zu melden.
+
+Als Betreiber der Wohneinheit Nordlicht kennen Sie die Herausforderung: Sicherheit für Bewohnerinnen und Bewohner rund um die Uhr — ohne dass rund um die Uhr Personal präsent sein kann. Wir möchten Ihnen zeigen, wie ein technisch einfaches, rechtlich sorgfältig abgesichertes KI-System dabei helfen kann, genau dieses Problem zu adressieren: automatische Sturzerkennung mit menschlicher Bestätigungspflicht.
+
+Warum jetzt? Seit dem 2. Februar 2025 gilt die EU-weit verpflichtende KI-Kompetenzpflicht für Arbeitgeber (Art. 4 AI Act). Gleichzeitig bietet das neue Regelwerk mit der Sandbox-Regelung (Art. 62) eine einmalige Möglichkeit, KI in einem behördlich begleiteten Rahmen zu erproben — genau das ist unser Ansatz.
+
+Was ich Ihnen anbiete:
+→ Einen 30-tägigen Piloten: Sturzerkennung mit lokalem Logging, menschlicher HMI-Bestätigung und vollständiger Auditierbarkeit.
+→ Keine Cloud-Abhängigkeit. Keine automatischen Entscheidungen ohne Ihr Personal.
+→ Rechtliche Absicherung durch dokumentierte Einwilligungen, DSGVO-konforme Protokollierung und AI-Act-kompatible Betreiberrolle.
+
+Als nächsten Schritt schlage ich ein 30-minütiges Onboarding-Gespräch vor — per Video oder vor Ort. Bitte nennen Sie mir zwei bis drei Terminmöglichkeiten, oder antworten Sie auf diese E-Mail.
+
+Die beigefügten Unterlagen (IHK-Ratgeber, Zemala-Compliance-Ratgeber, dieses Paket) geben Ihnen vorab einen vollständigen Überblick.
+
+Mit freundlichen Grüßen,
+Alexander Georg Rossa
+Projektleitung & System-Architektur
+Mit Sorgfalt und Liebe e.K.
+Allee 18 · 25554 Wilster
+[Telefon einfügen]
+
+P.S. Damit ich das Angebot optimal auf Nordlicht zuschneiden kann, würde ich vorab gerne wissen:
+1. Wie viele Bewohnerinnen und Bewohner leben derzeit in Nordlicht?
+2. Gibt es bereits Kameras oder Bewegungsmelder in den Gemeinschaftsbereichen?
+3. Wer ist Ihre verantwortliche Person für Datenschutz vor Ort?
+4. Gibt es bekannte WLAN-Ausfallzeiten, die wir berücksichtigen sollten?</div>
+
+    <div class="hash-badge">
+      <span class="lbl">SHA-256</span>
+      <span>[PLATZHALTER — nach finalem Export ersetzen: <code>sha256sum zemala_nordlicht_paket_dr_urch.html</code>]</span>
+    </div>
+
+    <div class="todo-block">
+      <div class="todo-title">Prüf-To-Do · Output A</div>
+      <ol>
+        <li><strong>[Prio 1]</strong> E-Mail-Adresse und Telefonnummer von Dr. Urch einfügen + Absendertelefon ergänzen.</li>
+        <li><strong>[Prio 1]</strong> Anhänge physisch anfügen (IHK-PDF, Zemala-Ratgeber-HTML/PDF) vor Versand.</li>
+        <li><strong>[Prio 2]</strong> Versand-Zeitpunkt im Ledger dokumentieren (Datum, Empfänger, Hash).</li>
+      </ol>
+    </div>
+
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════════════ -->
+<!-- B · ONE-PAGER                                 -->
+<!-- ══════════════════════════════════════════════ -->
+<div class="doc-section" id="onepager">
+  <div class="doc-section-header">
+    <span class="badge-num">OUTPUT B</span>
+    <h2>One-Pager Pilotangebot · Nordlicht Sturzprävention</h2>
+  </div>
+  <div class="doc-section-body">
+
+    <div class="sys-pos">
+      <strong>System-Positionierung:</strong> Nordlicht ist ein Betreiber-Knoten im Zemala-Kreislauf: Gesundheitsdienstleister + Wohneinheit im Pflegesektor. Vorhandene Fähigkeiten: medizinisches Fachwissen, Personalführung, lokale Infrastruktur. Fehlend (typischerweise): KI-Compliance-Kenntnisse, technische Integrationsexpertise, AI-Act-Dokumentation.
+    </div>
+
+    <h2 style="border-bottom:2px solid var(--ihk);padding-bottom:.5rem;color:var(--ihk)">30-Tage-Pilot: KI-gestützte Sturzerkennung mit Human Oversight</h2>
+
+    <div class="two-col">
+      <div>
+        <h3>Ziel</h3>
+        <p>Schnellere Reaktion auf Stürze in der Wohneinheit Nordlicht — ohne automatische medizinische Entscheidungen. Das KI-System erkennt sturzähnliche Ereignisse und meldet sie an das Personal. Jede Meldung erfordert menschliche Bestätigung, bevor eine Aktion ausgelöst wird.</p>
+
+        <h3>Scope des Pilots (MVP)</h3>
+        <ul>
+          <li>Sturzerkennung über Bewegungssensor oder Kamera (Gemeinschaftsbereich, nicht Schlafräume)</li>
+          <li>Lokales Logging: Append-Only, nicht manipulierbar</li>
+          <li>HMI-Anzeige: Meldung erscheint auf Dienstgerät des Personals</li>
+          <li>Human Oversight: Personal bestätigt oder verwirft Meldung</li>
+          <li>Kein Cloud-Upload. Kein automatisches Handeln ohne Bestätigung</li>
+        </ul>
+
+        <h3>Dauer</h3>
+        <p><strong>30 Tage</strong> ab Installationsdatum, verlängerbar. Beginn nach unterzeichneter Einwilligung aller betroffenen Bewohnerinnen und Bewohner.</p>
+      </div>
+      <div>
+        <h3>Erfolgskriterien</h3>
+        <ul>
+          <li>Keine unbestätigten automatischen Aktionen in 30 Tagen</li>
+          <li>100 % der Sturzmeldungen menschlich bestätigt oder verworfen</li>
+          <li>Vollständiges Audit-Log vorhanden (SHA-256-Hash pro Eintrag)</li>
+          <li>Einwilligungen vollständig unterzeichnet und archiviert</li>
+          <li>Personal: mind. 1 KI-Kompetenz-Schulung absolviert (Art. 4 AI Act)</li>
+        </ul>
+
+        <h3>Grober Kostenrahmen</h3>
+        <table>
+          <tr><th>Position</th><th>Hinweis</th></tr>
+          <tr><td>Hardware (Sensor/Kamera)</td><td>Ggf. vorhandene Infrastruktur nutzen</td></tr>
+          <tr><td>Pilot-Setup & Dokumentation</td><td>[Zemala-Angebot separat]</td></tr>
+          <tr><td>KI-Kompetenz-Schulung</td><td>1–2 Std., intern oder extern</td></tr>
+          <tr><td>Laufende Kosten Pilot</td><td>Lokal, keine Cloud-Gebühr</td></tr>
+        </table>
+      </div>
+    </div>
+
+    <div class="risk-box">
+      <strong>⚠ Kritisches Risiko 1: Video in Wohnräumen ohne Einwilligung</strong><br>
+      Kameras in Schlaf- oder Privatbereichen ohne explizite, schriftliche Einwilligung sind unzulässig (§ 201a StGB, DSGVO Art. 9). Der Pilot ist auf Gemeinschaftsbereiche beschränkt.
+    </div>
+    <div class="risk-box">
+      <strong>⚠ Kritisches Risiko 2: Automatische medizinische Entscheidungen ohne Human Oversight</strong><br>
+      KI-Systeme, die ohne menschliche Kontrolle medizinische oder pflegerische Entscheidungen auslösen, können als Hochrisiko-KI (Anhang III AI Act) eingestuft werden. Jede Aktion erfordert menschliche Bestätigung.
+    </div>
+    <div class="risk-box">
+      <strong>⚠ Kritisches Risiko 3: Unverschlüsselte Cloud-Uploads personenbezogener Daten</strong><br>
+      Alle Daten bleiben lokal. Kein Transfer in Cloud-Dienste ohne vorherige Datenschutz-Folgenabschätzung (DSGVO Art. 35) und explizite Einwilligung.
+    </div>
+
+    <h3>Startbedingungen</h3>
+    <ul>
+      <li>Unterzeichnete Einwilligungen aller betroffenen Bewohnerinnen und Bewohner</li>
+      <li>Bestimmung einer datenschutzverantwortlichen Person in Nordlicht</li>
+      <li>Klärung: Kamera oder Bewegungsmelder? Gemeinschaftsbereich definiert?</li>
+      <li>Mindestens ein Kick-off-Gespräch (30 min) mit Betreiber und Personal</li>
+    </ul>
+
+    <div class="hash-badge">
+      <span class="lbl">SHA-256</span>
+      <span>[PLATZHALTER — <code>sha256sum</code> nach Finalisierung eintragen]</span>
+    </div>
+
+    <div class="todo-block">
+      <div class="todo-title">Prüf-To-Do · Output B</div>
+      <ol>
+        <li><strong>[Prio 1]</strong> Kostenrahmen-Tabelle mit echten Zahlen füllen, sobald Infrastruktur geklärt.</li>
+        <li><strong>[Prio 2]</strong> Einwilligungs-Check: Wie viele Bewohner? Einwilligungsfähigkeit prüfen (ggf. Betreuer).</li>
+        <li><strong>[Prio 2]</strong> Scope Hardware final festlegen: Kamera vs. Bewegungsmelder, welcher Gemeinschaftsbereich genau.</li>
+      </ol>
+    </div>
+
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════════════ -->
+<!-- C · TL;DR BEHÖRDE                             -->
+<!-- ══════════════════════════════════════════════ -->
+<div class="doc-section" id="tldr">
+  <div class="doc-section-header">
+    <span class="badge-num">OUTPUT C</span>
+    <h2>TL;DR für IHK / Aufsichtsbehörde</h2>
+  </div>
+  <div class="doc-section-body">
+
+    <div class="sys-pos">
+      <strong>System-Positionierung:</strong> Dieses Dokument richtet sich an Behörden, Marktüberwachungsstellen oder die IHK. Es dokumentiert den technischen und regulatorischen Status eines KI-Pilotprojekts in einer Pflegewohneinheit und dient als erster Nachweis-Snapshot im Sinne von Art. 11–15 EU AI Act.
+    </div>
+
+    <h2>Technischer Snapshot · Pilotprojekt Nordlicht</h2>
+
+    <table>
+      <tr><th>Merkmal</th><th>Ausprägung</th></tr>
+      <tr><td><strong>Betreiber (AI Act Art. 3 Nr. 4)</strong></td><td>Dr. Thomas Urch · Wohneinheit Nordlicht · Wilster, SH</td></tr>
+      <tr><td><strong>Technischer Partner / Systemarchitektur</strong></td><td>Alexander Georg Rossa · Mit Sorgfalt und Liebe e.K. · Allee 18, 25554 Wilster</td></tr>
+      <tr><td><strong>Regulatorischer Rahmen</strong></td><td>EU AI Act (in Kraft seit 01.08.2024) · DSGVO · Regulatory Sandbox Art. 62 AI Act</td></tr>
+      <tr><td><strong>KI-Risikoklasse (vorläufig)</strong></td><td>Begrenztes bis hohes Risiko (abhängig von finalem Use-Case-Scope). Pilotbetrieb unter behördlicher Begleitung angestrebt.</td></tr>
+      <tr><td><strong>Use Case</strong></td><td>Sturzerkennung in Gemeinschaftsbereichen einer Pflegewohneinheit</td></tr>
+      <tr><td><strong>Human Oversight</strong></td><td>Pflicht: jede KI-Meldung erfordert menschliche Bestätigung (HMI). Kein automatisches Handeln.</td></tr>
+      <tr><td><strong>Datenhaltung</strong></td><td>Local-First. Kein Cloud-Upload ohne explizite Einwilligung und DSFA.</td></tr>
+      <tr><td><strong>Protokollierung</strong></td><td>Append-Only Ledger. SHA-256-Hash je Eintrag. Retention: mind. 6 Monate (Art. 12 AI Act).</td></tr>
+      <tr><td><strong>Einwilligungen</strong></td><td>Schriftlich, widerrufbar, gemäß DSGVO Art. 7 + Art. 9 (besondere Kategorien).</td></tr>
+      <tr><td><strong>Datenschutz-Folgenabschätzung</strong></td><td>Erforderlich (DSK Blacklist Nr. 11). Wird vor Inbetriebnahme erstellt.</td></tr>
+    </table>
+
+    <h3>Compliance-Risiken (priorisiert)</h3>
+
+    <div class="risk-box">
+      <strong>RISIKO 1 · Hoch · Risikoklassifizierung noch offen:</strong> Sturzerkennung in Pflegeumgebungen kann je nach Scope als Hochrisiko-KI (Anhang III, Nr. 5 AI Act) eingestuft werden. Vorab-Prüfung und ggf. Konformitätsbewertung sind notwendig.
+    </div>
+    <div class="warn-box">
+      <strong>RISIKO 2 · Mittel · Einwilligungsfähigkeit einzelner Bewohner:</strong> Bei Bewohnerinnen und Bewohnern mit eingeschränkter Einwilligungsfähigkeit (Demenz etc.) müssen rechtliche Betreuer einbezogen werden.
+    </div>
+    <div class="warn-box">
+      <strong>RISIKO 3 · Mittel · KI-Kompetenzpflicht (Art. 4 AI Act):</strong> Seit 02.02.2025 sind Schulungen für alle KI-nutzenden Mitarbeitenden verpflichtend und müssen dokumentiert werden.
+    </div>
+
+    <h3>Nachweisverfahren (Hash-Badge)</h3>
+    <p>Alle Pilot-Dokumente werden mit SHA-256 gehasht und im Append-Only Ledger erfasst. Prüfung durch Behörde:</p>
+    <div class="hash-badge" style="font-size:.8rem">
+      <span class="lbl">Prüfbefehl</span>
+      <code>sha256sum [dateiname]</code>&nbsp;→ Vergleich mit Ledger-Eintrag
+    </div>
+
+    <h3>Kontaktperson</h3>
+    <p>
+      <strong>Alexander Georg Rossa</strong> · Mit Sorgfalt und Liebe e.K.<br>
+      Allee 18 · 25554 Wilster · Schleswig-Holstein<br>
+      [E-Mail einfügen] · [Telefon einfügen]<br>
+      <em>Regulatorischer Status: Regulatory Sandbox nach Art. 62 EU AI Act</em>
+    </p>
+
+    <div class="hash-badge">
+      <span class="lbl">SHA-256</span>
+      <span>[PLATZHALTER — <code>sha256sum</code> nach Finalisierung eintragen]</span>
+    </div>
+
+    <div class="todo-block">
+      <div class="todo-title">Prüf-To-Do · Output C</div>
+      <ol>
+        <li><strong>[Prio 1]</strong> Risikoklassifizierung formal abschließen — ggf. KI-Einstufungstest der IHK nutzen (Link im Zemala-Ratgeber).</li>
+        <li><strong>[Prio 1]</strong> DSFA (Datenschutz-Folgenabschätzung) beauftragen oder intern erstellen, bevor Pilot startet.</li>
+        <li><strong>[Prio 2]</strong> Kontaktdaten Rossa vervollständigen und Ledger-Eintrag anlegen.</li>
+      </ol>
+    </div>
+
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════════════ -->
+<!-- D · FAQ                                       -->
+<!-- ══════════════════════════════════════════════ -->
+<div class="doc-section" id="faq">
+  <div class="doc-section-header">
+    <span class="badge-num">OUTPUT D</span>
+    <h2>FAQ · 6 häufige Fragen von Betreibern</h2>
+  </div>
+  <div class="doc-section-body">
+
+    <div class="sys-pos">
+      <strong>System-Positionierung:</strong> Diese FAQ sind primär für Dr. Urch und sein Personal formuliert — in beruhigendem, praxisnahem Ton, ohne Fachjargon-Überforderung. Jede Antwort ist in ≤ 80 Wörtern gehalten.
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q">1. Dürfen Kameras in der Wohneinheit eingesetzt werden?</div>
+      <div class="faq-a">Kameras in Schlaf- und Privaträumen sind ohne ausdrückliche schriftliche Einwilligung grundsätzlich unzulässig. In Gemeinschaftsbereichen (Flur, Aufenthaltsraum) ist eine Kamera möglich — aber nur mit eindeutiger Beschilderung, klarer Zweckbindung und schriftlicher Einwilligung aller betroffenen Personen. <strong>Unser Pilot ist auf Gemeinschaftsbereiche begrenzt.</strong> Schlafräume sind ausgeschlossen.</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q">2. Was bedeutet „Einwilligung" konkret, und was, wenn ein Bewohner nicht einwilligen kann?</div>
+      <div class="faq-a">Einwilligung muss freiwillig, informiert und schriftlich erfolgen. Wer nicht selbst einwilligen kann (z. B. bei Demenz), braucht einen rechtlichen Betreuer. Dieser muss explizit zustimmen. Jede Einwilligung muss widerrufbar sein — das heißt: zieht jemand die Einwilligung zurück, wird die Kamera/Sensor für diese Person abgeschaltet oder neu konfiguriert.</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q">3. Trifft das KI-System selbständig Entscheidungen?</div>
+      <div class="faq-a"><strong>Nein — das ist das Kernprinzip unseres Systems.</strong> Das KI-System erkennt ein mögliches Sturzereignis und sendet eine Meldung an das diensthabende Personal. Eine Aktion (z. B. Notruf, Raumcheck) darf erst erfolgen, nachdem ein Mensch die Meldung bestätigt hat. Kein automatisches Handeln. Human Oversight ist technisch erzwungen.</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q">4. Wie lange werden Daten aufbewahrt, und wer hat Zugriff?</div>
+      <div class="faq-a">Protokolldaten werden mindestens 6 Monate lokal aufbewahrt (Vorgabe Art. 12 AI Act). Zugriff haben nur autorisiertes Personal von Nordlicht und im Bedarfsfall Aufsichtsbehörden. Kein Zugriff durch Dritte ohne explizite Freigabe. Alle Daten liegen verschlüsselt auf einem lokalen Gerät in Nordlicht — kein Cloud-Upload im Pilotbetrieb.</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q">5. Wer haftet, wenn das System etwas falsch einschätzt?</div>
+      <div class="faq-a">Als Betreiber trägt Dr. Urch die Betreiberpflichten nach Art. 26 AI Act: sicherer Betrieb gemäß Anbieter-Anweisung, Human Oversight, zweckgebundene Nutzung. Der technische Partner (Zemala) übernimmt Verantwortung für Systemarchitektur und Dokumentation. Eine klare Verantwortungsabgrenzung wird im Pilotvertrag schriftlich festgehalten. Falschmeldungen sind durch den obligatorischen Human-Bestätigungs-Schritt abgepuffert.</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q">6. Was passiert, wenn das WLAN oder der Strom ausfällt?</div>
+      <div class="faq-a">Das System ist für Offline-Szenarien ausgelegt: alle Daten werden lokal gepuffert, keine Abhängigkeit von Cloud-Verbindung im Pilotbetrieb. Bei Stromausfall wird das System in einen sicheren Ruhezustand versetzt (Fail-Safe). Bestehende manuelle Prozesse (Rundgänge, Notfallplan) bleiben unverändert aktiv — das KI-System ergänzt, ersetzt aber nie die menschliche Grundversorgung.</div>
+    </div>
+
+    <div class="hash-badge">
+      <span class="lbl">SHA-256</span>
+      <span>[PLATZHALTER — <code>sha256sum</code> nach Finalisierung eintragen]</span>
+    </div>
+
+    <div class="todo-block">
+      <div class="todo-title">Prüf-To-Do · Output D</div>
+      <ol>
+        <li><strong>[Prio 2]</strong> FAQ mit Dr. Urch im Onboarding-Gespräch durchgehen — ggf. weitere Fragen aufnehmen.</li>
+        <li><strong>[Prio 2]</strong> Antwort zu Frage 5 mit finalem Pilotvertrag abgleichen (Haftungsabgrenzung).</li>
+        <li><strong>[Prio 3]</strong> FAQ auf Wunsch als separate Kurzversion (1 Seite) für Bewohnerinnen/Bewohner aufbereiten.</li>
+      </ol>
+    </div>
+
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════════════ -->
+<!-- E · CHECKLISTE EINWILLIGUNGEN & DOKUMENTATION -->
+<!-- ══════════════════════════════════════════════ -->
+<div class="doc-section" id="checkliste">
+  <div class="doc-section-header">
+    <span class="badge-num">OUTPUT E</span>
+    <h2>Checkliste Einwilligungen &amp; Dokumentation</h2>
+  </div>
+  <div class="doc-section-body">
+
+    <div class="sys-pos">
+      <strong>System-Positionierung:</strong> Diese Checkliste ist das operative Kernstück für die Betreiberrolle von Dr. Urch. Sie verbindet AI-Act-Pflichten (Art. 4, 12, 14, 26) mit DSGVO-Anforderungen (Art. 7, 9, 35) in einem handlungsorientierten Format. Jeder Punkt ist einem Verantwortlichen zuzuweisen.
+    </div>
+
+    <h3>Muster-Einwilligungstext (Kurzform)</h3>
+    <div class="warn-box" style="font-size:.85rem;font-style:italic">
+      <strong>Einwilligungserklärung zur Nutzung eines KI-gestützten Erkennungssystems</strong><br><br>
+      Ich, [Name der betroffenen Person / rechtlichen Betreuerin bzw. des rechtlichen Betreuers], willige ein, dass in den Gemeinschaftsbereichen der Wohneinheit Nordlicht ein automatisiertes System zur Erkennung von Sturzereignissen eingesetzt wird.<br><br>
+      Mir ist bekannt, dass: (1) alle Daten lokal gespeichert werden, (2) keine automatischen Entscheidungen ohne menschliche Bestätigung getroffen werden, (3) ich diese Einwilligung jederzeit schriftlich widerrufen kann, ohne dass mir daraus Nachteile entstehen, (4) Daten für mind. 6 Monate aufbewahrt werden.<br><br>
+      Datum: ___________ &nbsp;&nbsp; Unterschrift: ___________________________________<br>
+      Zeugin/Zeuge (Empfehlung): ___________________________________
+    </div>
+
+    <h3>Widerrufsprozess</h3>
+    <ul>
+      <li>Widerruf schriftlich (Brief oder E-Mail an Nordlicht-Leitung)</li>
+      <li>Bestätigung der Deaktivierung innerhalb von 24 Stunden</li>
+      <li>Ledger-Eintrag: Datum des Widerrufs + Datum der technischen Umsetzung</li>
+      <li>Daten der widerrufenden Person: Sperrung oder Löschung gemäß Art. 17 DSGVO</li>
+    </ul>
+
+    <h3>Operative Checkliste</h3>
+    <ul class="check-list">
+      <li><div class="cb"></div><span class="pri-1">P1</span><div><strong>KI-Inventar erstellen:</strong> Alle KI-Systeme in Nordlicht erfassen (auch ChatGPT-Nutzung durch Personal). Welche Fähigkeiten, welcher Zweck?</div></li>
+      <li><div class="cb"></div><span class="pri-1">P1</span><div><strong>Risikoklasse bestimmen:</strong> Sturzerkennung in Pflege → mögliche Hochrisiko-KI (Anhang III AI Act). IHK-Einstufungstest nutzen.</div></li>
+      <li><div class="cb"></div><span class="pri-1">P1</span><div><strong>Datenschutz-Folgenabschätzung (DSFA):</strong> Nach DSK Blacklist Nr. 11 verpflichtend bei KI in Pflegeumgebungen. Vor Inbetriebnahme abschließen.</div></li>
+      <li><div class="cb"></div><span class="pri-1">P1</span><div><strong>Einwilligungen einholen:</strong> Für jeden betroffenen Bewohner / jede betroffene Bewohnerin. Betreuer einbeziehen wo nötig. Unterschriften + Datum + Hash archivieren.</div></li>
+      <li><div class="cb"></div><span class="pri-1">P1</span><div><strong>KI-Kompetenz-Schulung Personal (Art. 4 AI Act):</strong> Mind. 1 Schulungseinheit (Datum, Teilnehmer, Inhalt) dokumentieren. Keine Zertifizierungspflicht, aber Nachweis empfohlen.</div></li>
+      <li><div class="cb"></div><span class="pri-2">P2</span><div><strong>Lokales Protokollierungssystem einrichten:</strong> Append-Only Ledger. SHA-256 je Eintrag. Retention 6 Monate. Zugriffsprotokoll führen.</div></li>
+      <li><div class="cb"></div><span class="pri-2">P2</span><div><strong>Human-Oversight-Prozess definieren:</strong> Wer bestätigt KI-Meldungen? Schichtplan-Abdeckung? Eskalationsstufen? Schriftlich festhalten.</div></li>
+      <li><div class="cb"></div><span class="pri-2">P2</span><div><strong>Auftragsverarbeitungsvertrag (AVV) mit Zemala:</strong> DSGVO-konformer AVV vor Pilotstart abschließen.</div></li>
+      <li><div class="cb"></div><span class="pri-2">P2</span><div><strong>Verarbeitungsverzeichnis aktualisieren (Art. 30 DSGVO):</strong> Neuen KI-Verarbeitungsprozess eintragen: Zweck, Rechtsgrundlage, Datenkategorien, Speicherfrist.</div></li>
+      <li><div class="cb"></div><span class="pri-2">P2</span><div><strong>Zweckbindung sicherstellen:</strong> System nur für Sturzerkennung, nicht für andere Zwecke (Beobachtung, Verhaltensanalyse). Schriftlich im Betriebskonzept festhalten.</div></li>
+      <li><div class="cb"></div><span class="pri-3">P3</span><div><strong>Notfall- und Offline-Szenario dokumentieren:</strong> Was passiert bei Systemausfall? Welche manuellen Prozesse greifen? Personal informiert?</div></li>
+      <li><div class="cb"></div><span class="pri-3">P3</span><div><strong>Kontinuierliche Überprüfung planen:</strong> Nach Pilot: Systemreview, Einwilligungen erneuern wenn Scope sich ändert, Schulungen auffrischen.</div></li>
+    </ul>
+
+    <h3>Protokollfelder je Ledger-Eintrag</h3>
+    <table>
+      <tr><th>Feld</th><th>Inhalt</th><th>Pflicht?</th></tr>
+      <tr><td>Timestamp</td><td>ISO 8601 (YYYY-MM-DDTHH:MM:SS)</td><td>✅ Ja</td></tr>
+      <tr><td>Ereignistyp</td><td>z. B. FALL_DETECTED, CONFIRMED, DISMISSED, CONSENT_GIVEN, CONSENT_REVOKED</td><td>✅ Ja</td></tr>
+      <tr><td>Bestätigt durch</td><td>Personal-ID (anonymisiert), nicht Klarname</td><td>✅ Ja</td></tr>
+      <tr><td>SHA-256 Hash</td><td>Hash des vorherigen Eintrags (Kettenintegrität)</td><td>✅ Ja</td></tr>
+      <tr><td>Bewohner-Ref.</td><td>Pseudonymisierte ID (kein Klarname im Ledger)</td><td>✅ Ja</td></tr>
+      <tr><td>Bemerkung</td><td>Freitext, optional</td><td>🔲 Optional</td></tr>
+    </table>
+
+    <h3>Retentionsfristen (Übersicht)</h3>
+    <table>
+      <tr><th>Datenkategorie</th><th>Frist</th><th>Rechtsgrundlage</th></tr>
+      <tr><td>KI-Systemprotokolle</td><td>Min. 6 Monate</td><td>Art. 12 AI Act</td></tr>
+      <tr><td>Einwilligungserklärungen</td><td>Dauer der Nutzung + 3 Jahre</td><td>DSGVO Art. 7, §§ 195 ff. BGB</td></tr>
+      <tr><td>DSFA</td><td>Laufend aktualisieren, mind. bis Systemabschaltung</td><td>DSGVO Art. 35</td></tr>
+      <tr><td>Schulungsnachweise</td><td>Mind. 3 Jahre (Haftungsvorsorge)</td><td>Art. 4 AI Act, arbeitsrechtlich</td></tr>
+    </table>
+
+    <div class="hash-badge">
+      <span class="lbl">SHA-256</span>
+      <span>[PLATZHALTER — <code>sha256sum zemala_nordlicht_paket_dr_urch.html</code> nach Finalisierung eintragen]</span>
+    </div>
+
+    <div class="todo-block">
+      <div class="todo-title">Prüf-To-Do · Output E</div>
+      <ol>
+        <li><strong>[Prio 1]</strong> Einwilligungstext durch Rechtsanwalt oder Datenschutzbeauftragten prüfen lassen vor Einsatz.</li>
+        <li><strong>[Prio 1]</strong> AVV mit Zemala vor Pilotstart unterschreiben — Ledger-Eintrag anlegen.</li>
+        <li><strong>[Prio 2]</strong> Schulungstermin für Personal festlegen und im Kalender verankern.</li>
+      </ol>
+    </div>
+
+  </div>
+</div>
+
+
+<!-- FOOTER -->
+<div class="pkg-footer">
+  <strong>Zemala · Mit Sorgfalt und Liebe e.K.</strong> · Allee 18 · 25554 Wilster · Schleswig-Holstein<br>
+  Dieses Dokument ist eine vorbereitende Handlungsempfehlung und ersetzt keine Rechtsberatung. Für verbindliche rechtliche Einschätzungen empfehlen wir die Hinzuziehung eines Fachanwalts für IT-Recht oder Datenschutzrecht.<br><br>
+  <span style="font-family:monospace;font-size:.75rem">ZEMALA SYSTEM INTEGRITY // HYGIENESTUFE 100 // Nordlicht-Paket v1.0 // 2026-06-10</span>
+</div>
+
+</div><!-- /wrap -->
+</body>
+</html>

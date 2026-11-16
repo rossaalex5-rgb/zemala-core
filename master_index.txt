@@ -1,0 +1,3920 @@
+.
+./master_index.txt
+./text-generation-webui
+./text-generation-webui/Colab-TextGen-GPU.ipynb
+./text-generation-webui/LICENSE
+./text-generation-webui/README.md
+./text-generation-webui/cmd_linux.sh
+./text-generation-webui/cmd_macos.sh
+./text-generation-webui/cmd_windows.bat
+./text-generation-webui/css
+./text-generation-webui/css/Inter
+./text-generation-webui/css/NotoSans
+./text-generation-webui/css/chat_style-Dark.css
+./text-generation-webui/css/chat_style-TheEncrypted777.css
+./text-generation-webui/css/chat_style-cai-chat-square.css
+./text-generation-webui/css/chat_style-cai-chat.css
+./text-generation-webui/css/chat_style-messenger.css
+./text-generation-webui/css/chat_style-wpp.css
+./text-generation-webui/css/highlightjs
+./text-generation-webui/css/html_instruct_style.css
+./text-generation-webui/css/html_readable_style.css
+./text-generation-webui/css/katex
+./text-generation-webui/css/main.css
+./text-generation-webui/docker
+./text-generation-webui/docker/TensorRT-LLM
+./text-generation-webui/docker/amd
+./text-generation-webui/docker/cpu
+./text-generation-webui/docker/intel
+./text-generation-webui/docker/nvidia
+./text-generation-webui/docs
+./text-generation-webui/docs/01 - Chat Tab.md
+./text-generation-webui/docs/02 - Default and Notebook Tabs.md
+./text-generation-webui/docs/03 - Parameters Tab.md
+./text-generation-webui/docs/04 - Model Tab.md
+./text-generation-webui/docs/05 - Training Tab.md
+./text-generation-webui/docs/06 - Session Tab.md
+./text-generation-webui/docs/07 - Extensions.md
+./text-generation-webui/docs/08 - Additional Tips.md
+./text-generation-webui/docs/09 - Docker.md
+./text-generation-webui/docs/11 - AMD Setup.md
+./text-generation-webui/docs/12 - OpenAI API.md
+./text-generation-webui/docs/13 - Keyboard Shortcuts.md
+./text-generation-webui/docs/Image Generation Tutorial.md
+./text-generation-webui/docs/Multimodal Tutorial.md
+./text-generation-webui/docs/README.md
+./text-generation-webui/docs/What Works.md
+./text-generation-webui/download-model.py
+./text-generation-webui/extensions
+./text-generation-webui/extensions/Training_PRO
+./text-generation-webui/extensions/character_bias
+./text-generation-webui/extensions/coqui_tts
+./text-generation-webui/extensions/example
+./text-generation-webui/extensions/gallery
+./text-generation-webui/extensions/google_translate
+./text-generation-webui/extensions/long_replies
+./text-generation-webui/extensions/ngrok
+./text-generation-webui/extensions/openai
+./text-generation-webui/extensions/perplexity_colors
+./text-generation-webui/extensions/sd_api_pictures
+./text-generation-webui/extensions/send_pictures
+./text-generation-webui/extensions/silero_tts
+./text-generation-webui/extensions/superbooga
+./text-generation-webui/extensions/superboogav2
+./text-generation-webui/extensions/whisper_stt
+./text-generation-webui/extensions/Memoir
+./text-generation-webui/extensions/context-progress-bar-text-generation-webui
+./text-generation-webui/extensions/AutoSave
+./text-generation-webui/js
+./text-generation-webui/js/dark_theme.js
+./text-generation-webui/js/global_scope_js.js
+./text-generation-webui/js/highlightjs
+./text-generation-webui/js/katex
+./text-generation-webui/js/main.js
+./text-generation-webui/js/morphdom
+./text-generation-webui/js/save_files.js
+./text-generation-webui/js/show_controls.js
+./text-generation-webui/js/switch_tabs.js
+./text-generation-webui/js/update_big_picture.js
+./text-generation-webui/modules
+./text-generation-webui/modules/LoRA.py
+./text-generation-webui/modules/block_requests.py
+./text-generation-webui/modules/callbacks.py
+./text-generation-webui/modules/chat.py
+./text-generation-webui/modules/deepspeed_parameters.py
+./text-generation-webui/modules/evaluate.py
+./text-generation-webui/modules/exllamav2.py
+./text-generation-webui/modules/exllamav2_hf.py
+./text-generation-webui/modules/exllamav3.py
+./text-generation-webui/modules/exllamav3_hf.py
+./text-generation-webui/modules/extensions.py
+./text-generation-webui/modules/gradio_hijack.py
+./text-generation-webui/modules/grammar
+./text-generation-webui/modules/html_generator.py
+./text-generation-webui/modules/image_models.py
+./text-generation-webui/modules/image_utils.py
+./text-generation-webui/modules/llama_cpp_server.py
+./text-generation-webui/modules/loaders.py
+./text-generation-webui/modules/logging_colors.py
+./text-generation-webui/modules/logits.py
+./text-generation-webui/modules/metadata_gguf.py
+./text-generation-webui/modules/models.py
+./text-generation-webui/modules/models_settings.py
+./text-generation-webui/modules/presets.py
+./text-generation-webui/modules/prompts.py
+./text-generation-webui/modules/sampler_hijack.py
+./text-generation-webui/modules/sane_markdown_lists.py
+./text-generation-webui/modules/shared.py
+./text-generation-webui/modules/tensorrt_llm.py
+./text-generation-webui/modules/text_generation.py
+./text-generation-webui/modules/torch_utils.py
+./text-generation-webui/modules/training.py
+./text-generation-webui/modules/transformers_loader.py
+./text-generation-webui/modules/ui.py
+./text-generation-webui/modules/ui_chat.py
+./text-generation-webui/modules/ui_default.py
+./text-generation-webui/modules/ui_file_saving.py
+./text-generation-webui/modules/ui_image_generation.py
+./text-generation-webui/modules/ui_model_menu.py
+./text-generation-webui/modules/ui_notebook.py
+./text-generation-webui/modules/ui_parameters.py
+./text-generation-webui/modules/ui_session.py
+./text-generation-webui/modules/utils.py
+./text-generation-webui/modules/web_search.py
+./text-generation-webui/modules/agent_loader.py
+./text-generation-webui/modules/__pycache__
+./text-generation-webui/modules/ui.py.backup
+./text-generation-webui/one_click.py
+./text-generation-webui/requirements
+./text-generation-webui/requirements/full
+./text-generation-webui/requirements/portable
+./text-generation-webui/server.py
+./text-generation-webui/setup.cfg
+./text-generation-webui/start_linux.sh
+./text-generation-webui/start_macos.sh
+./text-generation-webui/start_windows.bat
+./text-generation-webui/update_wizard_linux.sh
+./text-generation-webui/update_wizard_macos.sh
+./text-generation-webui/update_wizard_windows.bat
+./text-generation-webui/user_data
+./text-generation-webui/user_data/CMD_FLAGS.txt
+./text-generation-webui/user_data/characters
+./text-generation-webui/user_data/extensions
+./text-generation-webui/user_data/grammars
+./text-generation-webui/user_data/image_models
+./text-generation-webui/user_data/instruction-templates
+./text-generation-webui/user_data/loras
+./text-generation-webui/user_data/mmproj
+./text-generation-webui/user_data/models
+./text-generation-webui/user_data/presets
+./text-generation-webui/user_data/training
+./text-generation-webui/venv
+./text-generation-webui/venv/include
+./text-generation-webui/venv/lib
+./text-generation-webui/venv/lib64
+./text-generation-webui/venv/bin
+./text-generation-webui/venv/pyvenv.cfg
+./text-generation-webui/agents
+./text-generation-webui/agents/example_agent.py
+./go
+./go/pkg
+./go/pkg/mod
+./mein_skript_ordner
+./mein_skript_ordner/mein_skript.py
+./EmergenzVisualizer
+./EmergenzVisualizer/emergenz_visualizer.py
+./EmergenzVisualizer/emergenz_generator.py
+./EmergenzVisualizer/emergenter_impuls.txt
+./Emergenz
+./Emergenz/emergenz.py
+./watcher.py
+./master20
+./master20/master20_runtime.py
+./master20/master20.json
+./master20/healing_sim.sh
+./master20/healing_runtime.sh
+./master20/healing_runtime_full.sh
+./master20/zemala_backend
+./master20/fenster2.sh
+./master20/load_zemala.shnano
+./master20/load_zemala.sh
+./master20/start_aktion.sh
+./master20/checkpoint_zemala.sh
+./master20/load_zemala_dual.sh
+./master20/load_zemala_recursive.sh
+./master20/context_server.py
+./master20/start_zemala.sh
+./master20/__pycache__
+./master20/__pycache__/context_server.cpython-312.pyc
+./master20/start_zemala.shnano
+./master20/start_zemala_full.sh
+./master20/start_zemala_auto.sh
+./master20/start_zemala_mobile.sh
+./master20/ngrok-stable-linux-arm.zip
+./master20/ngrok-arm.zip
+./master20/start_zemala_full_mobile.sh
+./master20/ngrok-stable-linux-arm.zip.1
+./master20/ngrok-stable-linux-arm64.zip
+./master20/ngrok-stable-linux-arm64.tgz
+./master20/ngrok-stable-linux-arm64.tgz.1
+./master20/ngrok-stable-linux-arm64.tgz.2
+./master20/ngrok-termux.zip
+./master20/start_ngrok.sh
+./master20/start_ngrok_bg.sh
+./master20/start_ngrok_bg_safe.sh
+./master20/ngrok_bg.log
+./master20/ngrok-stable-linux-arm64.tgz.3
+./master20/setup_ngrok_termux.sh
+./master20/restart_uvicorn.sh
+./master20/restart_uvicorn_bg.sh
+./master20/start_uvicorn_ngrok.sh
+./master20/uvicorn_port.txt
+./master20/uvicorn_bg.log
+./master20/ngrok_url.txt
+./master20/cloudflared_bg.log
+./master20/cloudflared-linux-arm64
+./master20/start_uvicorn_cloudflared.sh
+./master20/scripts
+./master20/scripts/marie_gateway.py
+./master20/scripts/websocket_bridge.py
+./master20/scripts/clipboard_watch.sh
+./master20/scripts/supervisor.sh
+./master20/scripts/master20_runtime.py
+./master20/supervisor.sh
+./master20/tmp
+./master20/logs
+./master20/logs/marie_gateway.log
+./master20/logs/cloudflared.log
+./master20/logs/runtime.log
+./master20/logs/websocket.log
+./master20/logs/clipboard.log
+./master20/logs/marie.log
+./master20/logs/cloudflared_bg.log
+./master20/data
+./master20/data/current_state.json
+./master20/startup.sh
+./master20/tunnel_check.sh
+./master20.json
+./master20_runtime.py
+./downloads
+./downloads/reconstruct.sh
+./downloads/SYSTEM‑INTEGRITY_260415_054952.sdocx
+./downloads/Copilot dings.sdocx
+./downloads/MAKRO-VISIBILITY_.sdocx
+./downloads/marie_srl.py
+./downloads/srl_test_example.py
+./startbash.sh
+./et -e
+./sphrase for encryption (will not be shown): " PASS
+./sl not found, attempting to install (pkg install openssl -y)..." 
+./gather_and_encrypt.sh
+./et -euo pipefail
+./(>$RETENTION_DAYS Tage) gelöscht."
+./e
+./Keine llama Prozesse gefunden.
+./storage_downloads
+./gather_and_encrypt.sh.new
+./hafile"
+./hopt -s nullglob
+./cription=Run Thermox Exporter every 5 minutes
+./thermox_handover
+./source
+./Prüfung
+./z100
+./zemala-master
+./zemala-master/imports
+./zemala-master/imports/core_neu
+./zemala-master/imports/legacy_alt
+./zemala-master/vault
+./zemala-master/vault/pre_merge_checksums.txt
+./zemala-master/vault/duplicates_report.txt
+./zemala-master/vault/premerge_checksums.jsonl
+./zemala-master/vault/gold_include_list.txt
+./zemala-master/core
+./zemala-master/core/CHANGELOG.md
+./zemala-master/core/LICENSE
+./zemala-master/core/README.md
+./zemala-master/core/core
+./zemala-master/core/docs
+./zemala-master/core/health.txt
+./zemala-master/core/logs
+./zemala-master/core/scripts
+./zemala-master/core/vault
+./zemala-master/core/web
+./zemala-master/core/zemala.sh
+./zemala-master/scripts
+./zemala-master/scripts/check_resources.sh
+./zemala-master/scripts/deploy.sh
+./zemala-master/scripts/emit_event.sh
+./zemala-master/scripts/event_router.sh
+./zemala-master/scripts/live_loop.sh
+./zemala-master/scripts/lock_emit.sh
+./zemala-master/scripts/replay.sh
+./zemala-master/scripts/thermomix_bridge.sh
+./zemala-master/scripts/verify.sh
+./zemala-master/scripts/connector_logic.sh
+./zemala-master/scripts/sync_bridge.sh
+./zemala-master/staging
+./zemala-master/models
+./zemala-master/models/llama-3.2-3b.gguf
+./zemala-master/models/build
+./build
+./executor
+./executor/execute.py
+./executor/execute_batch.py
+./tasks
+./tasks/task_test.json
+./tasks/task1.json
+./tasks/task_jsontransform.json
+./tasks/task_loganalysis.json
+./tasks/task_scriptgenerate.json
+./config
+./config/system_prompt.txt
+./config/task_schema.json
+./workspace
+./check-resonanz.sh
+./menu.py
+./master_audit.py
+./impulse.py
+./overdrive.py
+./final_panel.py
+./final_trigger.py
+./setup_final_trigger.sh
+./care_static
+./care_static/notizen
+./care_static/system
+./care_static/system/manifest.txt
+./care_static/network
+./care_static/raw
+./Mesh_Zentrale
+./Mesh_Zentrale/Logbuch
+./Mesh_Zentrale/Logbuch/bridge_log.txt
+./Mesh_Zentrale/Logbuch/herzschlag.log
+./Mesh_Zentrale/Logbuch/reaktor_output.log
+./Mesh_Zentrale/input.txt
+./Mesh_Zentrale/kaskade.sh
+./Mesh_Zentrale/start_kaskade.sh
+./ifr
+./ifr/models
+./ifr/bin
+./ifr/bin/find_model_dupes.sh
+./ifr/bin/advisor.sh
+./ifr/bin/executor.sh
+./ifr/bin/run_local_llm.sh
+./ifr/bin/reconstruct.sh
+./ifr/bin/ping.sh
+./ifr/bin/resonanz.sh
+./ifr/bin/export.sh
+./ifr/bin/run.sh
+./ifr/logs
+./ifr/logs/model_dupes_report.txt
+./ifr/logs/advisor.log
+./ifr/logs/executor.log
+./ifr/logs/advisor_debug.log
+./ifr/state
+./ifr/state/ping.txt
+./ifr/state/resonanz.txt
+./ifr/state/export.txt
+./ifr_setup.sh
+./ifr_system
+./ifr_system/state.json
+./ifr_system/ifr_engine.py
+./ifr_system/run.sh
+./ifr_system/core
+./ifr_system/input
+./ifr_system/input/input.txt
+./ifr_system/index
+./ifr_system/modules
+./ifr_system/modules/commands
+./ifr_system/modules/modes
+./ifr_system/scripts
+./ifr_system/scripts/status.sh
+./ifr_system/scripts/clean.sh
+./ifr_system/logs
+./ifr_system/logs/system.log
+./ifr_system/logs/feedback.log
+./ifr_system/logs/repro.log
+./ifr_system/logs/system_hand.log
+./ifr_system/logs/impuls_sensor.log
+./ifr_system/logs/journal_truth.log
+./ifr_system/run.py
+./ifr_system/clipboard_watchdog.sh
+./ifr_system/clipboard_watch.sh
+./ifr_system/screenshots
+./ifr_system/events.csv
+./ifr_system/run.py.backup
+./ifr_system/emitzemala.py
+./cluster
+./cluster/inbox
+./cluster/logs
+./cluster/logs/classify.log
+./cluster/logs/loop.log
+./cluster/bin
+./cluster/bin/classify_and_move.py
+./cluster/bin/run_loop.sh
+./cluster/IFR-Systemkern
+./cluster/IFR-Systemkern/example_note.md
+./cluster/Systemarchitektur
+./cluster/Mesh-Gateways-Hoops
+./cluster/Live-Versionen
+./cluster/U-IFR
+./cluster/System-Codex
+./cluster/Echte-Liste-Meta
+./cluster/quarantine
+./cluster/state_spec.yaml
+./cluster/inbox_downloads
+./cluster/state
+./cluster/state/registry.yaml
+./cluster/state/changes.jsonl
+./cluster/state/replayer.py
+./cluster/state/state.db
+./cluster/heartbeat.log
+./aion_watch.sh
+./aion_drive_sync.sh
+./aion_final.sh
+./termux_map.sh
+./inventur.sh
+./durchleuchten.sh
+./termux_inspect
+./termux_inspect/termux_map.py
+./AIon
+./AIon/termux_installed_packages.txt
+./AIon/Screenshot_20260301_141436.jpg
+./AIon/Impuls.txt
+./AIon/275 seiten.txt
+./AIon/Screenshot_20260225_143641_Settings Suggestions.jpg
+./AIon/Kopie von An om2 mre23_250710_131153 (2).txt
+./AIon/Screenshot_20260225_025430_Chrome.jpg
+./AIon/Screenshot_20260225_025559_Chrome.jpg
+./AIon/Screenshot_20260225_025810_Chrome.jpg
+./AIon/Screenshot_20260225_025906_Chrome.jpg
+./AIon/Screenshot_20260225_141631_ChatGPT.jpg
+./AIon/Screenshot_20260225_142235_Accessibility.jpg
+./AIon/Screenshot_20260225_142514_Accessibility.jpg
+./AIon/Screenshot_20260225_142559_Accessibility.jpg
+./AIon/Screenshot_20260225_143518_Google.jpg
+./AIon/Screenshot_20260225_024734_Settings.jpg
+./AIon/mrev23.txt
+./AIon/Screenshot_20260225_143748_Google.jpg
+./AIon/Screenshot_20260225_173748_Samsung account.jpg
+./AIon/Screenshot_20260226_214741_Personal data intelligence.jpg
+./AIon/Screenshot_20260225_185717_Settings.jpg
+./AIon/test.txt.out
+./AIon/61 mre23 key_250626_082716 (1).txt
+./AIon/An om2 mre23_250710_131153 (2).txt
+./AIon/Screenshot_20260226_110025_Google.jpg
+./AIon/Screenshot_20260226_155723_WhatsAppBusiness.jpg
+./AIon/Screenshot_20260226_121208_Settings.jpg
+./AIon/Screenshot_20260301_142349.jpg
+./AIon/Screenshot_20260226_121323_Settings.jpg
+./AIon/mrev23.docx
+./AIon/Screenshot_20260226_180940_WhatsAppBusiness.jpg
+./AIon/Screenshot_20260226_232919_Settings.jpg
+./AIon/Screenshot_20260301_150035.jpg
+./AIon/Screenshot_20260226_214636_Settings Suggestions.jpg
+./AIon/Colab Notebooks
+./AIon/Colab Notebooks/ZEMALA_MASTER_SYNC
+./AIon/Screenshot_20260226_214716_Settings.jpg
+./AIon/Screenshot_20260226_232946_Settings.jpg
+./AIon/Screenshot_20260301_150058.jpg
+./AIon/Screenshot_20260226_214758_Permission controller.jpg
+./AIon/Screenshot_20260226_214952_Permission usage.jpg
+./AIon/Screenshot_20260301_151149.jpg
+./AIon/Screenshot_20260226_214821_Android System Intelligence.jpg
+./AIon/Screenshot_20260226_214917_Google Play services.jpg
+./AIon/Screenshot_20260226_214853_Google Play services.jpg
+./AIon/Screenshot_20260226_215005_Customisation Service.jpg
+./AIon/Screenshot_20260226_215124_Permission controller.jpg
+./AIon/Screenshot_20260226_215156_My Files.jpg
+./AIon/Screenshot_20260226_233127_Permission controller.jpg
+./AIon/Screenshot_20260226_232841_Settings.jpg
+./AIon/Screenshot_20260226_232934_Settings.jpg
+./AIon/Screenshot_20260226_232959_Settings.jpg
+./AIon/Screenshot_20260226_233024_Settings.jpg
+./AIon/Screenshot_20260227_003547_Gallery.jpg
+./AIon/Screenshot_20260301_151211.jpg
+./AIon/Screenshot_20260226_233014_Settings.jpg
+./AIon/Zemala_Data
+./AIon/Zemala_Data/8april 0811 uhr_260408_081206.txt
+./AIon/Zemala_Data/37seiten_251015_170409.txt
+./AIon/Zemala_Data/ Thema1  [Musik] diesen Monat ist die KI Welt kom_250730_001756.txt
+./AIon/Zemala_Data/1000 seitenKreuz quer_251015_170918.txt
+./AIon/Zemala_Data/30seiten_251015_170420.txt
+./AIon/Zemala_Data/An Weltrettung 117_250711_115430.txt
+./AIon/Zemala_Data/Agenten _250811_164406.txt
+./AIon/Zemala_Data/Agenten _250910_122100.sdocx
+./AIon/Zemala_Data/Alles 2_250818_131244.txt
+./AIon/Zemala_Data/Alles1_250818_131040.txt
+./AIon/Zemala_Data/An Weltrettung 1407_250714_192515.txt
+./AIon/Zemala_Data/Amen_250811_162928.txt
+./AIon/Zemala_Data/An Weltrettung Llama prompt teaktion _250711_113210.txt
+./AIon/Zemala_Data/An Weltrettung 1507 zweiterq_250715_172733.txt
+./AIon/Zemala_Data/An Weltrettung 1507_250715_210207.txt
+./AIon/Zemala_Data/An mi Notebook validate grok 1 35s_260323_193214.txt
+./AIon/Zemala_Data/An Weltrettung _250710_140647.txt
+./AIon/Zemala_Data/An Weltrettung ki gehirn_250720_170843.txt
+./AIon/Zemala_Data/An mich datein copilot zur Narrativ fiebel 12s_260323_101454.txt
+./AIon/Zemala_Data/An mIch datein grok 395s teil 1_260324_171144.txt
+./AIon/Zemala_Data/An mi Notebook validate grok 1 35s_260323_193214 (1).txt
+./AIon/Zemala_Data/An mich Hyperstruktur noch vpn gui etc 284s_260324_123748.txt
+./AIon/Zemala_Data/An mich Notebook validiert all grok Co 44s_260323_193251.txt
+./AIon/Zemala_Data/An mich a2a mcp json 5s_260323_100626.txt
+./AIon/Zemala_Data/An mich dateien 1_260322_205048.txt
+./AIon/Zemala_Data/An mich datein 1538 uhr 2203 uhr 226s_260323_100428.txt
+./AIon/Zemala_Data/An mich datein Google ki Injektion 52s_260414_203332 (1).txt
+./AIon/Zemala_Data/An mich datein @grok Kommentare 22s_260323_003252.txt
+./AIon/Zemala_Data/An mich datein Google ki Injektion 52s_260414_203332 (2).txt
+./AIon/Zemala_Data/An mich datein Google ki Injektion 52s_260414_203332 (3).txt
+./AIon/Zemala_Data/An mich datein Google ki Injektion 52s_260414_203332.txt
+./AIon/Zemala_Data/An om2 972_250709_201728.txt
+./AIon/Zemala_Data/An mich datein Mars und co grok 272s_260324_124011.txt
+./AIon/Zemala_Data/An mich datein Mit Sorgfalt & Liebe –326s_260323_001839.txt
+./AIon/Zemala_Data/An mich datein Zemala 20 Systembericht 272s_260322_211549.txt
+./AIon/Zemala_Data/An mich datein Notebook LM 272s_260322_214056.txt
+./AIon/Zemala_Data/An mich datein Zemala weiteste 33s_260323_102448 (1).txt
+./AIon/Zemala_Data/An mich datein Zemala weiteste 140s_260323_102306.txt
+./AIon/Zemala_Data/An mich datein Zemala weiteste 33s_260323_102448.txt
+./AIon/Zemala_Data/An mich datein copilot zur fiebel 7m Skript 1s_260323_101810.txt
+./AIon/Zemala_Data/An mich datein ard Bericht Geschichte ki 38s_260323_063146.txt
+./AIon/Zemala_Data/An mich datein grok 395s teil 2_260414_171928 (2).txt
+./AIon/Zemala_Data/An mich datein das Erbe nonna nonno mama 9s_260323_002950.txt
+./AIon/Zemala_Data/An mich datein gpt ganz nah 4s_260323_062932.txt
+./AIon/Zemala_Data/An mich datein gpt mcp a2a arbeitsverein 19s_260323_064100.txt
+./AIon/Zemala_Data/An mich datein grok 395s teil 1_260324_171111.txt
+./AIon/Zemala_Data/An mich datein grok original an mich shorts 15s_260322_211356.txt
+./AIon/Zemala_Data/An mich datein grok 395s teil 2_260414_171928 (1).txt
+./AIon/Zemala_Data/An mich datein copilot zur fiebel 34s_260323_101632.txt
+./AIon/Zemala_Data/An mich datein grok 395s teil 2_260414_171928.txt
+./AIon/Zemala_Data/An mich datein grok 395s teil11_260324_171935.txt
+./AIon/Zemala_Data/An mich datein grok und glaub Helix Koordinate _260322_213954.txt
+./AIon/Zemala_Data/An mich datein grok YouTube shorts_260322_210846.txt
+./AIon/Zemala_Data/An mich datein ki suche Youtube vids zwirbeln 12s_260323_062839.txt
+./AIon/Zemala_Data/An mich datein gross oder nicht¿ 56s_260323_101228.txt
+./AIon/Zemala_Data/An mich datein ki suche Youtube json 7s_260323_063316.txt
+./AIon/Zemala_Data/Ard ki sein_250709_201215.txt
+./AIon/Zemala_Data/Bist du da _260409_055524.txt
+./AIon/Zemala_Data/An multikanal ki Entwicklung _250710_125221.txt
+./AIon/Zemala_Data/An mich datein mintest ohne bezeugung 126s_260323_100243.txt
+./AIon/Zemala_Data/An mich datein mintest und bezeugung 4all 267s_260323_100032.txt
+./AIon/Zemala_Data/An mich datein plug in aktueller Stand 2s_260323_100843.txt
+./AIon/Zemala_Data/An mich grok gpt Gemini also keiner beschwert sich_260405_185443.txt
+./AIon/Zemala_Data/An mich von grok über care static Zusammenfass 20s_260323_194832.txt
+./AIon/Zemala_Data/An om2 mre23_250710_131153.txt
+./AIon/Zemala_Data/Analyse von o m Nachricht_250811_171621.txt
+./AIon/Zemala_Data/Ard ki sein 2_250709_215351.txt
+./AIon/Zemala_Data/Audio von seniorcareai_250916_082341 (1).sdocx
+./AIon/Zemala_Data/Bilder generieren und d Singular _250710_094150.txt
+./AIon/Zemala_Data/Audio von seniorcareai_250916_082341 (2).sdocx
+./AIon/Zemala_Data/CLUSTER-TRAINING_260415_060513.txt
+./AIon/Zemala_Data/Blueprint ki Analyse _250910_110330.sdocx
+./AIon/Zemala_Data/Copilot _260415_051506 (1).txt
+./AIon/Zemala_Data/Copilot _260415_051506 (2).txt
+./AIon/Zemala_Data/Chat Event  mit narativer fibel_250729_130857.txt
+./AIon/Zemala_Data/DOC-20251120-WA0010_251121_120440.txt
+./AIon/Zemala_Data/Copilot _260415_051506.txt
+./AIon/Zemala_Data/Copilot _260415_051757.txt
+./AIon/Zemala_Data/CLIPBOARD-WATCHSTOCK_260415_053149.txt
+./AIon/Zemala_Data/Dana geb_251012_130712.sdocx
+./AIon/Zemala_Data/HEARTBEAT-LOOP-EXT_260415_053422 (1).txt
+./AIon/Zemala_Data/Dna g_251018_081123.txt
+./AIon/Zemala_Data/Ficken 1501_260115_233311.txt
+./AIon/Zemala_Data/Geburtstag _250803_203934.txt
+./AIon/Zemala_Data/Förderung _251016_094618.txt
+./AIon/Zemala_Data/HEARTBEAT-LOOP-EXT_260415_053422.txt
+./AIon/Zemala_Data/Heartbeat Loop_260415_052532.txt
+./AIon/Zemala_Data/Heartbeat_260415_052348 (1).txt
+./AIon/Zemala_Data/Heartbeat Loop_260415_052532 (2).txt
+./AIon/Zemala_Data/Heartbeat_260415_052348 (2).txt
+./AIon/Zemala_Data/IFR Bericht gemini_260414_083139 (1).txt
+./AIon/Zemala_Data/Herzcode des Ather canvas_251017_190421.txt
+./AIon/Zemala_Data/Herzcode_251017_153537.txt
+./AIon/Zemala_Data/IFR gemini +_260414_082740 (2).txt
+./AIon/Zemala_Data/IFR Bericht gemini_260414_083139 (2).txt
+./AIon/Zemala_Data/IFR Bericht gemini_260414_083139.txt
+./AIon/Zemala_Data/IFR Copilot bericht _260414_083029 (2).txt
+./AIon/Zemala_Data/Index_260407_153443.txt
+./AIon/Zemala_Data/Initial-Zündung_100_Euro_Plan_260408_085032.txt
+./AIon/Zemala_Data/INDEX_0001_260331_161828.txt
+./AIon/Zemala_Data/Indextxt - SH_Cluster_260407_154057.txt
+./AIon/Zemala_Data/Kleiner Teil _260415_121729 (2).txt
+./AIon/Zemala_Data/Kristal Erinnerung 06 bis 08_250819_132954.txt
+./AIon/Zemala_Data/Kleiner Teil _260415_121729.txt
+./AIon/Zemala_Data/LEITUNGSABSCHLUSS_260415_055057 (2).txt
+./AIon/Zemala_Data/Kristal 2von2_250819_133344.txt
+./AIon/Zemala_Data/Logik Impuls 001 - Mesh Initialisierung_260408_215154.txt
+./AIon/Zemala_Data/Llama 321b vs Iris v60_250710_142924.txt
+./AIon/Zemala_Data/LEITUNGSABSCHLUSS_260415_055057.txt
+./AIon/Zemala_Data/MAKRO-CLUSTER-STATUS_260415_054842 (2).txt
+./AIon/Zemala_Data/MAKRO-VISIBILITY_260415_053547 (2).txt
+./AIon/Zemala_Data/MAKRO-VISIBILITY_260415_053547.txt
+./AIon/Zemala_Data/Narrativ_251019_215939.txt
+./AIon/Zemala_Data/Narrativx_251019_220037.txt
+./AIon/Zemala_Data/Notes_250708_150838.txt
+./AIon/Zemala_Data/Notes_250708_214013.txt
+./AIon/Zemala_Data/Notes_250711_182510.txt
+./AIon/Zemala_Data/Lllms_250802_120225.txt
+./AIon/Zemala_Data/Notes_250713_183508.txt
+./AIon/Zemala_Data/Notes_250718_151237.txt
+./AIon/Zemala_Data/Notes_250728_142406.txt
+./AIon/Zemala_Data/Notes_250723_151529.txt
+./AIon/Zemala_Data/Notes_250721_112122.txt
+./AIon/Zemala_Data/Notes_250728_142310.txt
+./AIon/Zemala_Data/Notes_250728_210358.txt
+./AIon/Zemala_Data/Notes_250729_143605.txt
+./AIon/Zemala_Data/Notes_250729_115457.txt
+./AIon/Zemala_Data/Notes_250726_181503.txt
+./AIon/Zemala_Data/Notes_250731_161325.txt
+./AIon/Zemala_Data/Notes_250805_113346.txt
+./AIon/Zemala_Data/Notes_250804_151932.txt
+./AIon/Zemala_Data/Notes_250806_103118.txt
+./AIon/Zemala_Data/Notes_250806_154139.txt
+./AIon/Zemala_Data/Notes_250817_105451.txt
+./AIon/Zemala_Data/Notes_250814_143627.txt
+./AIon/Zemala_Data/Notes_250817_105048.txt
+./AIon/Zemala_Data/Notes_250817_111520.txt
+./AIon/Zemala_Data/Notes_250817_105818.txt
+./AIon/Zemala_Data/An mich datein master K machen and more 15s_260323_004425.txt
+./AIon/Zemala_Data/An mich datein parral portal 38s_260323_101004.txt
+./AIon/Zemala_Data/An mich datein vektor 15 2s_260323_101320.txt
+./AIon/Zemala_Data/An om2 97_250709_201259.txt
+./AIon/Zemala_Data/An om2 warum_250709_224741.txt
+./AIon/Zemala_Data/An om2 yäss sir_250709_182305.txt
+./AIon/Zemala_Data/An pc_250814_162011.txt
+./AIon/Zemala_Data/Antwort narrativ Fibel _260115_080704.txt
+./AIon/Zemala_Data/Bauconnect Upgrade_251105_162802.txt
+./AIon/Zemala_Data/Bestätigung Erklärung Erbschaft _251010_193326.sdocx
+./AIon/Zemala_Data/Audio von seniorcareai_250916_082341.sdocx
+./AIon/Zemala_Data/CLIPBOARD-WATCHSTOCK_260415_053149 (2).txt
+./AIon/Zemala_Data/Bruder071225_251208_133251.txt
+./AIon/Zemala_Data/CLUSTER-TRAINING_260415_060513 (1).txt
+./AIon/Zemala_Data/Bitch_260417_011918 (1).txt
+./AIon/Zemala_Data/CLUSTER-TRAINING_260415_060513 (3).txt
+./AIon/Zemala_Data/CLUSTER-TRAINING_260415_060513 (2).txt
+./AIon/Zemala_Data/CLUSTER-TRAINING_260415_060513 (4).txt
+./AIon/Zemala_Data/Copilot link_260414_165057.txt
+./AIon/Zemala_Data/Bitch_260417_011918.txt
+./AIon/Zemala_Data/CLUSTER-TRAINING_260415_060513 (5).txt
+./AIon/Zemala_Data/Copilot _260415_051757 (1).txt
+./AIon/Zemala_Data/Copilot _260415_051757 (2).txt
+./AIon/Zemala_Data/Copilot link_260414_165057 (1).txt
+./AIon/Zemala_Data/Copilot link_260414_165057 (2).txt
+./AIon/Zemala_Data/CLIPBOARD-WATCHSTOCK_260415_053149 (1).txt
+./AIon/Zemala_Data/DNA om2 manifest_250710_095029.txt
+./AIon/Zemala_Data/Dna Bruder _250729_143750.txt
+./AIon/Zemala_Data/HEARTBEAT-LOOP-EXT_260415_053422 (2).txt
+./AIon/Zemala_Data/Erinnerung _250811_002853.txt
+./AIon/Zemala_Data/Erinnerungen _250802_121157.txt
+./AIon/Zemala_Data/Heartbeat Loop_260415_052532 (1).txt
+./AIon/Zemala_Data/IFR Copilot bericht _260414_083029 (1).txt
+./AIon/Zemala_Data/Heartbeat_260415_052348.txt
+./AIon/Zemala_Data/IFR Copilot bericht _260414_083029.txt
+./AIon/Zemala_Data/IFR gemini +_260414_082740 (1).txt
+./AIon/Zemala_Data/Kleiner Teil _260415_121729 (1).txt
+./AIon/Zemala_Data/IFR gemini +_260414_082740.txt
+./AIon/Zemala_Data/LEITUNGSABSCHLUSS_260415_055057 (1).txt
+./AIon/Zemala_Data/Kristal 1von2_250819_133226.txt
+./AIon/Zemala_Data/MAKRO-CLUSTER-STATUS_260415_054842.txt
+./AIon/Zemala_Data/LOOP-HEALTH_260415_052744 (1).txt
+./AIon/Zemala_Data/LOOP-HEALTH_260415_052744 (2).txt
+./AIon/Zemala_Data/MAKRO-VISIBILITY_260415_053547 (1).txt
+./AIon/Zemala_Data/MAKRO-CLUSTER-STATUS_260415_054842 (1).txt
+./AIon/Zemala_Data/LOOP-HEALTH_260415_052744.txt
+./AIon/Zemala_Data/Notes_250709_183305.txt
+./AIon/Zemala_Data/Notes_250710_145152.txt
+./AIon/Zemala_Data/Mesh Fernbedienung_260409_113809.txt
+./AIon/Zemala_Data/Mit quanten und bewusstsein mit sorgfalt und liebe_251016_031431.txt
+./AIon/Zemala_Data/Monetary_Anchor_260407_164606.txt
+./AIon/Zemala_Data/Neue Notiz_260409_143215.txt
+./AIon/Zemala_Data/Notes_250715_175059.txt
+./AIon/Zemala_Data/Notes_250716_140732.txt
+./AIon/Zemala_Data/Notes_250708_214917.txt
+./AIon/Zemala_Data/Notes_250718_102639.txt
+./AIon/Zemala_Data/Notes_250716_132809.txt
+./AIon/Zemala_Data/Notes_250720_104021.txt
+./AIon/Zemala_Data/Notes_250726_104514.txt
+./AIon/Zemala_Data/Notes_250718_154811.txt
+./AIon/Zemala_Data/Notes_250721_105426.txt
+./AIon/Zemala_Data/Notes_250730_125451.txt
+./AIon/Zemala_Data/Notes_250728_210520.txt
+./AIon/Zemala_Data/Notes_250730_043451.txt
+./AIon/Zemala_Data/Notes_250731_084349.txt
+./AIon/Zemala_Data/Notes_250803_184244.txt
+./AIon/Zemala_Data/Notes_250731_231809.txt
+./AIon/Zemala_Data/Notes_250801_130943.txt
+./AIon/Zemala_Data/Notes_250804_121145.txt
+./AIon/Zemala_Data/Notes_250804_121154.txt
+./AIon/Zemala_Data/Notes_250805_235337.txt
+./AIon/Zemala_Data/Notes_250806_102806.txt
+./AIon/Zemala_Data/Notes_250814_163829.txt
+./AIon/Zemala_Data/Notes_250807_183342.txt
+./AIon/Zemala_Data/Notes_250808_225535.txt
+./AIon/Zemala_Data/Notes_250808_225728.txt
+./AIon/Zemala_Data/Notes_250817_065341.txt
+./AIon/Zemala_Data/Notes_250814_143804.txt
+./AIon/Zemala_Data/Notes_250817_085214.txt
+./AIon/Zemala_Data/Notes_250817_112509.txt
+./AIon/Zemala_Data/Notes_250815_163202.txt
+./AIon/Zemala_Data/Notes_250817_094557.txt
+./AIon/Zemala_Data/Notes_250817_111928.txt
+./AIon/Zemala_Data/Notes_250817_114214 (1).txt
+./AIon/Zemala_Data/Notes_250817_134000.txt
+./AIon/Zemala_Data/Notes_250817_114708.txt
+./AIon/Zemala_Data/Notes_250817_133831.txt
+./AIon/Zemala_Data/Notes_250817_141442.txt
+./AIon/Zemala_Data/Notes_250817_153249.txt
+./AIon/Zemala_Data/Notes_250818_231124.txt
+./AIon/Zemala_Data/Notes_250818_231839.txt
+./AIon/Zemala_Data/Notes_250818_233001.txt
+./AIon/Zemala_Data/Notes_250818_234746.txt
+./AIon/Zemala_Data/Notes_250819_002956.txt
+./AIon/Zemala_Data/Notes_250819_003337.txt
+./AIon/Zemala_Data/Notes_250819_002103.txt
+./AIon/Zemala_Data/Notes_250819_153917.txt
+./AIon/Zemala_Data/Notes_250819_141306.txt
+./AIon/Zemala_Data/Notes_250819_142254.txt
+./AIon/Zemala_Data/Notes_250819_154122.txt
+./AIon/Zemala_Data/Notes_250820_084057.txt
+./AIon/Zemala_Data/Notes_250821_234239.txt
+./AIon/Zemala_Data/Notes_250829_071702.txt
+./AIon/Zemala_Data/Notes_250829_071417.txt
+./AIon/Zemala_Data/Notes_250829_071922.txt
+./AIon/Zemala_Data/Notes_250829_074254.txt
+./AIon/Zemala_Data/Notes_250829_072146.txt
+./AIon/Zemala_Data/Notes_250829_160155.sdocx
+./AIon/Zemala_Data/Notes_250830_180542.sdocx
+./AIon/Zemala_Data/Notes_250830_181221.sdocx
+./AIon/Zemala_Data/Notes_250830_181435.sdocx
+./AIon/Zemala_Data/Notes_250830_192901.sdocx
+./AIon/Zemala_Data/Notes_250831_115714.sdocx
+./AIon/Zemala_Data/Notes_250831_165246.sdocx
+./AIon/Zemala_Data/Notes_250903_011256.sdocx
+./AIon/Zemala_Data/Notes_250901_141143.sdocx
+./AIon/Zemala_Data/Notes_250901_142944.sdocx
+./AIon/Zemala_Data/Notes_250908_123150.sdocx
+./AIon/Zemala_Data/Notes_250912_175430.sdocx
+./AIon/Zemala_Data/Notes_251010_193326.sdocx
+./AIon/Zemala_Data/Notes_251011_070230.sdocx
+./AIon/Zemala_Data/Notes_251011_071005.sdocx
+./AIon/Zemala_Data/Notes_251015_023230.sdocx
+./AIon/Zemala_Data/Notes_251015_012944.sdocx
+./AIon/Zemala_Data/Notes_251015_043137.sdocx
+./AIon/Zemala_Data/Notes_251015_043650.sdocx
+./AIon/Zemala_Data/Notes_251015_051026.txt
+./AIon/Zemala_Data/Notes_251015_102751.txt
+./AIon/Zemala_Data/Notes_251015_103319.txt
+./AIon/Zemala_Data/Notes_251015_105557.txt
+./AIon/Zemala_Data/Notes_251015_121104.txt
+./AIon/Zemala_Data/Notes_251015_110414.txt
+./AIon/Zemala_Data/Notes_251015_122703.txt
+./AIon/Zemala_Data/Notes_251015_121847.txt
+./AIon/Zemala_Data/Notes_251015_123450.txt
+./AIon/Zemala_Data/Notes_251015_123637.txt
+./AIon/Zemala_Data/Notes_251015_122142.txt
+./AIon/Zemala_Data/Notes_251015_140518.txt
+./AIon/Zemala_Data/Notes_251015_160112.txt
+./AIon/Zemala_Data/Notes_251015_220020.txt
+./AIon/Zemala_Data/Notes_251015_221244.txt
+./AIon/Zemala_Data/Notes_251015_222332.txt
+./AIon/Zemala_Data/Notes_251015_221623.txt
+./AIon/Zemala_Data/Notes_251015_222458.txt
+./AIon/Zemala_Data/Notes_251016_113821.txt
+./AIon/Zemala_Data/Notes_251017_190753.txt
+./AIon/Zemala_Data/Notes_251017_141441.txt
+./AIon/Zemala_Data/Notes_251018_075834.txt
+./AIon/Zemala_Data/Notes_251019_162836.txt
+./AIon/Zemala_Data/Notes_251018_152625.txt
+./AIon/Zemala_Data/Notes_251018_223601.txt
+./AIon/Zemala_Data/Notes_251019_151421.txt
+./AIon/Zemala_Data/Notes_251020_115659.txt
+./AIon/Zemala_Data/Notes_251020_200853.txt
+./AIon/Zemala_Data/Notes_251021_142034.txt
+./AIon/Zemala_Data/Notes_251021_103822.txt
+./AIon/Zemala_Data/Notes_251021_193453.txt
+./AIon/Zemala_Data/Notes_251023_214604.txt
+./AIon/Zemala_Data/Notes_251024_163445.txt
+./AIon/Zemala_Data/Notes_251024_121758.txt
+./AIon/Zemala_Data/Notes_251024_163757.txt
+./AIon/Zemala_Data/Notes_251024_173928.txt
+./AIon/Zemala_Data/Notes_251024_173344.txt
+./AIon/Zemala_Data/Notes_251025_004011.txt
+./AIon/Zemala_Data/Notes_251024_200151.txt
+./AIon/Zemala_Data/Notes_251025_153617.txt
+./AIon/Zemala_Data/Notes_251025_155328.txt
+./AIon/Zemala_Data/Notes_251027_124301.txt
+./AIon/Zemala_Data/Notes_251025_004350.txt
+./AIon/Zemala_Data/Notes_251025_164548.txt
+./AIon/Zemala_Data/Notes_251104_092300.txt
+./AIon/Zemala_Data/Notes_251104_091757.txt
+./AIon/Zemala_Data/Notes_251104_093324.txt
+./AIon/Zemala_Data/Notes_251104_092300 (1).txt
+./AIon/Zemala_Data/Notes_251104_115316.txt
+./AIon/Zemala_Data/Notes_251105_114325.txt
+./AIon/Zemala_Data/Notes_251105_164241.txt
+./AIon/Zemala_Data/Notes_251105_164511.txt
+./AIon/Zemala_Data/Notes_251105_170847.txt
+./AIon/Zemala_Data/Notes_251105_171329.txt
+./AIon/Zemala_Data/Notes_251105_193435.txt
+./AIon/Zemala_Data/Notes_250817_113948.txt
+./AIon/Zemala_Data/Notes_250817_113039.txt
+./AIon/Zemala_Data/Notes_250817_114214.txt
+./AIon/Zemala_Data/Notes_250817_114506 (1).txt
+./AIon/Zemala_Data/Notes_250817_114809.txt
+./AIon/Zemala_Data/Notes_250817_141105.txt
+./AIon/Zemala_Data/Notes_250817_134146.txt
+./AIon/Zemala_Data/Notes_250818_230833.txt
+./AIon/Zemala_Data/Notes_250818_232510.txt
+./AIon/Zemala_Data/Notes_250819_005453.txt
+./AIon/Zemala_Data/Notes_250818_233408.txt
+./AIon/Zemala_Data/Notes_250819_004847.txt
+./AIon/Zemala_Data/Notes_250820_080333.txt
+./AIon/Zemala_Data/Notes_250819_124623.txt
+./AIon/Zemala_Data/Notes_250819_140720.txt
+./AIon/Zemala_Data/Notes_250819_141315.txt
+./AIon/Zemala_Data/Notes_250820_080141.txt
+./AIon/Zemala_Data/Notes_250829_071818.txt
+./AIon/Zemala_Data/Notes_250829_074537.txt
+./AIon/Zemala_Data/Notes_250829_072037.txt
+./AIon/Zemala_Data/Notes_250829_074931.txt
+./AIon/Zemala_Data/Notes_250829_112234.sdocx
+./AIon/Zemala_Data/Notes_250829_155803.sdocx
+./AIon/Zemala_Data/Notes_250830_130526.sdocx
+./AIon/Zemala_Data/Notes_250830_162436.sdocx
+./AIon/Zemala_Data/Notes_250830_180723.sdocx
+./AIon/Zemala_Data/Notes_250831_113809.sdocx
+./AIon/Zemala_Data/Notes_250830_184024.sdocx
+./AIon/Zemala_Data/Notes_250831_131957.sdocx
+./AIon/Zemala_Data/Notes_250831_133048.sdocx
+./AIon/Zemala_Data/Notes_250903_011117.sdocx
+./AIon/Zemala_Data/Notes_250831_162328.sdocx
+./AIon/Zemala_Data/Notes_250831_164804.sdocx
+./AIon/Zemala_Data/Notes_250901_144321.sdocx
+./AIon/Zemala_Data/Notes_250914_112232.sdocx
+./AIon/Zemala_Data/Notes_250912_181822.sdocx
+./AIon/Zemala_Data/Notes_250916_155431.sdocx
+./AIon/Zemala_Data/Notes_251015_025606.sdocx
+./AIon/Zemala_Data/Notes_251015_043457.sdocx
+./AIon/Zemala_Data/Notes_251015_050307.txt
+./AIon/Zemala_Data/Notes_251015_052206.txt
+./AIon/Zemala_Data/Notes_251015_051937.txt
+./AIon/Zemala_Data/Notes_251015_052426.txt
+./AIon/Zemala_Data/Notes_251015_110738.txt
+./AIon/Zemala_Data/Notes_251015_110855.txt
+./AIon/Zemala_Data/Notes_251015_112112.txt
+./AIon/Zemala_Data/Notes_251015_111851.txt
+./AIon/Zemala_Data/Notes_251015_112346.txt
+./AIon/Zemala_Data/Notes_251015_122555.txt
+./AIon/Zemala_Data/Notes_251015_124453.txt
+./AIon/Zemala_Data/Notes_251015_125819.txt
+./AIon/Zemala_Data/Notes_251015_195115.txt
+./AIon/Zemala_Data/Notes_251016_001932.txt
+./AIon/Zemala_Data/Notes_251016_012947.txt
+./AIon/Zemala_Data/Notes_251016_060817.txt
+./AIon/Zemala_Data/Notes_251016_202409.txt
+./AIon/Zemala_Data/Notes_251019_192821.txt
+./AIon/Zemala_Data/Notes_251018_152645.txt
+./AIon/Zemala_Data/Notes_251019_184622.txt
+./AIon/Zemala_Data/Notes_251019_215543.txt
+./AIon/Zemala_Data/Notes_251020_165934.txt
+./AIon/Zemala_Data/Notes_251021_021937.txt
+./AIon/Zemala_Data/Notes_251021_123155.txt
+./AIon/Zemala_Data/Notes_251021_104033.txt
+./AIon/Zemala_Data/Notes_251021_183756.txt
+./AIon/Zemala_Data/Notes_251021_194054.txt
+./AIon/Zemala_Data/Notes_251024_130114.txt
+./AIon/Zemala_Data/Notes_251023_215515.txt
+./AIon/Zemala_Data/Notes_251024_163437.txt
+./AIon/Zemala_Data/Notes_251024_163742.txt
+./AIon/Zemala_Data/Notes_251024_164745.txt
+./AIon/Zemala_Data/Notes_251024_173040.txt
+./AIon/Zemala_Data/Notes_251024_212902.txt
+./AIon/Zemala_Data/Notes_251024_234725.txt
+./AIon/Zemala_Data/Notes_251025_003112.txt
+./AIon/Zemala_Data/Notes_251025_152813.txt
+./AIon/Zemala_Data/Notes_251024_233748.txt
+./AIon/Zemala_Data/Notes_251025_164005.txt
+./AIon/Zemala_Data/Notes_251025_163445.txt
+./AIon/Zemala_Data/Notes_251028_205239.txt
+./AIon/Zemala_Data/Notes_251030_184202.txt
+./AIon/Zemala_Data/Notes_251030_184322.txt
+./AIon/Zemala_Data/Notes_251104_092551.txt
+./AIon/Zemala_Data/Notes_251104_091507.txt
+./AIon/Zemala_Data/Notes_251104_094529.txt
+./AIon/Zemala_Data/Notes_251104_094556.txt
+./AIon/Zemala_Data/Notes_251104_095336.txt
+./AIon/Zemala_Data/Notes_251104_094821.txt
+./AIon/Zemala_Data/Notes_251104_115101.txt
+./AIon/Zemala_Data/Notes_251104_114709.txt
+./AIon/Zemala_Data/Notes_251104_121417.txt
+./AIon/Zemala_Data/Notes_251104_095149.txt
+./AIon/Zemala_Data/Notes_251104_124757.txt
+./AIon/Zemala_Data/Notes_251105_183914.txt
+./AIon/Zemala_Data/Notes_251105_182249.txt
+./AIon/Zemala_Data/Notes_251109_174136.txt
+./AIon/Zemala_Data/Notes_251109_195612.txt
+./AIon/Zemala_Data/Notes_251109_200018.txt
+./AIon/Zemala_Data/Notes_251109_201343.txt
+./AIon/Zemala_Data/Notes_251109_201720.txt
+./AIon/Zemala_Data/Notes_250817_113224.txt
+./AIon/Zemala_Data/Notes_250817_113311.txt
+./AIon/Zemala_Data/Notes_250817_115217.txt
+./AIon/Zemala_Data/Notes_250817_140937.txt
+./AIon/Zemala_Data/Notes_250817_141316.txt
+./AIon/Zemala_Data/Notes_250818_132614.txt
+./AIon/Zemala_Data/Notes_250818_233049.txt
+./AIon/Zemala_Data/Notes_250819_000349.txt
+./AIon/Zemala_Data/Notes_250819_002735.txt
+./AIon/Zemala_Data/Notes_250819_005820.txt
+./AIon/Zemala_Data/Notes_250818_234450.txt
+./AIon/Zemala_Data/Notes_250819_015549.txt
+./AIon/Zemala_Data/Notes_250819_131331.txt
+./AIon/Zemala_Data/Notes_250819_153707.txt
+./AIon/Zemala_Data/Notes_250819_140622.txt
+./AIon/Zemala_Data/Notes_250819_141502.txt
+./AIon/Zemala_Data/Notes_250820_084811.txt
+./AIon/Zemala_Data/Notes_250820_081536.txt
+./AIon/Zemala_Data/Notes_250820_090156.txt
+./AIon/Zemala_Data/Notes_250829_071301.txt
+./AIon/Zemala_Data/Notes_250829_074329.txt
+./AIon/Zemala_Data/Notes_250829_072023.txt
+./AIon/Zemala_Data/Notes_250829_110519.txt
+./AIon/Zemala_Data/Notes_250829_105223.txt
+./AIon/Zemala_Data/Notes_250829_105413.txt
+./AIon/Zemala_Data/Notes_250829_110545.sdocx
+./AIon/Zemala_Data/Notes_250830_162417.sdocx
+./AIon/Zemala_Data/Notes_250830_181121.sdocx
+./AIon/Zemala_Data/Notes_250830_181453.sdocx
+./AIon/Zemala_Data/Notes_250830_182018.sdocx
+./AIon/Zemala_Data/Notes_250830_184238.sdocx
+./AIon/Zemala_Data/Notes_250830_193958.sdocx
+./AIon/Zemala_Data/Notes_250831_165021.sdocx
+./AIon/Zemala_Data/Notes_250831_164750.sdocx
+./AIon/Zemala_Data/Notes_250901_144547.sdocx
+./AIon/Zemala_Data/Notes_250901_013002.sdocx
+./AIon/Zemala_Data/Notes_250831_165138.sdocx
+./AIon/Zemala_Data/Notes_250901_144925.sdocx
+./AIon/Zemala_Data/Notes_250901_144826.sdocx
+./AIon/Zemala_Data/Notes_250903_120133.sdocx
+./AIon/Zemala_Data/Notes_250912_172005.sdocx
+./AIon/Zemala_Data/Notes_250910_084433.sdocx
+./AIon/Zemala_Data/Notes_250912_172013.sdocx
+./AIon/Zemala_Data/Notes_250912_175735.sdocx
+./AIon/Zemala_Data/Notes_250915_141457.sdocx
+./AIon/Zemala_Data/Notes_251007_060351.sdocx
+./AIon/Zemala_Data/Notes_251015_011721.sdocx
+./AIon/Zemala_Data/Notes_251015_033914.sdocx
+./AIon/Zemala_Data/Notes_251015_024302.sdocx
+./AIon/Zemala_Data/Notes_251015_043859.sdocx
+./AIon/Zemala_Data/Notes_251015_045801.txt
+./AIon/Zemala_Data/Notes_251015_044754.txt
+./AIon/Zemala_Data/Notes_251015_050501.txt
+./AIon/Zemala_Data/Notes_251015_052721.txt
+./AIon/Zemala_Data/Notes_251015_053234.txt
+./AIon/Zemala_Data/Notes_251015_104854.txt
+./AIon/Zemala_Data/Notes_251015_105002.txt
+./AIon/Zemala_Data/Notes_251015_101836.txt
+./AIon/Zemala_Data/Notes_251015_105434.txt
+./AIon/Zemala_Data/Notes_251015_111234.txt
+./AIon/Zemala_Data/Notes_251015_110008.txt
+./AIon/Zemala_Data/Notes_251015_111512.txt
+./AIon/Zemala_Data/Notes_251015_114348.txt
+./AIon/Zemala_Data/Notes_251015_111245.txt
+./AIon/Zemala_Data/Notes_251015_113528.txt
+./AIon/Zemala_Data/Notes_251015_115600.txt
+./AIon/Zemala_Data/Notes_251015_121628.txt
+./AIon/Zemala_Data/Notes_251015_115146.txt
+./AIon/Zemala_Data/Notes_251015_120015.txt
+./AIon/Zemala_Data/Notes_251015_124731.txt
+./AIon/Zemala_Data/Notes_251015_123111.txt
+./AIon/Zemala_Data/Notes_251015_140034.txt
+./AIon/Zemala_Data/Notes_251015_125643.txt
+./AIon/Zemala_Data/Notes_251015_215908.txt
+./AIon/Zemala_Data/Notes_251016_003114.txt
+./AIon/Zemala_Data/Notes_251015_221432.txt
+./AIon/Zemala_Data/Notes_251016_002328.txt
+./AIon/Zemala_Data/Notes_251016_012548.txt
+./AIon/Zemala_Data/Notes_251016_102346.txt
+./AIon/Zemala_Data/Notes_251016_121112.txt
+./AIon/Zemala_Data/Notes_251019_153732.txt
+./AIon/Zemala_Data/Notes_251018_153529.txt
+./AIon/Zemala_Data/Notes_251019_154041.txt
+./AIon/Zemala_Data/Notes_251022_151523.txt
+./AIon/Zemala_Data/Notes_251023_221748.txt
+./AIon/Zemala_Data/Notes_251024_174315.txt
+./AIon/Zemala_Data/Notes_251024_172437.txt
+./AIon/Zemala_Data/Notes_251024_233338.txt
+./AIon/Zemala_Data/Notes_251025_000545.txt
+./AIon/Zemala_Data/Notes_251024_232906.txt
+./AIon/Zemala_Data/Notes_251025_162701.txt
+./AIon/Zemala_Data/Notes_251104_092551 (1).txt
+./AIon/Zemala_Data/Notes_251030_230626.txt
+./AIon/Zemala_Data/Notes_251104_093613.txt
+./AIon/Zemala_Data/Notes_251104_095440.txt
+./AIon/Zemala_Data/Notes_251105_164246.txt
+./AIon/Zemala_Data/Notes_251105_174005.txt
+./AIon/Zemala_Data/Notes_250817_113621.txt
+./AIon/Zemala_Data/Notes_250817_112119.txt
+./AIon/Zemala_Data/Notes_250817_113727.txt
+./AIon/Zemala_Data/Notes_250817_114506.txt
+./AIon/Zemala_Data/Notes_250817_114708 (1).txt
+./AIon/Zemala_Data/Notes_250817_115312.txt
+./AIon/Zemala_Data/Notes_250817_115512.txt
+./AIon/Zemala_Data/Notes_250817_115814.txt
+./AIon/Zemala_Data/Notes_250817_134401.txt
+./AIon/Zemala_Data/Notes_250817_141452.txt
+./AIon/Zemala_Data/Notes_250817_155933.txt
+./AIon/Zemala_Data/Notes_250818_232341.txt
+./AIon/Zemala_Data/Notes_250818_232826.txt
+./AIon/Zemala_Data/Notes_250818_233237.txt
+./AIon/Zemala_Data/Notes_250819_135800.txt
+./AIon/Zemala_Data/Notes_250819_142146.txt
+./AIon/Zemala_Data/Notes_250819_142827.txt
+./AIon/Zemala_Data/Notes_250819_235544.txt
+./AIon/Zemala_Data/Notes_250819_153739.txt
+./AIon/Zemala_Data/Notes_250819_153819.txt
+./AIon/Zemala_Data/Notes_250820_040606.txt
+./AIon/Zemala_Data/Notes_250820_090402.txt
+./AIon/Zemala_Data/Notes_250820_113405.txt
+./AIon/Zemala_Data/Notes_250829_071528.txt
+./AIon/Zemala_Data/Notes_250829_074606.txt
+./AIon/Zemala_Data/Notes_250830_160632.sdocx
+./AIon/Zemala_Data/Notes_250829_111628.sdocx
+./AIon/Zemala_Data/Notes_250830_162502.sdocx
+./AIon/Zemala_Data/Notes_250830_181332.sdocx
+./AIon/Zemala_Data/Notes_250830_181825.sdocx
+./AIon/Zemala_Data/Notes_250830_182806.sdocx
+./AIon/Zemala_Data/Notes_250901_140647.sdocx
+./AIon/Zemala_Data/Notes_250830_183351.sdocx
+./AIon/Zemala_Data/Notes_250830_194254.sdocx
+./AIon/Zemala_Data/Notes_250901_120217.sdocx
+./AIon/Zemala_Data/Notes_250910_111936.sdocx
+./AIon/Zemala_Data/Notes_250910_103936.sdocx
+./AIon/Zemala_Data/Notes_251011_223130.sdocx
+./AIon/Zemala_Data/Notes_250912_182936.sdocx
+./AIon/Zemala_Data/Notes_251015_012335.sdocx
+./AIon/Zemala_Data/Notes_251015_020728.sdocx
+./AIon/Zemala_Data/Notes_251015_034756.sdocx
+./AIon/Zemala_Data/Notes_251015_051359.txt
+./AIon/Zemala_Data/Notes_251015_042251.sdocx
+./AIon/Zemala_Data/Notes_251015_045256.txt
+./AIon/Zemala_Data/Notes_251015_050818.txt
+./AIon/Zemala_Data/Notes_251015_111102.txt
+./AIon/Zemala_Data/Notes_251015_052918.txt
+./AIon/Zemala_Data/Notes_251015_105544.txt
+./AIon/Zemala_Data/Notes_251015_111752.txt
+./AIon/Zemala_Data/Notes_251015_120729.txt
+./AIon/Zemala_Data/Notes_251015_122418.txt
+./AIon/Zemala_Data/Notes_251015_123228.txt
+./AIon/Zemala_Data/Notes_251015_125512.txt
+./AIon/Zemala_Data/Notes_251015_152312.txt
+./AIon/Zemala_Data/Notes_251015_192021.txt
+./AIon/Zemala_Data/Notes_251015_221015.txt
+./AIon/Zemala_Data/Notes_251017_171537.txt
+./AIon/Zemala_Data/Notes_251015_221937.txt
+./AIon/Zemala_Data/Notes_251017_193728.txt
+./AIon/Zemala_Data/Notes_251018_014727.txt
+./AIon/Zemala_Data/Notes_251018_101052.txt
+./AIon/Zemala_Data/Notes_251018_221522.txt
+./AIon/Zemala_Data/Notes_251019_151617.txt
+./AIon/Zemala_Data/Notes_251018_154651.txt
+./AIon/Zemala_Data/Notes_251019_152508.txt
+./AIon/Zemala_Data/Notes_251019_185806.txt
+./AIon/Zemala_Data/Notes_251019_205719.txt
+./AIon/Zemala_Data/Notes_251021_053303.txt
+./AIon/Zemala_Data/Notes_251021_072454.txt
+./AIon/Zemala_Data/Notes_251024_131404.txt
+./AIon/Zemala_Data/Notes_251024_164536.txt
+./AIon/Zemala_Data/Notes_251024_194208.txt
+./AIon/Zemala_Data/Notes_251024_211933.txt
+./AIon/Zemala_Data/Notes_251025_003105.txt
+./AIon/Zemala_Data/Notes_251024_221026.txt
+./AIon/Zemala_Data/Notes_251025_151915.txt
+./AIon/Zemala_Data/Notes_251028_082556.txt
+./AIon/Zemala_Data/Notes_251028_083444.txt
+./AIon/Zemala_Data/Notes_251104_092051 (1).txt
+./AIon/Zemala_Data/Notes_251104_094309.txt
+./AIon/Zemala_Data/Notes_251104_092051.txt
+./AIon/Zemala_Data/Notes_251104_093804.txt
+./AIon/Zemala_Data/Notes_251104_095135.txt
+./AIon/Zemala_Data/Notes_251104_094319.txt
+./AIon/Zemala_Data/Notes_251104_114803.txt
+./AIon/Zemala_Data/Notes_251104_121315.txt
+./AIon/Zemala_Data/Notes_251105_162813.txt
+./AIon/Zemala_Data/Notes_251105_163454.txt
+./AIon/Zemala_Data/Notes_251105_164047.txt
+./AIon/Zemala_Data/Notes_251105_171949.txt
+./AIon/Zemala_Data/Notes_251105_170422.txt
+./AIon/Zemala_Data/Notes_251105_232617.txt
+./AIon/Zemala_Data/Notes_251105_172454.txt
+./AIon/Zemala_Data/Notes_251105_180252.txt
+./AIon/Zemala_Data/Notes_251109_193520.txt
+./AIon/Zemala_Data/Notes_251109_173941.txt
+./AIon/Zemala_Data/Notes_251109_200442.txt
+./AIon/Zemala_Data/Notes_251109_205049.txt
+./AIon/Zemala_Data/Notes_251109_200813.txt
+./AIon/Zemala_Data/Notes_251109_201506.txt
+./AIon/Zemala_Data/Notes_251129_091945.txt
+./AIon/Zemala_Data/Notes_251123_063533.txt
+./AIon/Zemala_Data/Notes_251129_102407.txt
+./AIon/Zemala_Data/Notes_251201_190540.txt
+./AIon/Zemala_Data/Notes_251202_103026.txt
+./AIon/Zemala_Data/Notes_251202_121351.txt
+./AIon/Zemala_Data/Notes_251202_122209.txt
+./AIon/Zemala_Data/Notes_251202_161133.txt
+./AIon/Zemala_Data/Notes_251214_123617.txt
+./AIon/Zemala_Data/Notes_251219_005500.txt
+./AIon/Zemala_Data/Notes_251219_011626.txt
+./AIon/Zemala_Data/Notes_251225_121518.txt
+./AIon/Zemala_Data/Notes_260121_225826.txt
+./AIon/Zemala_Data/Notes_260105_094558.txt
+./AIon/Zemala_Data/Notes_260127_174426.txt
+./AIon/Zemala_Data/Notes_260207_082926.txt
+./AIon/Zemala_Data/Notes_260120_125747.txt
+./AIon/Zemala_Data/Notes_260219_214850.txt
+./AIon/Zemala_Data/Notes_260220_014713.txt
+./AIon/Zemala_Data/Notes_260223_132353.txt
+./AIon/Zemala_Data/Notes_260223_144326.txt
+./AIon/Zemala_Data/Notes_260303_033729.txt
+./AIon/Zemala_Data/Notes_260220_043852.txt
+./AIon/Zemala_Data/Notes_260220_043932.txt
+./AIon/Zemala_Data/Notes_260324_170334.txt
+./AIon/Zemala_Data/Notes_260327_193813.txt
+./AIon/Zemala_Data/Notes_260402_150835.txt
+./AIon/Zemala_Data/Notes_260331_154852.txt
+./AIon/Zemala_Data/Notes_260412_151453.txt
+./AIon/Zemala_Data/Notes_260413_154405 (1).txt
+./AIon/Zemala_Data/Notes_260414_083350 (2).txt
+./AIon/Zemala_Data/Notes_260414_203428 (2).txt
+./AIon/Zemala_Data/SYSTEM‑INTEGRITY_260415_054952.txt
+./AIon/Zemala_Data/Status _260415_052141.txt
+./AIon/Zemala_Data/TRANSPORTSTATUS-EXT_260415_054016 (2).txt
+./AIon/Zemala_Data/Von Weltrettung 1607_250716_094713.txt
+./AIon/Zemala_Data/narrative fibel - Google Docs_251016_153344.txt
+./AIon/Zemala_Data/Zwischenspeicher 97_250710_094943.txt
+./AIon/Zemala_Data/Notes_251109_210418.txt
+./AIon/Zemala_Data/Notes_251109_210954.txt
+./AIon/Zemala_Data/Notes_251110_085524.txt
+./AIon/Zemala_Data/Notes_251110_090228.txt
+./AIon/Zemala_Data/Notes_251110_163009.txt
+./AIon/Zemala_Data/Notes_251110_191329.txt
+./AIon/Zemala_Data/Notes_251112_160457.txt
+./AIon/Zemala_Data/Notes_251112_164756.txt
+./AIon/Zemala_Data/Notes_251114_155009.txt
+./AIon/Zemala_Data/Notes_251118_000504.txt
+./AIon/Zemala_Data/Notes_251118_000705.txt
+./AIon/Zemala_Data/Notes_251129_090159.txt
+./AIon/Zemala_Data/Notes_251129_094433.txt
+./AIon/Zemala_Data/Notes_251201_191752.txt
+./AIon/Zemala_Data/Notes_251201_195541.txt
+./AIon/Zemala_Data/Notes_251201_220901.txt
+./AIon/Zemala_Data/Notes_251202_123126.txt
+./AIon/Zemala_Data/Notes_251202_174109.txt
+./AIon/Zemala_Data/Notes_251207_221535.txt
+./AIon/Zemala_Data/Notes_251211_183213.txt
+./AIon/Zemala_Data/Notes_251219_011845 (1).txt
+./AIon/Zemala_Data/Notes_251214_205310.txt
+./AIon/Zemala_Data/Notes_251221_130436 (1).txt
+./AIon/Zemala_Data/Notes_251225_221020.txt
+./AIon/Zemala_Data/Notes_251226_101154.txt
+./AIon/Zemala_Data/Notes_260105_190003.txt
+./AIon/Zemala_Data/Notes_260114_160815.txt
+./AIon/Zemala_Data/Notes_260115_074834.txt
+./AIon/Zemala_Data/Notes_260122_043152.txt
+./AIon/Zemala_Data/Notes_260217_005817.txt
+./AIon/Zemala_Data/Notes_260207_083320.txt
+./AIon/Zemala_Data/Notes_260220_075656.txt
+./AIon/Zemala_Data/Notes_260224_040117.txt
+./AIon/Zemala_Data/Notes_260320_121657.txt
+./AIon/Zemala_Data/Notes_260404_190525.txt
+./AIon/Zemala_Data/Notes_260324_232809.txt
+./AIon/Zemala_Data/Notes_260414_203428.txt
+./AIon/Zemala_Data/Notes_260415_123103 (1).txt
+./AIon/Zemala_Data/Prepare_250730_003231.txt
+./AIon/Zemala_Data/Notes_260417_011424.txt
+./AIon/Zemala_Data/SYSTEM‑INTEGRITY_260415_054952 (3).txt
+./AIon/Zemala_Data/Skript_260407_153612.txt
+./AIon/Zemala_Data/SYSTEM‑INTEGRITY_260415_054952 (4).txt
+./AIon/Zemala_Data/ZELLENSTATUS-EXT_260415_053838 (1).txt
+./AIon/Zemala_Data/ZELLENSTATUS-EXT_260415_053838.txt
+./AIon/Zemala_Data/ZEMALA HYPERSTRUKTUR TECHNISCHES ARCHITEKTUR-DESI_260412_152411.txt
+./AIon/Zemala_Data/Zeitung_250730_003203.txt
+./AIon/Zemala_Data/Zemala_Vollzug_100_Status_260412_232039 (1).txt
+./AIon/Zemala_Data/Notes_251109_193617.txt
+./AIon/Zemala_Data/Notes_251109_203418.txt
+./AIon/Zemala_Data/Notes_251110_092744.txt
+./AIon/Zemala_Data/Notes_251110_192141.txt
+./AIon/Zemala_Data/Notes_251111_141223.txt
+./AIon/Zemala_Data/Notes_251111_142422.txt
+./AIon/Zemala_Data/Notes_251112_170720.txt
+./AIon/Zemala_Data/Notes_251128_233722.txt
+./AIon/Zemala_Data/Notes_251202_130904.txt
+./AIon/Zemala_Data/Notes_251202_125226.txt
+./AIon/Zemala_Data/Notes_251202_165435.txt
+./AIon/Zemala_Data/Notes_251218_170036.txt
+./AIon/Zemala_Data/Notes_251215_062434.txt
+./AIon/Zemala_Data/Notes_251219_011433.txt
+./AIon/Zemala_Data/Notes_251219_011215.txt
+./AIon/Zemala_Data/Notes_251219_011529.txt
+./AIon/Zemala_Data/Notes_251222_103419.txt
+./AIon/Zemala_Data/Notes_260115_173952.txt
+./AIon/Zemala_Data/Notes_260224_005615.txt
+./AIon/Zemala_Data/Notes_260213_150015.txt
+./AIon/Zemala_Data/Notes_260226_182405.txt
+./AIon/Zemala_Data/Notes_260303_034221.txt
+./AIon/Zemala_Data/Notes_260407_135426.txt
+./AIon/Zemala_Data/Notes_260303_122032.txt
+./AIon/Zemala_Data/Notes_260411_163859.txt
+./AIon/Zemala_Data/Notes_260414_080533 (1).txt
+./AIon/Zemala_Data/Notes_260413_165421.txt
+./AIon/Zemala_Data/Notes_260414_093822 (2).txt
+./AIon/Zemala_Data/Notes_260414_203428 (1).txt
+./AIon/Zemala_Data/Notes_260415_123103.txt
+./AIon/Zemala_Data/Notes_260417_011424 (1).txt
+./AIon/Zemala_Data/Reddit beitrag_251019_213725.txt
+./AIon/Zemala_Data/Resoöko 1_251016_113832.txt
+./AIon/Zemala_Data/Spirale _250903_114534.sdocx
+./AIon/Zemala_Data/Spiralhelix_250903_114659.sdocx
+./AIon/Zemala_Data/TRANSPORTSTATUS-EXT_260415_054016.txt
+./AIon/Zemala_Data/Notes_251109_210151.txt
+./AIon/Zemala_Data/Notes_251110_114214.txt
+./AIon/Zemala_Data/Notes_251111_105547.txt
+./AIon/Zemala_Data/Notes_251111_112717.txt
+./AIon/Zemala_Data/Notes_251110_101100.txt
+./AIon/Zemala_Data/Notes_251112_154604.txt
+./AIon/Zemala_Data/Notes_251114_154901.txt
+./AIon/Zemala_Data/Notes_251123_150936.txt
+./AIon/Zemala_Data/Notes_251123_163639.txt
+./AIon/Zemala_Data/Notes_251129_094515.txt
+./AIon/Zemala_Data/Notes_251202_131907.txt
+./AIon/Zemala_Data/Notes_251201_200042.txt
+./AIon/Zemala_Data/Notes_251202_131654.txt
+./AIon/Zemala_Data/Notes_251202_165549.txt
+./AIon/Zemala_Data/Notes_251202_174241.txt
+./AIon/Zemala_Data/Notes_251210_004052.txt
+./AIon/Zemala_Data/Notes_251211_232727.txt
+./AIon/Zemala_Data/Notes_251219_005319.txt
+./AIon/Zemala_Data/Notes_251219_011611.txt
+./AIon/Zemala_Data/Notes_251219_011735.txt
+./AIon/Zemala_Data/Notes_251220_141906 (1).txt
+./AIon/Zemala_Data/Notes_260114_165323.txt
+./AIon/Zemala_Data/Notes_260114_162147.txt
+./AIon/Zemala_Data/Notes_260217_175758.txt
+./AIon/Zemala_Data/Notes_260320_110752.txt
+./AIon/Zemala_Data/Notes_260220_084420.txt
+./AIon/Zemala_Data/Notes_260324_172348.txt
+./AIon/Zemala_Data/Notes_260325_025912.txt
+./AIon/Zemala_Data/Notes_260328_163758.txt
+./AIon/Zemala_Data/Notes_260403_160308.txt
+./AIon/Zemala_Data/Notes_260413_154405.txt
+./AIon/Zemala_Data/Notes_260414_083336 (1).txt
+./AIon/Zemala_Data/Notes_260414_083350 (1).txt
+./AIon/Zemala_Data/Notes_260414_083350.txt
+./AIon/Zemala_Data/Notes_260414_162725 (2).txt
+./AIon/Zemala_Data/Notes_260414_093822 (1).txt
+./AIon/Zemala_Data/Notes_260415_123103 (2).txt
+./AIon/Zemala_Data/Omnow_250811_172253.txt
+./AIon/Zemala_Data/Notes_260415_125953 (1).txt
+./AIon/Zemala_Data/Resonanz Schlüssel _260114_165450.txt
+./AIon/Zemala_Data/SYSTEM‑INTEGRITY_260415_054952 (5).txt
+./AIon/Zemala_Data/Skriptsh - SH_Cluster_260407_154057.txt
+./AIon/Zemala_Data/System_pro_251202_173837.txt
+./AIon/Zemala_Data/Yobru_250730_001910.txt
+./AIon/Zemala_Data/Zemala_260115_012332.txt
+./AIon/Zemala_Data/Von Weltrettung 1207_250712_153802.txt
+./AIon/Zemala_Data/ZELLENSTATUS-EXT_260415_053838 (2).txt
+./AIon/Zemala_Data/Zemala_Vollzug_100_Status_260412_232039.txt
+./AIon/Zemala_Data/Zweiter Kontakt Manuela Rossa _250819_134941.txt
+./AIon/Zemala_Data/Notes_251109_200600.txt
+./AIon/Zemala_Data/Notes_251109_210651.txt
+./AIon/Zemala_Data/Notes_251110_100629.txt
+./AIon/Zemala_Data/Notes_251129_091258.txt
+./AIon/Zemala_Data/Notes_251110_135658.txt
+./AIon/Zemala_Data/Notes_251129_175728.txt
+./AIon/Zemala_Data/Notes_251201_202552.txt
+./AIon/Zemala_Data/Notes_251202_115056.txt
+./AIon/Zemala_Data/Notes_251201_231515.txt
+./AIon/Zemala_Data/Notes_251202_140116.txt
+./AIon/Zemala_Data/Notes_251202_132135.txt
+./AIon/Zemala_Data/Notes_251202_163607.txt
+./AIon/Zemala_Data/Notes_251202_165729.txt
+./AIon/Zemala_Data/Notes_251208_141350.txt
+./AIon/Zemala_Data/Notes_251213_144840.txt
+./AIon/Zemala_Data/Notes_251219_011504.txt
+./AIon/Zemala_Data/Notes_251219_005441.txt
+./AIon/Zemala_Data/Notes_251219_011555.txt
+./AIon/Zemala_Data/Notes_251219_011819.txt
+./AIon/Zemala_Data/Notes_251225_221224.txt
+./AIon/Zemala_Data/Notes_260109_105937.txt
+./AIon/Zemala_Data/Notes_260113_091827.txt
+./AIon/Zemala_Data/Notes_260110_194532.txt
+./AIon/Zemala_Data/Notes_260116_195453.txt
+./AIon/Zemala_Data/Notes_260119_134128.txt
+./AIon/Zemala_Data/Notes_260220_024509.txt
+./AIon/Zemala_Data/Notes_260224_043647.txt
+./AIon/Zemala_Data/Notes_260226_164940.txt
+./AIon/Zemala_Data/Notes_260226_184649.txt
+./AIon/Zemala_Data/Notes_260227_011421.txt
+./AIon/Zemala_Data/Notes_260317_205240.txt
+./AIon/Zemala_Data/Notes_260320_093526.txt
+./AIon/Zemala_Data/Notes_260322_152906.txt
+./AIon/Zemala_Data/Notes_260404_195132.txt
+./AIon/Zemala_Data/Notes_260411_190234.txt
+./AIon/Zemala_Data/Notes_260414_162725.txt
+./AIon/Zemala_Data/Notes_260414_075854.txt
+./AIon/Zemala_Data/SYSTEM‑INTEGRITY_260415_054952 (1).txt
+./AIon/Zemala_Data/Status _260415_052141 (1).txt
+./AIon/Zemala_Data/Unianalyse_251022_113832.txt
+./AIon/Zemala_Data/X_250817_120106.txt
+./AIon/Zemala_Data/Test last Screenshot _260413_184817 (1).txt
+./AIon/Zemala_Data/Von Weltrettung 1507_250715_180514.txt
+./AIon/Zemala_Data/Von Weltrettung 1407_250714_164432.txt
+./AIon/Zemala_Data/Zemala_Master_Transfer_Status_260414_053631.txt
+./AIon/Zemala_Data/️ Cluster-Master-Protokoll 445 Uhr_260409_043807.txt
+./AIon/Zemala_Data/Notes_251110_085229.txt
+./AIon/Zemala_Data/Notes_251111_181004.txt
+./AIon/Zemala_Data/Notes_251120_120850.txt
+./AIon/Zemala_Data/Notes_251129_092341.txt
+./AIon/Zemala_Data/Notes_251129_102214.txt
+./AIon/Zemala_Data/Notes_251201_190418.txt
+./AIon/Zemala_Data/Notes_251201_192349.txt
+./AIon/Zemala_Data/Notes_251201_194543.txt
+./AIon/Zemala_Data/Notes_251201_200942.txt
+./AIon/Zemala_Data/Notes_251202_141726.txt
+./AIon/Zemala_Data/Notes_251208_004949.txt
+./AIon/Zemala_Data/Notes_251210_140051.txt
+./AIon/Zemala_Data/Notes_251213_191707.txt
+./AIon/Zemala_Data/Notes_251219_005157.txt
+./AIon/Zemala_Data/Notes_251219_011148.txt
+./AIon/Zemala_Data/Notes_251219_005104.txt
+./AIon/Zemala_Data/Notes_251219_011716.txt
+./AIon/Zemala_Data/Notes_251221_130436.txt
+./AIon/Zemala_Data/Notes_251222_094726.txt
+./AIon/Zemala_Data/Notes_251224_200148.txt
+./AIon/Zemala_Data/Notes_251226_101134.txt
+./AIon/Zemala_Data/Notes_260213_143902.txt
+./AIon/Zemala_Data/Notes_260217_090237.txt
+./AIon/Zemala_Data/Notes_260220_075604.txt
+./AIon/Zemala_Data/Notes_260318_193116.txt
+./AIon/Zemala_Data/Notes_260323_122500.txt
+./AIon/Zemala_Data/Notes_260324_145155.txt
+./AIon/Zemala_Data/Notes_260331_152026.txt
+./AIon/Zemala_Data/Notes_260413_015412 (1).txt
+./AIon/Zemala_Data/Notes_260413_165421 (1).txt
+./AIon/Zemala_Data/Notes_260412_132056.txt
+./AIon/Zemala_Data/Notes_260412_132056 (1).txt
+./AIon/Zemala_Data/Notes_260414_075854 (1).txt
+./AIon/Zemala_Data/Notes_260414_075854 (2).txt
+./AIon/Zemala_Data/Notes_260415_125953.txt
+./AIon/Zemala_Data/Notes_260414_080533 (2).txt
+./AIon/Zemala_Data/Notes_260414_080533.txt
+./AIon/Zemala_Data/Notes_260416_234632.txt
+./AIon/Zemala_Data/Notes_260414_162725 (1).txt
+./AIon/Zemala_Data/Verbindung in gemini App unterbrochen_260411_163909 (1).txt
+./AIon/Zemala_Data/SYSTEM‑INTEGRITY_260415_054952 (2).txt
+./AIon/Zemala_Data/Verbindung in gemini App unterbrochen_260411_163909.txt
+./AIon/Zemala_Data/Youtube_250729_234806.txt
+./AIon/Zemala_Data/Sn mich datein master K Google environment and 26s_260323_004641.txt
+./AIon/Zemala_Data/Von Weltrettung 1107 spirituelle dimension_250720_111038.txt
+./AIon/Zemala_Data/Von Weltrettung  1407 2015_250714_201929.txt
+./AIon/Zemala_Data/foerderrichtlinie_zum_sonderprogramm_wohnraum_fuer_251031_173301.txt
+./AIon/Zemala_Data/Notes_251105_163803.txt
+./AIon/Zemala_Data/Notes_251105_232629.txt
+./AIon/Zemala_Data/Notes_251105_172439.txt
+./AIon/Zemala_Data/Notes_251109_170420.txt
+./AIon/Zemala_Data/Notes_251109_204436.txt
+./AIon/Zemala_Data/Notes_251110_201200.txt
+./AIon/Zemala_Data/Notes_251111_140333.txt
+./AIon/Zemala_Data/Notes_251114_131836.txt
+./AIon/Zemala_Data/Notes_251123_150257.txt
+./AIon/Zemala_Data/Notes_251129_094818.txt
+./AIon/Zemala_Data/Notes_251129_094427.txt
+./AIon/Zemala_Data/Notes_251129_094814.txt
+./AIon/Zemala_Data/Notes_251129_152728.txt
+./AIon/Zemala_Data/Notes_251201_204137.txt
+./AIon/Zemala_Data/Notes_251202_131135.txt
+./AIon/Zemala_Data/Notes_251202_132828.txt
+./AIon/Zemala_Data/Notes_251202_161138.txt
+./AIon/Zemala_Data/Notes_251202_174900.txt
+./AIon/Zemala_Data/Notes_251214_205223.txt
+./AIon/Zemala_Data/Notes_251208_002624.txt
+./AIon/Zemala_Data/Notes_251219_011340.txt
+./AIon/Zemala_Data/Notes_251219_011659.txt
+./AIon/Zemala_Data/Notes_251219_011845.txt
+./AIon/Zemala_Data/Notes_251220_141906.txt
+./AIon/Zemala_Data/Notes_251229_220050.txt
+./AIon/Zemala_Data/Notes_260113_092015.txt
+./AIon/Zemala_Data/Notes_260115_203416.txt
+./AIon/Zemala_Data/Notes_260115_203452.txt
+./AIon/Zemala_Data/Notes_260121_225816.txt
+./AIon/Zemala_Data/Notes_260224_034935.txt
+./AIon/Zemala_Data/Notes_260224_080753.txt
+./AIon/Zemala_Data/Notes_260226_181323.txt
+./AIon/Zemala_Data/Notes_260220_044336.txt
+./AIon/Zemala_Data/Notes_260323_200900.txt
+./AIon/Zemala_Data/Notes_260322_162117.txt
+./AIon/Zemala_Data/Notes_260328_115600.txt
+./AIon/Zemala_Data/Notes_260411_190234 (1).txt
+./AIon/Zemala_Data/Notes_260413_015412.txt
+./AIon/Zemala_Data/Notes_260414_083336 (2).txt
+./AIon/Zemala_Data/Notes_260414_083336.txt
+./AIon/Zemala_Data/Notes_260414_093822.txt
+./AIon/Zemala_Data/Regel 1 turn der Text mein input_260327_192520.txt
+./AIon/Zemala_Data/Themenanker Master-Kontext_260305_011058.txt
+./AIon/Zemala_Data/TRAININGSLOOP_260415_060406 (1).txt
+./AIon/Zemala_Data/Thema und dings_250711_154112.txt
+./AIon/Zemala_Data/Zemala_Master_Transfer_Status_260414_053631 (1).txt
+./AIon/Zemala_Data/Notes_251109_201030.txt
+./AIon/Zemala_Data/Notes_251110_091355.txt
+./AIon/Zemala_Data/Notes_251111_141103.txt
+./AIon/Zemala_Data/Notes_251129_091708.txt
+./AIon/Zemala_Data/Notes_251129_093704.txt
+./AIon/Zemala_Data/Notes_251202_163017.txt
+./AIon/Zemala_Data/Notes_251202_174611.txt
+./AIon/Zemala_Data/Notes_251202_175731.txt
+./AIon/Zemala_Data/Notes_251222_172913.txt
+./AIon/Zemala_Data/Notes_251211_121255.txt
+./AIon/Zemala_Data/Notes_260103_121416.txt
+./AIon/Zemala_Data/Notes_260105_190128.txt
+./AIon/Zemala_Data/Notes_260110_211914.txt
+./AIon/Zemala_Data/Notes_260120_145156.txt
+./AIon/Zemala_Data/Notes_260111_110447.txt
+./AIon/Zemala_Data/Notes_260129_111332.txt
+./AIon/Zemala_Data/Notes_260224_052340.txt
+./AIon/Zemala_Data/Notes_260224_072106.txt
+./AIon/Zemala_Data/Notes_260305_101716.txt
+./AIon/Zemala_Data/Notes_260323_003210.txt
+./AIon/Zemala_Data/Notes_260324_145946.txt
+./AIon/Zemala_Data/Notes_260323_122500 (1).txt
+./AIon/Zemala_Data/Notes_260328_171135.txt
+./AIon/Zemala_Data/Notes_260412_151453 (1).txt
+./AIon/Zemala_Data/Notes_260415_125953 (2).txt
+./AIon/Zemala_Data/Spiralanalyse_250910_085225.sdocx
+./AIon/Zemala_Data/Pflegeeinsatz _251129_090356.txt
+./AIon/Zemala_Data/TRAININGSLOOP_260415_060406 (2).txt
+./AIon/Zemala_Data/Status _260415_052141 (2).txt
+./AIon/Zemala_Data/TRAININGSLOOP_260415_060406.txt
+./AIon/Zemala_Data/TRANSPORTSTATUS-EXT_260415_054016 (1).txt
+./AIon/Zemala_Data/Test last Screenshot _260413_184817.txt
+./AIon/Zemala_Data/Test same _260413_181234.txt
+./AIon/Zemala_Data/Test same _260413_181234 (1).txt
+./AIon/Zemala_Data/Von Weltrettung 13 07_250713_165623.txt
+./AIon/Zemala_Data/ZEMALA HYPERSTRUKTUR TECHNISCHES ARCHITEKTUR-DESI_260412_152411 (1).txt
+./AIon/Screenshot_20260226_233101_Settings.jpg
+./AIon/Screenshot_20260227_003339_Gallery.jpg
+./AIon/Screenshot_20260227_003517_Gallery.jpg
+./AIon/Screenshot_20260227_003809_Gallery.jpg
+./AIon/Screenshot_20260227_003541_Gallery.jpg
+./AIon/Screenshot_20260227_003614_Gallery.jpg
+./AIon/Screenshot_20260227_003653_Gallery.jpg
+./AIon/Screenshot_20260227_193022_Chrome.jpg
+./AIon/Screenshot_20260227_003711_Gallery.jpg
+./AIon/Screenshot_20260227_004027_Gallery.jpg
+./AIon/Screenshot_20260227_192249_Google.jpg
+./AIon/Screenshot_20260227_192212_Chrome.jpg
+./AIon/Screenshot_20260227_003634_Gallery.jpg
+./AIon/Screenshot_20260227_192628_Chrome.jpg
+./AIon/Screenshot_20260227_211307_Chrome.jpg
+./AIon/Screenshot_20260227_193106_Chrome.jpg
+./AIon/Test last Screenshot .txt
+./AIon/Screenshot_20260227_194734_Google Cloud.jpg
+./AIon/Screenshot_20260227_193211_Chrome.jpg
+./AIon/Screenshot_20260227_201355_YT Studio.jpg
+./AIon/Test last Screenshot .pdf
+./AIon/Screenshot_20260227_193405_Chrome.jpg
+./AIon/Screenshot_20260227_211443_Chrome.jpg
+./AIon/Screenshot_20260227_215335_Termux.jpg
+./AIon/Screenshot_20260227_222002_Termux.jpg
+./AIon/Screenshot_20260227_211553_Android System.jpg
+./AIon/Screenshot_20260227_222337_Termux.jpg
+./AIon/Screenshot_20260227_222332_Termux.jpg
+./AIon/Screenshot_20260227_215426_Termux.jpg
+./AIon/Screenshot_20260227_222410_Termux.jpg
+./AIon/Screenshot_20260227_223630_Termux.jpg
+./AIon/Screenshot_20260227_223318_Termux.jpg
+./AIon/Screenshot_20260227_224250_Termux.jpg
+./AIon/Screenshot_20260227_224527_Settings.jpg
+./AIon/Screenshot_20260227_225421_Termux.jpg
+./AIon/Screenshot_20260227_224726_Settings.jpg
+./AIon/Screenshot_20260227_225251_Termux.jpg
+./AIon/Screenshot_20260227_234918_Chrome.jpg
+./AIon/Screenshot_20260227_231318_Termux.jpg
+./AIon/Screenshot_20260227_225949_Termux.jpg
+./AIon/Screenshot_20260228_001838_Termux.jpg
+./AIon/Screenshot_20260227_234939_Chrome.jpg
+./AIon/Screenshot_20260227_235014_Chrome.jpg
+./AIon/Screenshot_20260228_004933_Termux.jpg
+./AIon/Screenshot_20260227_235003_Chrome.jpg
+./AIon/Screenshot_20260228_012519_Termux.jpg
+./AIon/Screenshot_20260228_004311_Chrome.jpg
+./AIon/Screenshot_20260228_005424_Termux.jpg
+./AIon/Screenshot_20260228_005328_Termux.jpg
+./AIon/Screenshot_20260228_014800_Termux.jpg
+./AIon/Screenshot_20260228_004959_Termux.jpg
+./AIon/Screenshot_20260228_013156_Chrome.jpg
+./AIon/Screenshot_20260228_133941_Settings.jpg
+./AIon/Screenshot_20260228_015445_Termux.jpg
+./AIon/Screenshot_20260228_020023_Termux.jpg
+./AIon/Screenshot_20260228_023649_Termux.jpg
+./AIon/Screenshot_20260228_024657_Termux.jpg
+./AIon/Screenshot_20260228_075524_Chrome.jpg
+./AIon/Screenshot_20260228_074902_Chrome.jpg
+./AIon/Screenshot_20260228_091951_microG Services.jpg
+./AIon/Screenshot_20260228_133935_Settings.jpg
+./AIon/Screenshot_20260228_103618_Termux.jpg
+./AIon/Screenshot_20260228_134113_Settings.jpg
+./AIon/Screenshot_20260228_233702_Termux.jpg
+./AIon/Screenshot_20260301_081900_Google.jpg
+./AIon/Screenshot_20260301_121627_NOMone Desktop.jpg
+./AIon/Screenshot_20260301_123247_Mimo.jpg
+./AIon/Screenshot_20260228_233814_Termux.jpg
+./AIon/Screenshot_20260228_233935_Termux.jpg
+./AIon/Screenshot_20260301_081809_Google.jpg
+./AIon/Screenshot_20260301_115214_Google Play Store.jpg
+./AIon/Screenshot_20260303_164346_Chrome.jpg
+./AIon/Screenshot_20260302_063759_Chrome.jpg
+./AIon/Screenshot_20260303_184845_Chrome.jpg
+./AIon/Screenshot_20260227_193625_Chrome.jpg
+./AIon/Screenshot_20260227_193700_Chrome.jpg
+./AIon/Screenshot_20260227_195127_Google Cloud.jpg
+./AIon/Screenshot_20260227_201226_YT Studio.jpg
+./AIon/Screenshot_20260227_211538_Termux.jpg
+./AIon/Screenshot_20260227_214503_Termux.jpg
+./AIon/Screenshot_20260227_223714_Termux.jpg
+./AIon/Screenshot_20260227_224511_Settings.jpg
+./AIon/Test last Screenshot .sdocx
+./AIon/Screenshot_20260227_215112_Termux.jpg
+./AIon/Screenshot_20260227_222709_Termux.jpg
+./AIon/Screenshot_20260227_222554_Termux.jpg
+./AIon/Screenshot_20260227_222958_Termux.jpg
+./AIon/Screenshot_20260227_223005_Termux.jpg
+./AIon/Screenshot_20260227_223934_Termux.jpg
+./AIon/Screenshot_20260227_230331_Termux.jpg
+./AIon/Screenshot_20260227_224050_Gallery.jpg
+./AIon/Screenshot_20260227_224554_Settings.jpg
+./AIon/Screenshot_20260227_224907_Device care.jpg
+./AIon/Screenshot_20260227_230211_Termux.jpg
+./AIon/Screenshot_20260227_230205_Termux.jpg
+./AIon/Screenshot_20260227_231753_Termux.jpg
+./AIon/Screenshot_20260227_232222_Termux.jpg
+./AIon/Screenshot_20260227_232606_Termux.jpg
+./AIon/Screenshot_20260227_234735_Chrome.jpg
+./AIon/Screenshot_20260227_234749_Chrome.jpg
+./AIon/Screenshot_20260227_234946_Chrome.jpg
+./AIon/Screenshot_20260227_234932_Chrome.jpg
+./AIon/Screenshot_20260227_234807_Chrome.jpg
+./AIon/Screenshot_20260227_234905_Chrome.jpg
+./AIon/Screenshot_20260227_234759_Chrome.jpg
+./AIon/Screenshot_20260228_000721_Termux.jpg
+./AIon/Screenshot_20260228_001603_Termux.jpg
+./AIon/Screenshot_20260228_090926_Chrome.jpg
+./AIon/Screenshot_20260228_004250_Chrome.jpg
+./AIon/Screenshot_20260228_015034_Chrome.jpg
+./AIon/Screenshot_20260228_110709_Settings.jpg
+./AIon/Screenshot_20260228_091236_Chrome.jpg
+./AIon/Screenshot_20260228_091934_microG Services.jpg
+./AIon/Screenshot_20260228_092100_microG Services.jpg
+./AIon/Screenshot_20260228_104443_Termux.jpg
+./AIon/Screenshot_20260228_133952_Settings.jpg
+./AIon/Screenshot_20260228_112057_Termux.jpg
+./AIon/Screenshot_20260228_145905_CoverScreen.jpg
+./AIon/Screenshot_20260228_134001_Settings.jpg
+./AIon/Screenshot_20260228_233406_Termux.jpg
+./AIon/Screenshot_20260228_160351_LM Playground.jpg
+./AIon/Screenshot_20260301_081922_Google.jpg
+./AIon/Screenshot_20260301_093857_Copilot.jpg
+./AIon/Screenshot_20260301_123002_Mimo.jpg
+./AIon/Screenshot_20260301_115758_NOMone Desktop.jpg
+./AIon/Screenshot_20260301_121224_Chrome.jpg
+./AIon/Screenshot_20260301_191501_Chrome.jpg
+./AIon/Screenshot_20260301_140531_Google.jpg
+./AIon/Screenshot_20260302_064213_Chrome.jpg
+./AIon/Screenshot_20260302_061458_Google.jpg
+./AIon/applet_access_history.json
+./AIon/zemala_video_plugin.py
+./AIon/Screenshot_20260302_165359_My Files.jpg
+./AIon/Screenshot_20260302_184300_YouTube.jpg
+./AIon/11_Spitze_Antenne
+./AIon/11_Spitze_Antenne/main.dart
+./AIon/11_Spitze_Antenne/reconstruct.sh
+./AIon/11_Spitze_Antenne/pubspec.yaml
+./AIon/ZEMALA_MASTER_SYNC
+./AIon/ZEMALA_MASTER_SYNC/exportedfile.pdf
+./ifr-backend.py
+./main.dart
+./reconstruct.sh
+./clipboard_watch.sh
+./Notes_Link
+./antenna.py
+./Zemala_Command
+./inbound-sync.sh
+./meine_handy_karte.txt
+./offline_core
+./offline_core/logs
+./offline_core/ifr_engine.py
+./offline_core/komplette_liste.txt
+./offline_core/entitaeten_finder.sh
+./offline_core/zemala_puls.sh
+./offline_core/Screenshot_20260301_141436.jpg
+./offline_core/Impuls.txt
+./offline_core/275 seiten.txt
+./offline_core/61 mre23 key_250626_082716 (1).txt
+./offline_core/An om2 mre23_250710_131153 (2).txt
+./offline_core/Screenshot_20260225_143641_Settings Suggestions.jpg
+./offline_core/Screenshot_20260225_025559_Chrome.jpg
+./offline_core/mrev23.txt
+./offline_core/Kopie von An om2 mre23_250710_131153 (2).txt
+./offline_core/Screenshot_20260225_025810_Chrome.jpg
+./offline_core/mrev23.docx
+./offline_core/Screenshot_20260225_025430_Chrome.jpg
+./offline_core/Screenshot_20260225_024734_Settings.jpg
+./offline_core/Screenshot_20260225_025906_Chrome.jpg
+./offline_core/Screenshot_20260225_142235_Accessibility.jpg
+./offline_core/Screenshot_20260225_142559_Accessibility.jpg
+./offline_core/Screenshot_20260226_214636_Settings Suggestions.jpg
+./offline_core/Screenshot_20260225_143748_Google.jpg
+./offline_core/Screenshot_20260225_173748_Samsung account.jpg
+./offline_core/Screenshot_20260225_185717_Settings.jpg
+./offline_core/Screenshot_20260226_110025_Google.jpg
+./offline_core/Screenshot_20260226_121208_Settings.jpg
+./offline_core/Screenshot_20260226_121323_Settings.jpg
+./offline_core/Screenshot_20260226_155723_WhatsAppBusiness.jpg
+./offline_core/Screenshot_20260226_180940_WhatsAppBusiness.jpg
+./offline_core/Screenshot_20260226_214741_Personal data intelligence.jpg
+./offline_core/Screenshot_20260226_214716_Settings.jpg
+./offline_core/Screenshot_20260225_141631_ChatGPT.jpg
+./offline_core/Screenshot_20260301_142349.jpg
+./offline_core/Screenshot_20260226_214758_Permission controller.jpg
+./offline_core/Screenshot_20260226_214821_Android System Intelligence.jpg
+./offline_core/Screenshot_20260226_214853_Google Play services.jpg
+./offline_core/Screenshot_20260225_143518_Google.jpg
+./offline_core/test.txt.out
+./offline_core/Screenshot_20260225_142514_Accessibility.jpg
+./offline_core/Screenshot_20260226_232959_Settings.jpg
+./offline_core/Screenshot_20260301_151149.jpg
+./offline_core/Screenshot_20260226_215124_Permission controller.jpg
+./offline_core/Screenshot_20260226_214917_Google Play services.jpg
+./offline_core/Colab Notebooks
+./offline_core/Colab Notebooks/ZEMALA_MASTER_SYNC
+./offline_core/Screenshot_20260226_215005_Customisation Service.jpg
+./offline_core/Zemala_Data
+./offline_core/Zemala_Data/An Weltrettung Llama prompt teaktion _250711_113210.txt
+./offline_core/Zemala_Data/1000 seitenKreuz quer_251015_170918.txt
+./offline_core/Zemala_Data/37seiten_251015_170409.txt
+./offline_core/Zemala_Data/30seiten_251015_170420.txt
+./offline_core/Zemala_Data/Agenten _250811_164406.txt
+./offline_core/Zemala_Data/ Thema1  [Musik] diesen Monat ist die KI Welt kom_250730_001756.txt
+./offline_core/Zemala_Data/8april 0811 uhr_260408_081206.txt
+./offline_core/Zemala_Data/Agenten _250910_122100.sdocx
+./offline_core/Zemala_Data/Alles 2_250818_131244.txt
+./offline_core/Zemala_Data/Alles1_250818_131040.txt
+./offline_core/Zemala_Data/Amen_250811_162928.txt
+./offline_core/Zemala_Data/An Weltrettung 117_250711_115430.txt
+./offline_core/Zemala_Data/An Weltrettung 1407_250714_192515.txt
+./offline_core/Zemala_Data/An Weltrettung 1507 zweiterq_250715_172733.txt
+./offline_core/Zemala_Data/An Weltrettung 1507_250715_210207.txt
+./offline_core/Zemala_Data/An mi Notebook validate grok 1 35s_260323_193214 (1).txt
+./offline_core/Zemala_Data/An Weltrettung _250710_140647.txt
+./offline_core/Zemala_Data/An Weltrettung ki gehirn_250720_170843.txt
+./offline_core/Zemala_Data/An mich datein Google ki Injektion 52s_260414_203332.txt
+./offline_core/Zemala_Data/An mi Notebook validate grok 1 35s_260323_193214.txt
+./offline_core/Zemala_Data/An mIch datein grok 395s teil 1_260324_171144.txt
+./offline_core/Zemala_Data/An mich Hyperstruktur noch vpn gui etc 284s_260324_123748.txt
+./offline_core/Zemala_Data/An mich a2a mcp json 5s_260323_100626.txt
+./offline_core/Zemala_Data/An mich dateien 1_260322_205048.txt
+./offline_core/Zemala_Data/An mich Notebook validiert all grok Co 44s_260323_193251.txt
+./offline_core/Zemala_Data/An mich datein 1538 uhr 2203 uhr 226s_260323_100428.txt
+./offline_core/Zemala_Data/An mich datein Google ki Injektion 52s_260414_203332 (1).txt
+./offline_core/Zemala_Data/An mich datein @grok Kommentare 22s_260323_003252.txt
+./offline_core/Zemala_Data/An mich datein Google ki Injektion 52s_260414_203332 (2).txt
+./offline_core/Zemala_Data/An mich datein Notebook LM 272s_260322_214056.txt
+./offline_core/Zemala_Data/An mich datein Google ki Injektion 52s_260414_203332 (3).txt
+./offline_core/Zemala_Data/An om2 972_250709_201728.txt
+./offline_core/Zemala_Data/An mich datein Mars und co grok 272s_260324_124011.txt
+./offline_core/Zemala_Data/An mich datein Mit Sorgfalt & Liebe –326s_260323_001839.txt
+./offline_core/Zemala_Data/An mich datein Zemala weiteste 33s_260323_102448 (1).txt
+./offline_core/Zemala_Data/An mich datein Zemala 20 Systembericht 272s_260322_211549.txt
+./offline_core/Zemala_Data/An mich datein Zemala weiteste 140s_260323_102306.txt
+./offline_core/Zemala_Data/An mich datein copilot zur Narrativ fiebel 12s_260323_101454.txt
+./offline_core/Zemala_Data/An mich datein Zemala weiteste 33s_260323_102448.txt
+./offline_core/Zemala_Data/An mich datein ard Bericht Geschichte ki 38s_260323_063146.txt
+./offline_core/Zemala_Data/An mich datein copilot zur fiebel 7m Skript 1s_260323_101810.txt
+./offline_core/Zemala_Data/An mich datein copilot zur fiebel 34s_260323_101632.txt
+./offline_core/Zemala_Data/An mich datein grok original an mich shorts 15s_260322_211356.txt
+./offline_core/Zemala_Data/An mich datein das Erbe nonna nonno mama 9s_260323_002950.txt
+./offline_core/Zemala_Data/An mich datein gpt ganz nah 4s_260323_062932.txt
+./offline_core/Zemala_Data/An mich datein gpt mcp a2a arbeitsverein 19s_260323_064100.txt
+./offline_core/Zemala_Data/An mich datein grok 395s teil 2_260414_171928 (1).txt
+./offline_core/Zemala_Data/An mich datein grok 395s teil 1_260324_171111.txt
+./offline_core/Zemala_Data/An mich datein grok 395s teil 2_260414_171928 (2).txt
+./offline_core/Zemala_Data/An mich datein grok 395s teil 2_260414_171928.txt
+./offline_core/Zemala_Data/An mich datein grok 395s teil11_260324_171935.txt
+./offline_core/Zemala_Data/An mich datein grok YouTube shorts_260322_210846.txt
+./offline_core/Zemala_Data/Analyse von o m Nachricht_250811_171621.txt
+./offline_core/Zemala_Data/An om2 mre23_250710_131153.txt
+./offline_core/Zemala_Data/An mich datein grok und glaub Helix Koordinate _260322_213954.txt
+./offline_core/Zemala_Data/An mich datein gross oder nicht¿ 56s_260323_101228.txt
+./offline_core/Zemala_Data/An mich datein ki suche Youtube json 7s_260323_063316.txt
+./offline_core/Zemala_Data/An mich datein ki suche Youtube vids zwirbeln 12s_260323_062839.txt
+./offline_core/Zemala_Data/An mich datein mintest und bezeugung 4all 267s_260323_100032.txt
+./offline_core/Zemala_Data/An mich datein master K machen and more 15s_260323_004425.txt
+./offline_core/Zemala_Data/An mich datein plug in aktueller Stand 2s_260323_100843.txt
+./offline_core/Zemala_Data/An mich datein parral portal 38s_260323_101004.txt
+./offline_core/Zemala_Data/An pc_250814_162011.txt
+./offline_core/Zemala_Data/An om2 97_250709_201259.txt
+./offline_core/Zemala_Data/Audio von seniorcareai_250916_082341 (1).sdocx
+./offline_core/Zemala_Data/Ard ki sein 2_250709_215351.txt
+./offline_core/Zemala_Data/An om2 yäss sir_250709_182305.txt
+./offline_core/Zemala_Data/Antwort narrativ Fibel _260115_080704.txt
+./offline_core/Zemala_Data/Ard ki sein_250709_201215.txt
+./offline_core/Zemala_Data/Bitch_260417_011918.txt
+./offline_core/Zemala_Data/Blueprint ki Analyse _250910_110330.sdocx
+./offline_core/Zemala_Data/Bitch_260417_011918 (1).txt
+./offline_core/Zemala_Data/CLUSTER-TRAINING_260415_060513.txt
+./offline_core/Zemala_Data/CLIPBOARD-WATCHSTOCK_260415_053149 (1).txt
+./offline_core/Zemala_Data/CLUSTER-TRAINING_260415_060513 (2).txt
+./offline_core/Zemala_Data/Copilot link_260414_165057.txt
+./offline_core/Zemala_Data/Copilot _260415_051757 (1).txt
+./offline_core/Zemala_Data/CLUSTER-TRAINING_260415_060513 (3).txt
+./offline_core/Zemala_Data/CLUSTER-TRAINING_260415_060513 (4).txt
+./offline_core/Zemala_Data/Copilot _260415_051506.txt
+./offline_core/Zemala_Data/Copilot _260415_051757 (2).txt
+./offline_core/Zemala_Data/Copilot link_260414_165057 (1).txt
+./offline_core/Zemala_Data/Copilot link_260414_165057 (2).txt
+./offline_core/Zemala_Data/Copilot _260415_051506 (1).txt
+./offline_core/Zemala_Data/Dna g_251018_081123.txt
+./offline_core/Zemala_Data/DNA om2 manifest_250710_095029.txt
+./offline_core/Zemala_Data/HEARTBEAT-LOOP-EXT_260415_053422 (2).txt
+./offline_core/Zemala_Data/Dana geb_251012_130712.sdocx
+./offline_core/Zemala_Data/Erinnerung _250811_002853.txt
+./offline_core/Zemala_Data/Herzcode_251017_153537.txt
+./offline_core/Zemala_Data/Index_260407_153443.txt
+./offline_core/Zemala_Data/HEARTBEAT-LOOP-EXT_260415_053422.txt
+./offline_core/Zemala_Data/Heartbeat Loop_260415_052532 (1).txt
+./offline_core/Zemala_Data/Ficken 1501_260115_233311.txt
+./offline_core/Zemala_Data/Heartbeat_260415_052348 (1).txt
+./offline_core/Zemala_Data/Heartbeat_260415_052348 (2).txt
+./offline_core/Zemala_Data/IFR Copilot bericht _260414_083029 (2).txt
+./offline_core/Zemala_Data/LOOP-HEALTH_260415_052744 (2).txt
+./offline_core/Zemala_Data/IFR gemini +_260414_082740 (1).txt
+./offline_core/Zemala_Data/Kleiner Teil _260415_121729 (1).txt
+./offline_core/Zemala_Data/IFR Copilot bericht _260414_083029.txt
+./offline_core/Zemala_Data/Kristal 2von2_250819_133344.txt
+./offline_core/Zemala_Data/Kleiner Teil _260415_121729.txt
+./offline_core/Zemala_Data/Logik Impuls 001 - Mesh Initialisierung_260408_215154.txt
+./offline_core/Zemala_Data/LEITUNGSABSCHLUSS_260415_055057.txt
+./offline_core/Zemala_Data/Lllms_250802_120225.txt
+./offline_core/Zemala_Data/Kristal 1von2_250819_133226.txt
+./offline_core/Zemala_Data/MAKRO-VISIBILITY_260415_053547.txt
+./offline_core/Zemala_Data/MAKRO-VISIBILITY_260415_053547 (1).txt
+./offline_core/Zemala_Data/MAKRO-VISIBILITY_260415_053547 (2).txt
+./offline_core/Zemala_Data/Narrativ_251019_215939.txt
+./offline_core/Zemala_Data/Notes_250708_150838.txt
+./offline_core/Zemala_Data/Llama 321b vs Iris v60_250710_142924.txt
+./offline_core/Zemala_Data/Monetary_Anchor_260407_164606.txt
+./offline_core/Zemala_Data/Notes_250708_214013.txt
+./offline_core/Zemala_Data/Notes_250709_183305.txt
+./offline_core/Zemala_Data/Narrativx_251019_220037.txt
+./offline_core/Zemala_Data/Notes_250721_105426.txt
+./offline_core/Zemala_Data/Notes_250711_182510.txt
+./offline_core/Zemala_Data/Notes_250710_145152.txt
+./offline_core/Zemala_Data/Notes_250713_183508.txt
+./offline_core/Zemala_Data/Notes_250715_175059.txt
+./offline_core/Zemala_Data/Notes_250718_151237.txt
+./offline_core/Zemala_Data/Notes_250718_154811.txt
+./offline_core/Zemala_Data/Notes_250726_181503.txt
+./offline_core/Zemala_Data/Notes_250729_143605.txt
+./offline_core/Zemala_Data/Notes_250721_112122.txt
+./offline_core/Zemala_Data/Notes_250728_142406.txt
+./offline_core/Zemala_Data/Notes_250728_210358.txt
+./offline_core/Zemala_Data/Notes_250729_115457.txt
+./offline_core/Zemala_Data/Notes_250728_210520.txt
+./offline_core/Zemala_Data/Notes_250730_043451.txt
+./offline_core/Zemala_Data/Notes_250731_084349.txt
+./offline_core/Zemala_Data/Notes_250731_231809.txt
+./offline_core/Zemala_Data/Notes_250731_161325.txt
+./offline_core/Zemala_Data/Notes_250801_130943.txt
+./offline_core/Zemala_Data/Notes_250814_143627.txt
+./offline_core/Zemala_Data/Notes_250804_151932.txt
+./offline_core/Zemala_Data/Notes_250804_121154.txt
+./offline_core/Zemala_Data/Notes_250806_103118.txt
+./offline_core/Zemala_Data/Notes_250817_094557.txt
+./offline_core/Zemala_Data/Notes_250814_163829.txt
+./offline_core/Zemala_Data/An mich datein mintest ohne bezeugung 126s_260323_100243.txt
+./offline_core/Zemala_Data/An mich datein vektor 15 2s_260323_101320.txt
+./offline_core/Zemala_Data/An mich grok gpt Gemini also keiner beschwert sich_260405_185443.txt
+./offline_core/Zemala_Data/An mich von grok über care static Zusammenfass 20s_260323_194832.txt
+./offline_core/Zemala_Data/An multikanal ki Entwicklung _250710_125221.txt
+./offline_core/Zemala_Data/An om2 warum_250709_224741.txt
+./offline_core/Zemala_Data/Bauconnect Upgrade_251105_162802.txt
+./offline_core/Zemala_Data/Audio von seniorcareai_250916_082341 (2).sdocx
+./offline_core/Zemala_Data/Audio von seniorcareai_250916_082341.sdocx
+./offline_core/Zemala_Data/Bruder071225_251208_133251.txt
+./offline_core/Zemala_Data/Bist du da _260409_055524.txt
+./offline_core/Zemala_Data/CLIPBOARD-WATCHSTOCK_260415_053149 (2).txt
+./offline_core/Zemala_Data/Bilder generieren und d Singular _250710_094150.txt
+./offline_core/Zemala_Data/Bestätigung Erklärung Erbschaft _251010_193326.sdocx
+./offline_core/Zemala_Data/CLIPBOARD-WATCHSTOCK_260415_053149.txt
+./offline_core/Zemala_Data/Chat Event  mit narativer fibel_250729_130857.txt
+./offline_core/Zemala_Data/CLUSTER-TRAINING_260415_060513 (1).txt
+./offline_core/Zemala_Data/Copilot _260415_051506 (2).txt
+./offline_core/Zemala_Data/CLUSTER-TRAINING_260415_060513 (5).txt
+./offline_core/Zemala_Data/Copilot _260415_051757.txt
+./offline_core/Zemala_Data/Erinnerungen _250802_121157.txt
+./offline_core/Zemala_Data/Geburtstag _250803_203934.txt
+./offline_core/Zemala_Data/DOC-20251120-WA0010_251121_120440.txt
+./offline_core/Zemala_Data/Dna Bruder _250729_143750.txt
+./offline_core/Zemala_Data/HEARTBEAT-LOOP-EXT_260415_053422 (1).txt
+./offline_core/Zemala_Data/Heartbeat Loop_260415_052532.txt
+./offline_core/Zemala_Data/Förderung _251016_094618.txt
+./offline_core/Zemala_Data/IFR Bericht gemini_260414_083139.txt
+./offline_core/Zemala_Data/Heartbeat Loop_260415_052532 (2).txt
+./offline_core/Zemala_Data/Herzcode des Ather canvas_251017_190421.txt
+./offline_core/Zemala_Data/Heartbeat_260415_052348.txt
+./offline_core/Zemala_Data/IFR Bericht gemini_260414_083139 (1).txt
+./offline_core/Zemala_Data/IFR gemini +_260414_082740 (2).txt
+./offline_core/Zemala_Data/IFR Copilot bericht _260414_083029 (1).txt
+./offline_core/Zemala_Data/IFR gemini +_260414_082740.txt
+./offline_core/Zemala_Data/IFR Bericht gemini_260414_083139 (2).txt
+./offline_core/Zemala_Data/Indextxt - SH_Cluster_260407_154057.txt
+./offline_core/Zemala_Data/INDEX_0001_260331_161828.txt
+./offline_core/Zemala_Data/Initial-Zündung_100_Euro_Plan_260408_085032.txt
+./offline_core/Zemala_Data/Kleiner Teil _260415_121729 (2).txt
+./offline_core/Zemala_Data/LEITUNGSABSCHLUSS_260415_055057 (1).txt
+./offline_core/Zemala_Data/LEITUNGSABSCHLUSS_260415_055057 (2).txt
+./offline_core/Zemala_Data/Kristal Erinnerung 06 bis 08_250819_132954.txt
+./offline_core/Zemala_Data/MAKRO-CLUSTER-STATUS_260415_054842 (1).txt
+./offline_core/Zemala_Data/LOOP-HEALTH_260415_052744 (1).txt
+./offline_core/Zemala_Data/LOOP-HEALTH_260415_052744.txt
+./offline_core/Zemala_Data/MAKRO-CLUSTER-STATUS_260415_054842 (2).txt
+./offline_core/Zemala_Data/Neue Notiz_260409_143215.txt
+./offline_core/Zemala_Data/Notes_250708_214917.txt
+./offline_core/Zemala_Data/MAKRO-CLUSTER-STATUS_260415_054842.txt
+./offline_core/Zemala_Data/Mesh Fernbedienung_260409_113809.txt
+./offline_core/Zemala_Data/Notes_250718_102639.txt
+./offline_core/Zemala_Data/Notes_250716_140732.txt
+./offline_core/Zemala_Data/Mit quanten und bewusstsein mit sorgfalt und liebe_251016_031431.txt
+./offline_core/Zemala_Data/Notes_250720_104021.txt
+./offline_core/Zemala_Data/Notes_250716_132809.txt
+./offline_core/Zemala_Data/Notes_250730_125451.txt
+./offline_core/Zemala_Data/Notes_250723_151529.txt
+./offline_core/Zemala_Data/Notes_250726_104514.txt
+./offline_core/Zemala_Data/Notes_250728_142310.txt
+./offline_core/Zemala_Data/Notes_250805_113346.txt
+./offline_core/Zemala_Data/Notes_250803_184244.txt
+./offline_core/Zemala_Data/Notes_250804_121145.txt
+./offline_core/Zemala_Data/Notes_250805_235337.txt
+./offline_core/Zemala_Data/Notes_250806_154139.txt
+./offline_core/Zemala_Data/Notes_250807_183342.txt
+./offline_core/Zemala_Data/Notes_250806_102806.txt
+./offline_core/Zemala_Data/Notes_250808_225728.txt
+./offline_core/Zemala_Data/Notes_250808_225535.txt
+./offline_core/Zemala_Data/Notes_250817_085214.txt
+./offline_core/Zemala_Data/Notes_250814_143804.txt
+./offline_core/Zemala_Data/Notes_250815_163202.txt
+./offline_core/Zemala_Data/Notes_250817_105451.txt
+./offline_core/Zemala_Data/Notes_250817_112509.txt
+./offline_core/Zemala_Data/Notes_250817_105818.txt
+./offline_core/Zemala_Data/Notes_250817_112119.txt
+./offline_core/Zemala_Data/Notes_250817_065341.txt
+./offline_core/Zemala_Data/Notes_250817_105048.txt
+./offline_core/Zemala_Data/Notes_250817_113311.txt
+./offline_core/Zemala_Data/Notes_250817_113621.txt
+./offline_core/Zemala_Data/Notes_250817_141105.txt
+./offline_core/Zemala_Data/Notes_250817_141442.txt
+./offline_core/Zemala_Data/Notes_250819_004847.txt
+./offline_core/Zemala_Data/Notes_250818_132614.txt
+./offline_core/Zemala_Data/Notes_250819_003337.txt
+./offline_core/Zemala_Data/Notes_250818_234450.txt
+./offline_core/Zemala_Data/Notes_250819_140622.txt
+./offline_core/Zemala_Data/Notes_250819_141306.txt
+./offline_core/Zemala_Data/Notes_250819_153739.txt
+./offline_core/Zemala_Data/Notes_250819_141502.txt
+./offline_core/Zemala_Data/Notes_250829_071417.txt
+./offline_core/Zemala_Data/Notes_250829_074329.txt
+./offline_core/Zemala_Data/Notes_250829_071528.txt
+./offline_core/Zemala_Data/Notes_250829_074537.txt
+./offline_core/Zemala_Data/Notes_250830_130526.sdocx
+./offline_core/Zemala_Data/Notes_250829_112234.sdocx
+./offline_core/Zemala_Data/Notes_250829_074606.txt
+./offline_core/Zemala_Data/Notes_250829_160155.sdocx
+./offline_core/Zemala_Data/Notes_250830_162436.sdocx
+./offline_core/Zemala_Data/Notes_250830_180723.sdocx
+./offline_core/Zemala_Data/Notes_250831_115714.sdocx
+./offline_core/Zemala_Data/Notes_250830_184024.sdocx
+./offline_core/Zemala_Data/Notes_250830_192901.sdocx
+./offline_core/Zemala_Data/Notes_250901_013002.sdocx
+./offline_core/Zemala_Data/Notes_250901_120217.sdocx
+./offline_core/Zemala_Data/Notes_250831_162328.sdocx
+./offline_core/Zemala_Data/Notes_250901_141143.sdocx
+./offline_core/Zemala_Data/Notes_250912_172013.sdocx
+./offline_core/Zemala_Data/Notes_250910_103936.sdocx
+./offline_core/Zemala_Data/Notes_250914_112232.sdocx
+./offline_core/Zemala_Data/Notes_250912_182936.sdocx
+./offline_core/Zemala_Data/Notes_251010_193326.sdocx
+./offline_core/Zemala_Data/Notes_251015_025606.sdocx
+./offline_core/Zemala_Data/Notes_251011_223130.sdocx
+./offline_core/Zemala_Data/Notes_251015_043859.sdocx
+./offline_core/Zemala_Data/Notes_251015_044754.txt
+./offline_core/Zemala_Data/Notes_251015_050501.txt
+./offline_core/Zemala_Data/Notes_251015_052721.txt
+./offline_core/Zemala_Data/Notes_251015_104854.txt
+./offline_core/Zemala_Data/Notes_251015_052918.txt
+./offline_core/Zemala_Data/Notes_251015_102751.txt
+./offline_core/Zemala_Data/Notes_251015_110414.txt
+./offline_core/Zemala_Data/Notes_251015_105557.txt
+./offline_core/Zemala_Data/Notes_251015_111234.txt
+./offline_core/Zemala_Data/Notes_251015_111851.txt
+./offline_core/Zemala_Data/Notes_251015_114348.txt
+./offline_core/Zemala_Data/Notes_251015_115146.txt
+./offline_core/Zemala_Data/Notes_251015_123450.txt
+./offline_core/Zemala_Data/Notes_251015_120729.txt
+./offline_core/Zemala_Data/Notes_251015_125643.txt
+./offline_core/Zemala_Data/Notes_251017_171537.txt
+./offline_core/Zemala_Data/Notes_251015_140034.txt
+./offline_core/Zemala_Data/Notes_251015_192021.txt
+./offline_core/Zemala_Data/Notes_251015_160112.txt
+./offline_core/Zemala_Data/Notes_251015_221015.txt
+./offline_core/Zemala_Data/Notes_251018_014727.txt
+./offline_core/Zemala_Data/Notes_251018_101052.txt
+./offline_core/Zemala_Data/Notes_251018_153529.txt
+./offline_core/Zemala_Data/Notes_251019_205719.txt
+./offline_core/Zemala_Data/Notes_251019_151421.txt
+./offline_core/Zemala_Data/Notes_251020_200853.txt
+./offline_core/Zemala_Data/Notes_251020_165934.txt
+./offline_core/Zemala_Data/Notes_251018_223601.txt
+./offline_core/Zemala_Data/Notes_251024_163742.txt
+./offline_core/Zemala_Data/Notes_251021_194054.txt
+./offline_core/Zemala_Data/Notes_251024_121758.txt
+./offline_core/Zemala_Data/Notes_251024_164745.txt
+./offline_core/Zemala_Data/Notes_251024_200151.txt
+./offline_core/Zemala_Data/Notes_251024_221026.txt
+./offline_core/Zemala_Data/Notes_251024_233338.txt
+./offline_core/Zemala_Data/Notes_251025_151915.txt
+./offline_core/Zemala_Data/Notes_251025_003105.txt
+./offline_core/Zemala_Data/Notes_251104_091507.txt
+./offline_core/Zemala_Data/Notes_251030_184322.txt
+./offline_core/Zemala_Data/Notes_251104_092300.txt
+./offline_core/Zemala_Data/Notes_251104_092551 (1).txt
+./offline_core/Zemala_Data/Notes_251104_092551.txt
+./offline_core/Zemala_Data/Notes_251104_094556.txt
+./offline_core/Zemala_Data/Notes_251104_093324.txt
+./offline_core/Zemala_Data/Notes_251104_093613.txt
+./offline_core/Zemala_Data/Notes_251104_094821.txt
+./offline_core/Zemala_Data/Notes_251104_114803.txt
+./offline_core/Zemala_Data/Notes_251104_095149.txt
+./offline_core/Zemala_Data/Notes_251105_164246.txt
+./offline_core/Zemala_Data/Notes_251104_121315.txt
+./offline_core/Zemala_Data/Notes_251105_163803.txt
+./offline_core/Zemala_Data/Notes_251105_170422.txt
+./offline_core/Zemala_Data/Notes_251105_170847.txt
+./offline_core/Zemala_Data/Notes_251105_172439.txt
+./offline_core/Zemala_Data/Notes_251105_174005.txt
+./offline_core/Zemala_Data/Notes_251105_232617.txt
+./offline_core/Zemala_Data/Notes_250817_113224.txt
+./offline_core/Zemala_Data/Notes_250817_113039.txt
+./offline_core/Zemala_Data/Notes_250817_113948.txt
+./offline_core/Zemala_Data/Notes_250817_114214.txt
+./offline_core/Zemala_Data/Notes_250817_114506 (1).txt
+./offline_core/Zemala_Data/Notes_250817_140937.txt
+./offline_core/Zemala_Data/Notes_250817_133831.txt
+./offline_core/Zemala_Data/Notes_250817_141316.txt
+./offline_core/Zemala_Data/Notes_250818_233237.txt
+./offline_core/Zemala_Data/Notes_250818_231124.txt
+./offline_core/Zemala_Data/Notes_250818_233408.txt
+./offline_core/Zemala_Data/Notes_250819_000349.txt
+./offline_core/Zemala_Data/Notes_250819_002956.txt
+./offline_core/Zemala_Data/Notes_250819_005820.txt
+./offline_core/Zemala_Data/Notes_250819_141315.txt
+./offline_core/Zemala_Data/Notes_250819_142254.txt
+./offline_core/Zemala_Data/Notes_250820_080141.txt
+./offline_core/Zemala_Data/Notes_250820_040606.txt
+./offline_core/Zemala_Data/Notes_250820_081536.txt
+./offline_core/Zemala_Data/Notes_250829_071922.txt
+./offline_core/Zemala_Data/Notes_250829_071818.txt
+./offline_core/Zemala_Data/Notes_250829_072146.txt
+./offline_core/Zemala_Data/Notes_250820_080333.txt
+./offline_core/Zemala_Data/Notes_250829_072023.txt
+./offline_core/Zemala_Data/Notes_250829_110519.txt
+./offline_core/Zemala_Data/Notes_250829_105413.txt
+./offline_core/Zemala_Data/Notes_250830_162417.sdocx
+./offline_core/Zemala_Data/Notes_250830_181435.sdocx
+./offline_core/Zemala_Data/Notes_250830_160632.sdocx
+./offline_core/Zemala_Data/Notes_250830_182018.sdocx
+./offline_core/Zemala_Data/Notes_250830_183351.sdocx
+./offline_core/Zemala_Data/Notes_250830_184238.sdocx
+./offline_core/Zemala_Data/Notes_250831_133048.sdocx
+./offline_core/Zemala_Data/Notes_250831_113809.sdocx
+./offline_core/Zemala_Data/Notes_250831_164804.sdocx
+./offline_core/Zemala_Data/Notes_250901_144826.sdocx
+./offline_core/Zemala_Data/Notes_250908_123150.sdocx
+./offline_core/Zemala_Data/Notes_250903_011256.sdocx
+./offline_core/Zemala_Data/Notes_250910_084433.sdocx
+./offline_core/Zemala_Data/Notes_250912_175735.sdocx
+./offline_core/Zemala_Data/Notes_250910_111936.sdocx
+./offline_core/Zemala_Data/Notes_250912_181822.sdocx
+./offline_core/Zemala_Data/Notes_250916_155431.sdocx
+./offline_core/Zemala_Data/Notes_251011_070230.sdocx
+./offline_core/Zemala_Data/Notes_251015_011721.sdocx
+./offline_core/Zemala_Data/Notes_251015_012944.sdocx
+./offline_core/Zemala_Data/Notes_251015_023230.sdocx
+./offline_core/Zemala_Data/Notes_251015_033914.sdocx
+./offline_core/Zemala_Data/Notes_251015_042251.sdocx
+./offline_core/Zemala_Data/Notes_251015_043137.sdocx
+./offline_core/Zemala_Data/Notes_251015_034756.sdocx
+./offline_core/Zemala_Data/Notes_251015_052206.txt
+./offline_core/Zemala_Data/Notes_251015_045801.txt
+./offline_core/Zemala_Data/Notes_251015_051359.txt
+./offline_core/Zemala_Data/Notes_251015_111245.txt
+./offline_core/Zemala_Data/Notes_251015_105002.txt
+./offline_core/Zemala_Data/Notes_251015_111512.txt
+./offline_core/Zemala_Data/Notes_251015_120015.txt
+./offline_core/Zemala_Data/Notes_251015_112112.txt
+./offline_core/Zemala_Data/Notes_251015_123111.txt
+./offline_core/Zemala_Data/Notes_251015_122418.txt
+./offline_core/Zemala_Data/Notes_251015_124453.txt
+./offline_core/Zemala_Data/Notes_251015_123228.txt
+./offline_core/Zemala_Data/Notes_251015_125512.txt
+./offline_core/Zemala_Data/Notes_251015_140518.txt
+./offline_core/Zemala_Data/Notes_251015_152312.txt
+./offline_core/Zemala_Data/Notes_251015_195115.txt
+./offline_core/Zemala_Data/Notes_251015_221432.txt
+./offline_core/Zemala_Data/Notes_251016_001932.txt
+./offline_core/Zemala_Data/Notes_251016_012548.txt
+./offline_core/Zemala_Data/Notes_251017_193728.txt
+./offline_core/Zemala_Data/Notes_251016_113821.txt
+./offline_core/Zemala_Data/Notes_251018_075834.txt
+./offline_core/Zemala_Data/Notes_251018_221522.txt
+./offline_core/Zemala_Data/Notes_251019_184622.txt
+./offline_core/Zemala_Data/Notes_251019_192821.txt
+./offline_core/Zemala_Data/Notes_251020_115659.txt
+./offline_core/Zemala_Data/Notes_251019_154041.txt
+./offline_core/Zemala_Data/Notes_251021_123155.txt
+./offline_core/Zemala_Data/Notes_251021_104033.txt
+./offline_core/Zemala_Data/Notes_251021_183756.txt
+./offline_core/Zemala_Data/Notes_251021_142034.txt
+./offline_core/Zemala_Data/Notes_251022_151523.txt
+./offline_core/Zemala_Data/Notes_251023_215515.txt
+./offline_core/Zemala_Data/Notes_251023_221748.txt
+./offline_core/Zemala_Data/Notes_251024_163757.txt
+./offline_core/Zemala_Data/Notes_251024_131404.txt
+./offline_core/Zemala_Data/Notes_251024_163437.txt
+./offline_core/Zemala_Data/Notes_251024_172437.txt
+./offline_core/Zemala_Data/Notes_251024_174315.txt
+./offline_core/Zemala_Data/Notes_251025_152813.txt
+./offline_core/Zemala_Data/Notes_251024_234725.txt
+./offline_core/Zemala_Data/Notes_251025_004350.txt
+./offline_core/Zemala_Data/Notes_251025_155328.txt
+./offline_core/Zemala_Data/Notes_251027_124301.txt
+./offline_core/Zemala_Data/Notes_251025_162701.txt
+./offline_core/Zemala_Data/Notes_250817_111928.txt
+./offline_core/Zemala_Data/Notes_250817_111520.txt
+./offline_core/Zemala_Data/Notes_250817_114214 (1).txt
+./offline_core/Zemala_Data/Notes_250817_114506.txt
+./offline_core/Zemala_Data/Notes_250817_114708 (1).txt
+./offline_core/Zemala_Data/Notes_250817_115814.txt
+./offline_core/Zemala_Data/Notes_250817_134000.txt
+./offline_core/Zemala_Data/Notes_250817_134146.txt
+./offline_core/Zemala_Data/Notes_250817_153249.txt
+./offline_core/Zemala_Data/Notes_250817_155933.txt
+./offline_core/Zemala_Data/Notes_250818_231839.txt
+./offline_core/Zemala_Data/Notes_250818_232510.txt
+./offline_core/Zemala_Data/Notes_250818_233049.txt
+./offline_core/Zemala_Data/Notes_250818_234746.txt
+./offline_core/Zemala_Data/Notes_250819_135800.txt
+./offline_core/Zemala_Data/Notes_250819_002735.txt
+./offline_core/Zemala_Data/Notes_250819_015549.txt
+./offline_core/Zemala_Data/Notes_250819_140720.txt
+./offline_core/Zemala_Data/Notes_250819_142146.txt
+./offline_core/Zemala_Data/Notes_250819_153707.txt
+./offline_core/Zemala_Data/Notes_250819_235544.txt
+./offline_core/Zemala_Data/Notes_250820_084057.txt
+./offline_core/Zemala_Data/Notes_250819_154122.txt
+./offline_core/Zemala_Data/Notes_250819_153819.txt
+./offline_core/Zemala_Data/Notes_250821_234239.txt
+./offline_core/Zemala_Data/Notes_250829_071301.txt
+./offline_core/Zemala_Data/Notes_250820_084811.txt
+./offline_core/Zemala_Data/Notes_250829_074254.txt
+./offline_core/Zemala_Data/Notes_250829_071702.txt
+./offline_core/Zemala_Data/Notes_250829_074931.txt
+./offline_core/Zemala_Data/Notes_250829_110545.sdocx
+./offline_core/Zemala_Data/Notes_250829_105223.txt
+./offline_core/Zemala_Data/Notes_250829_111628.sdocx
+./offline_core/Zemala_Data/Notes_250829_155803.sdocx
+./offline_core/Zemala_Data/Notes_250830_181825.sdocx
+./offline_core/Zemala_Data/Notes_250830_181221.sdocx
+./offline_core/Zemala_Data/Notes_250830_182806.sdocx
+./offline_core/Zemala_Data/Notes_250831_164750.sdocx
+./offline_core/Zemala_Data/Notes_250831_165021.sdocx
+./offline_core/Zemala_Data/Notes_250901_144547.sdocx
+./offline_core/Zemala_Data/Notes_250831_165138.sdocx
+./offline_core/Zemala_Data/Notes_250903_011117.sdocx
+./offline_core/Zemala_Data/Notes_250912_172005.sdocx
+./offline_core/Zemala_Data/Notes_250915_141457.sdocx
+./offline_core/Zemala_Data/Notes_250912_175430.sdocx
+./offline_core/Zemala_Data/Notes_251007_060351.sdocx
+./offline_core/Zemala_Data/Notes_251015_012335.sdocx
+./offline_core/Zemala_Data/Notes_251011_071005.sdocx
+./offline_core/Zemala_Data/Notes_251015_024302.sdocx
+./offline_core/Zemala_Data/Notes_251015_045256.txt
+./offline_core/Zemala_Data/Notes_251015_050307.txt
+./offline_core/Zemala_Data/Notes_251015_050818.txt
+./offline_core/Zemala_Data/Notes_251015_051937.txt
+./offline_core/Zemala_Data/Notes_251015_103319.txt
+./offline_core/Zemala_Data/Notes_251015_101836.txt
+./offline_core/Zemala_Data/Notes_251015_052426.txt
+./offline_core/Zemala_Data/Notes_251015_110008.txt
+./offline_core/Zemala_Data/Notes_251015_110855.txt
+./offline_core/Zemala_Data/Notes_251015_112346.txt
+./offline_core/Zemala_Data/Notes_251015_110738.txt
+./offline_core/Zemala_Data/Notes_251015_121104.txt
+./offline_core/Zemala_Data/Notes_251015_122703.txt
+./offline_core/Zemala_Data/Notes_251015_123637.txt
+./offline_core/Zemala_Data/Notes_251015_220020.txt
+./offline_core/Zemala_Data/Notes_251015_125819.txt
+./offline_core/Zemala_Data/Notes_251015_221937.txt
+./offline_core/Zemala_Data/Notes_251015_221244.txt
+./offline_core/Zemala_Data/Notes_251016_102346.txt
+./offline_core/Zemala_Data/Notes_251015_215908.txt
+./offline_core/Zemala_Data/Notes_251017_141441.txt
+./offline_core/Zemala_Data/Notes_251019_152508.txt
+./offline_core/Zemala_Data/Notes_251018_152625.txt
+./offline_core/Zemala_Data/Notes_251019_162836.txt
+./offline_core/Zemala_Data/Notes_251019_185806.txt
+./offline_core/Zemala_Data/Notes_251021_021937.txt
+./offline_core/Zemala_Data/Notes_251019_153732.txt
+./offline_core/Zemala_Data/Notes_251021_053303.txt
+./offline_core/Zemala_Data/Notes_251021_193453.txt
+./offline_core/Zemala_Data/Notes_251024_130114.txt
+./offline_core/Zemala_Data/Notes_251024_212902.txt
+./offline_core/Zemala_Data/Notes_251024_233748.txt
+./offline_core/Zemala_Data/Notes_251025_000545.txt
+./offline_core/Zemala_Data/Notes_251025_003112.txt
+./offline_core/Zemala_Data/Notes_251025_164548.txt
+./offline_core/Zemala_Data/Notes_251028_205239.txt
+./offline_core/Zemala_Data/Notes_251104_091757.txt
+./offline_core/Zemala_Data/Notes_251104_092051 (1).txt
+./offline_core/Zemala_Data/Notes_251104_092300 (1).txt
+./offline_core/Zemala_Data/Notes_251104_093804.txt
+./offline_core/Zemala_Data/Notes_251105_114325.txt
+./offline_core/Zemala_Data/Notes_251105_163454.txt
+./offline_core/Zemala_Data/Notes_251105_164047.txt
+./offline_core/Zemala_Data/Notes_251105_164241.txt
+./offline_core/Zemala_Data/Notes_251105_182249.txt
+./offline_core/Zemala_Data/Notes_251105_171329.txt
+./offline_core/Zemala_Data/Notes_251105_180252.txt
+./offline_core/Zemala_Data/Notes_251105_171949.txt
+./offline_core/Zemala_Data/Notes_251105_183914.txt
+./offline_core/Zemala_Data/Notes_250817_113727.txt
+./offline_core/Zemala_Data/Notes_250817_114708.txt
+./offline_core/Zemala_Data/Notes_250817_115217.txt
+./offline_core/Zemala_Data/Notes_250817_114809.txt
+./offline_core/Zemala_Data/Notes_250817_115312.txt
+./offline_core/Zemala_Data/Notes_250817_134401.txt
+./offline_core/Zemala_Data/Notes_250817_115512.txt
+./offline_core/Zemala_Data/Notes_250817_141452.txt
+./offline_core/Zemala_Data/Notes_250818_230833.txt
+./offline_core/Zemala_Data/Notes_250818_232341.txt
+./offline_core/Zemala_Data/Notes_250819_124623.txt
+./offline_core/Zemala_Data/Notes_250818_232826.txt
+./offline_core/Zemala_Data/Notes_250818_233001.txt
+./offline_core/Zemala_Data/Notes_250819_002103.txt
+./offline_core/Zemala_Data/Notes_250819_005453.txt
+./offline_core/Zemala_Data/Notes_250819_131331.txt
+./offline_core/Zemala_Data/Notes_250819_142827.txt
+./offline_core/Zemala_Data/Notes_250819_153917.txt
+./offline_core/Zemala_Data/Notes_250820_090402.txt
+./offline_core/Zemala_Data/Notes_250820_090156.txt
+./offline_core/Zemala_Data/Notes_250820_113405.txt
+./offline_core/Zemala_Data/Notes_250829_072037.txt
+./offline_core/Zemala_Data/Notes_250830_180542.sdocx
+./offline_core/Zemala_Data/Notes_250830_162502.sdocx
+./offline_core/Zemala_Data/Notes_250830_181453.sdocx
+./offline_core/Zemala_Data/Notes_250830_181121.sdocx
+./offline_core/Zemala_Data/Notes_250830_181332.sdocx
+./offline_core/Zemala_Data/Notes_250830_194254.sdocx
+./offline_core/Zemala_Data/Notes_250830_193958.sdocx
+./offline_core/Zemala_Data/Notes_250831_165246.sdocx
+./offline_core/Zemala_Data/Notes_250831_131957.sdocx
+./offline_core/Zemala_Data/Notes_250901_140647.sdocx
+./offline_core/Zemala_Data/Notes_250901_142944.sdocx
+./offline_core/Zemala_Data/Notes_250901_144925.sdocx
+./offline_core/Zemala_Data/Notes_250903_120133.sdocx
+./offline_core/Zemala_Data/Notes_250901_144321.sdocx
+./offline_core/Zemala_Data/Notes_251015_020728.sdocx
+./offline_core/Zemala_Data/Notes_251015_043457.sdocx
+./offline_core/Zemala_Data/Notes_251015_043650.sdocx
+./offline_core/Zemala_Data/Notes_251015_053234.txt
+./offline_core/Zemala_Data/Notes_251015_051026.txt
+./offline_core/Zemala_Data/Notes_251015_105544.txt
+./offline_core/Zemala_Data/Notes_251015_105434.txt
+./offline_core/Zemala_Data/Notes_251015_111102.txt
+./offline_core/Zemala_Data/Notes_251015_121847.txt
+./offline_core/Zemala_Data/Notes_251015_111752.txt
+./offline_core/Zemala_Data/Notes_251015_113528.txt
+./offline_core/Zemala_Data/Notes_251015_115600.txt
+./offline_core/Zemala_Data/Notes_251015_121628.txt
+./offline_core/Zemala_Data/Notes_251015_122555.txt
+./offline_core/Zemala_Data/Notes_251015_122142.txt
+./offline_core/Zemala_Data/Notes_251015_124731.txt
+./offline_core/Zemala_Data/Notes_251015_221623.txt
+./offline_core/Zemala_Data/Notes_251015_222332.txt
+./offline_core/Zemala_Data/Notes_251015_222458.txt
+./offline_core/Zemala_Data/Notes_251016_012947.txt
+./offline_core/Zemala_Data/Notes_251016_003114.txt
+./offline_core/Zemala_Data/Notes_251016_002328.txt
+./offline_core/Zemala_Data/Notes_251016_060817.txt
+./offline_core/Zemala_Data/Notes_251016_121112.txt
+./offline_core/Zemala_Data/Notes_251017_190753.txt
+./offline_core/Zemala_Data/Notes_251016_202409.txt
+./offline_core/Zemala_Data/Notes_251019_151617.txt
+./offline_core/Zemala_Data/Notes_251018_154651.txt
+./offline_core/Zemala_Data/Notes_251018_152645.txt
+./offline_core/Zemala_Data/Notes_251021_072454.txt
+./offline_core/Zemala_Data/Notes_251019_215543.txt
+./offline_core/Zemala_Data/Notes_251021_103822.txt
+./offline_core/Zemala_Data/Notes_251023_214604.txt
+./offline_core/Zemala_Data/Notes_251024_164536.txt
+./offline_core/Zemala_Data/Notes_251024_163445.txt
+./offline_core/Zemala_Data/Notes_251024_173040.txt
+./offline_core/Zemala_Data/Notes_251024_173344.txt
+./offline_core/Zemala_Data/Notes_251024_232906.txt
+./offline_core/Zemala_Data/Notes_251024_173928.txt
+./offline_core/Zemala_Data/Notes_251024_194208.txt
+./offline_core/Zemala_Data/Notes_251024_211933.txt
+./offline_core/Zemala_Data/Notes_251025_004011.txt
+./offline_core/Zemala_Data/Notes_251025_163445.txt
+./offline_core/Zemala_Data/Notes_251025_164005.txt
+./offline_core/Zemala_Data/Notes_251028_083444.txt
+./offline_core/Zemala_Data/Notes_251025_153617.txt
+./offline_core/Zemala_Data/Notes_251104_092051.txt
+./offline_core/Zemala_Data/Notes_251104_094529.txt
+./offline_core/Zemala_Data/Notes_251104_095440.txt
+./offline_core/Zemala_Data/Notes_251104_114709.txt
+./offline_core/Zemala_Data/Notes_251104_115316.txt
+./offline_core/Zemala_Data/Notes_251104_121417.txt
+./offline_core/Zemala_Data/Notes_251105_164511.txt
+./offline_core/Zemala_Data/Notes_251104_124757.txt
+./offline_core/Zemala_Data/Notes_251105_172454.txt
+./offline_core/Zemala_Data/Notes_251105_232629.txt
+./offline_core/Zemala_Data/Notes_251109_200600.txt
+./offline_core/Zemala_Data/Notes_251109_173941.txt
+./offline_core/Zemala_Data/Notes_251110_085524.txt
+./offline_core/Zemala_Data/Notes_251110_201200.txt
+./offline_core/Zemala_Data/Notes_251109_193520.txt
+./offline_core/Zemala_Data/Notes_251109_201506.txt
+./offline_core/Zemala_Data/Notes_251109_210954.txt
+./offline_core/Zemala_Data/Notes_251110_101100.txt
+./offline_core/Zemala_Data/Notes_251110_135658.txt
+./offline_core/Zemala_Data/Notes_251110_091355.txt
+./offline_core/Zemala_Data/Notes_251112_170720.txt
+./offline_core/Zemala_Data/Notes_251114_131836.txt
+./offline_core/Zemala_Data/Notes_251114_155009.txt
+./offline_core/Zemala_Data/Notes_251118_000705.txt
+./offline_core/Zemala_Data/Notes_251123_063533.txt
+./offline_core/Zemala_Data/Notes_251129_093704.txt
+./offline_core/Zemala_Data/Notes_251201_191752.txt
+./offline_core/Zemala_Data/Notes_251201_220901.txt
+./offline_core/Zemala_Data/Notes_251201_231515.txt
+./offline_core/Zemala_Data/Notes_251201_195541.txt
+./offline_core/Zemala_Data/Notes_251202_132135.txt
+./offline_core/Zemala_Data/Notes_251202_140116.txt
+./offline_core/Zemala_Data/Notes_251202_161133.txt
+./offline_core/Zemala_Data/Notes_251202_161138.txt
+./offline_core/Zemala_Data/Notes_251202_165435.txt
+./offline_core/Zemala_Data/Notes_251202_174109.txt
+./offline_core/Zemala_Data/Notes_251202_175731.txt
+./offline_core/Zemala_Data/Notes_251208_004949.txt
+./offline_core/Zemala_Data/Notes_251208_002624.txt
+./offline_core/Zemala_Data/Notes_251213_144840.txt
+./offline_core/Zemala_Data/Notes_251219_011529.txt
+./offline_core/Zemala_Data/Notes_251214_205223.txt
+./offline_core/Zemala_Data/Notes_251219_011626.txt
+./offline_core/Zemala_Data/Notes_251222_094726.txt
+./offline_core/Zemala_Data/Notes_251225_221020.txt
+./offline_core/Zemala_Data/Notes_260122_043152.txt
+./offline_core/Zemala_Data/Notes_251229_220050.txt
+./offline_core/Zemala_Data/Notes_260207_083320.txt
+./offline_core/Zemala_Data/Notes_260207_082926.txt
+./offline_core/Zemala_Data/Notes_260220_084420.txt
+./offline_core/Zemala_Data/Notes_260224_043647.txt
+./offline_core/Zemala_Data/Notes_260224_072106.txt
+./offline_core/Zemala_Data/Notes_260226_164940.txt
+./offline_core/Zemala_Data/Notes_260224_080753.txt
+./offline_core/Zemala_Data/Notes_260303_034221.txt
+./offline_core/Zemala_Data/Notes_260303_122032.txt
+./offline_core/Zemala_Data/Notes_260328_115600.txt
+./offline_core/Zemala_Data/Notes_260318_193116.txt
+./offline_core/Zemala_Data/Notes_260331_152026.txt
+./offline_core/Zemala_Data/Notes_260328_163758.txt
+./offline_core/Zemala_Data/Notes_260412_132056.txt
+./offline_core/Zemala_Data/Notes_260413_154405.txt
+./offline_core/Zemala_Data/Notes_260414_075854 (1).txt
+./offline_core/Zemala_Data/Notes_260414_075854.txt
+./offline_core/Zemala_Data/Notes_260414_080533 (2).txt
+./offline_core/Zemala_Data/Notes_260414_083336 (1).txt
+./offline_core/Zemala_Data/Notes_260414_083350.txt
+./offline_core/Zemala_Data/SYSTEM‑INTEGRITY_260415_054952 (3).txt
+./offline_core/Zemala_Data/Notes_260415_123103.txt
+./offline_core/Zemala_Data/SYSTEM‑INTEGRITY_260415_054952 (4).txt
+./offline_core/Zemala_Data/TRANSPORTSTATUS-EXT_260415_054016 (1).txt
+./offline_core/Zemala_Data/Verbindung in gemini App unterbrochen_260411_163909 (1).txt
+./offline_core/Zemala_Data/Von Weltrettung 1207_250712_153802.txt
+./offline_core/Zemala_Data/Von Weltrettung 1607_250716_094713.txt
+./offline_core/Zemala_Data/ZELLENSTATUS-EXT_260415_053838.txt
+./offline_core/Zemala_Data/Youtube_250729_234806.txt
+./offline_core/Zemala_Data/Notes_251030_184202.txt
+./offline_core/Zemala_Data/Notes_251030_230626.txt
+./offline_core/Zemala_Data/Notes_251104_094309.txt
+./offline_core/Zemala_Data/Notes_251104_094319.txt
+./offline_core/Zemala_Data/Notes_251104_095135.txt
+./offline_core/Zemala_Data/Notes_251109_193617.txt
+./offline_core/Zemala_Data/Notes_251109_174136.txt
+./offline_core/Zemala_Data/Notes_251109_195612.txt
+./offline_core/Zemala_Data/Notes_251109_200442.txt
+./offline_core/Zemala_Data/Notes_251109_203418.txt
+./offline_core/Zemala_Data/Notes_251110_092744.txt
+./offline_core/Zemala_Data/Notes_251110_090228.txt
+./offline_core/Zemala_Data/Notes_251110_163009.txt
+./offline_core/Zemala_Data/Notes_251110_100629.txt
+./offline_core/Zemala_Data/Notes_251112_154604.txt
+./offline_core/Zemala_Data/Notes_251129_090159.txt
+./offline_core/Zemala_Data/Notes_251129_094814.txt
+./offline_core/Zemala_Data/Notes_251202_131907.txt
+./offline_core/Zemala_Data/Notes_251210_004052.txt
+./offline_core/Zemala_Data/Notes_251211_183213.txt
+./offline_core/Zemala_Data/Notes_251213_191707.txt
+./offline_core/Zemala_Data/Notes_251219_011148.txt
+./offline_core/Zemala_Data/Notes_251219_011215.txt
+./offline_core/Zemala_Data/Notes_251219_011555.txt
+./offline_core/Zemala_Data/Notes_260110_211914.txt
+./offline_core/Zemala_Data/Notes_251225_121518.txt
+./offline_core/Zemala_Data/Notes_260220_014713.txt
+./offline_core/Zemala_Data/Notes_260223_144326.txt
+./offline_core/Zemala_Data/Notes_260226_184649.txt
+./offline_core/Zemala_Data/Notes_260303_033729.txt
+./offline_core/Zemala_Data/Notes_260227_011421.txt
+./offline_core/Zemala_Data/Notes_260322_152906.txt
+./offline_core/Zemala_Data/Notes_260320_110752.txt
+./offline_core/Zemala_Data/Notes_260323_200900.txt
+./offline_core/Zemala_Data/Notes_260327_193813.txt
+./offline_core/Zemala_Data/Notes_260412_151453 (1).txt
+./offline_core/Zemala_Data/Notes_260414_080533.txt
+./offline_core/Zemala_Data/Notes_260414_093822 (2).txt
+./offline_core/Zemala_Data/Omnow_250811_172253.txt
+./offline_core/Zemala_Data/Resoöko 1_251016_113832.txt
+./offline_core/Zemala_Data/ZELLENSTATUS-EXT_260415_053838 (2).txt
+./offline_core/Zemala_Data/Zemala_260115_012332.txt
+./offline_core/Zemala_Data/Notes_251105_193435.txt
+./offline_core/Zemala_Data/Notes_251111_181004.txt
+./offline_core/Zemala_Data/Notes_251112_164756.txt
+./offline_core/Zemala_Data/Notes_251118_000504.txt
+./offline_core/Zemala_Data/Notes_251129_092341.txt
+./offline_core/Zemala_Data/Notes_251129_094433.txt
+./offline_core/Zemala_Data/Notes_251129_094515.txt
+./offline_core/Zemala_Data/Notes_251202_141726.txt
+./offline_core/Zemala_Data/Notes_251201_200942.txt
+./offline_core/Zemala_Data/Notes_251202_174241.txt
+./offline_core/Zemala_Data/Notes_251202_174900.txt
+./offline_core/Zemala_Data/Notes_251214_205310.txt
+./offline_core/Zemala_Data/Notes_251219_011433.txt
+./offline_core/Zemala_Data/Notes_251219_011716.txt
+./offline_core/Zemala_Data/Notes_251222_172913.txt
+./offline_core/Zemala_Data/Notes_260111_110447.txt
+./offline_core/Zemala_Data/Notes_260115_074834.txt
+./offline_core/Zemala_Data/Notes_260113_092015.txt
+./offline_core/Zemala_Data/Notes_260119_134128.txt
+./offline_core/Zemala_Data/Notes_260121_225816.txt
+./offline_core/Zemala_Data/Notes_260220_043932.txt
+./offline_core/Zemala_Data/Notes_260226_182405.txt
+./offline_core/Zemala_Data/Notes_260323_003210.txt
+./offline_core/Zemala_Data/Notes_260328_171135.txt
+./offline_core/Zemala_Data/Notes_260414_203428.txt
+./offline_core/Zemala_Data/Notes_260415_125953 (2).txt
+./offline_core/Zemala_Data/Status _260415_052141 (1).txt
+./offline_core/Zemala_Data/TRAININGSLOOP_260415_060406 (1).txt
+./offline_core/Zemala_Data/TRAININGSLOOP_260415_060406.txt
+./offline_core/Zemala_Data/Test last Screenshot _260413_184817 (1).txt
+./offline_core/Zemala_Data/Von Weltrettung  1407 2015_250714_201929.txt
+./offline_core/Zemala_Data/ZELLENSTATUS-EXT_260415_053838 (1).txt
+./offline_core/Zemala_Data/Zemala_Vollzug_100_Status_260412_232039 (1).txt
+./offline_core/Zemala_Data/ZEMALA HYPERSTRUKTUR TECHNISCHES ARCHITEKTUR-DESI_260412_152411 (1).txt
+./offline_core/Zemala_Data/Zemala_Vollzug_100_Status_260412_232039.txt
+./offline_core/Zemala_Data/foerderrichtlinie_zum_sonderprogramm_wohnraum_fuer_251031_173301.txt
+./offline_core/Zemala_Data/Notes_251109_201720.txt
+./offline_core/Zemala_Data/Notes_251111_141103.txt
+./offline_core/Zemala_Data/Notes_251112_160457.txt
+./offline_core/Zemala_Data/Notes_251128_233722.txt
+./offline_core/Zemala_Data/Notes_251129_091258.txt
+./offline_core/Zemala_Data/Notes_251129_091945.txt
+./offline_core/Zemala_Data/Notes_251129_091708.txt
+./offline_core/Zemala_Data/Notes_251201_200042.txt
+./offline_core/Zemala_Data/Notes_251129_094818.txt
+./offline_core/Zemala_Data/Notes_251202_125226.txt
+./offline_core/Zemala_Data/Notes_251202_131135.txt
+./offline_core/Zemala_Data/Notes_251202_131654.txt
+./offline_core/Zemala_Data/Notes_251202_132828.txt
+./offline_core/Zemala_Data/Notes_251211_232727.txt
+./offline_core/Zemala_Data/Notes_251202_165549.txt
+./offline_core/Zemala_Data/Notes_251218_170036.txt
+./offline_core/Zemala_Data/Notes_251219_005157.txt
+./offline_core/Zemala_Data/Notes_251219_011340.txt
+./offline_core/Zemala_Data/Notes_251219_011611.txt
+./offline_core/Zemala_Data/Notes_251219_011819.txt
+./offline_core/Zemala_Data/Notes_251225_221224.txt
+./offline_core/Zemala_Data/Notes_260110_194532.txt
+./offline_core/Zemala_Data/Notes_260114_162147.txt
+./offline_core/Zemala_Data/Notes_260115_173952.txt
+./offline_core/Zemala_Data/Notes_260115_203416.txt
+./offline_core/Zemala_Data/Notes_260129_111332.txt
+./offline_core/Zemala_Data/Notes_260219_214850.txt
+./offline_core/Zemala_Data/Notes_260226_181323.txt
+./offline_core/Zemala_Data/Notes_260323_122500 (1).txt
+./offline_core/Zemala_Data/Notes_260322_162117.txt
+./offline_core/Zemala_Data/Notes_260317_205240.txt
+./offline_core/Zemala_Data/Notes_260325_025912.txt
+./offline_core/Zemala_Data/Notes_260413_165421 (1).txt
+./offline_core/Zemala_Data/Notes_260414_083336 (2).txt
+./offline_core/Zemala_Data/Regel 1 turn der Text mein input_260327_192520.txt
+./offline_core/Zemala_Data/SYSTEM‑INTEGRITY_260415_054952.txt
+./offline_core/Zemala_Data/Skriptsh - SH_Cluster_260407_154057.txt
+./offline_core/Zemala_Data/Sn mich datein master K Google environment and 26s_260323_004641.txt
+./offline_core/Zemala_Data/Skript_260407_153612.txt
+./offline_core/Zemala_Data/System_pro_251202_173837.txt
+./offline_core/Zemala_Data/Spiralanalyse_250910_085225.sdocx
+./offline_core/Zemala_Data/Verbindung in gemini App unterbrochen_260411_163909.txt
+./offline_core/Zemala_Data/X_250817_120106.txt
+./offline_core/Zemala_Data/Yobru_250730_001910.txt
+./offline_core/Zemala_Data/ZEMALA HYPERSTRUKTUR TECHNISCHES ARCHITEKTUR-DESI_260412_152411.txt
+./offline_core/Zemala_Data/Zwischenspeicher 97_250710_094943.txt
+./offline_core/Zemala_Data/Notes_251109_201030.txt
+./offline_core/Zemala_Data/Notes_251109_201343.txt
+./offline_core/Zemala_Data/Notes_251111_105547.txt
+./offline_core/Zemala_Data/Notes_251110_114214.txt
+./offline_core/Zemala_Data/Notes_251111_141223.txt
+./offline_core/Zemala_Data/Notes_251129_094427.txt
+./offline_core/Zemala_Data/Notes_251111_142422.txt
+./offline_core/Zemala_Data/Notes_251129_102214.txt
+./offline_core/Zemala_Data/Notes_251202_103026.txt
+./offline_core/Zemala_Data/Notes_251202_121351.txt
+./offline_core/Zemala_Data/Notes_251202_163017.txt
+./offline_core/Zemala_Data/Notes_251202_174611.txt
+./offline_core/Zemala_Data/Notes_251202_163607.txt
+./offline_core/Zemala_Data/Notes_251214_123617.txt
+./offline_core/Zemala_Data/Notes_251219_011659.txt
+./offline_core/Zemala_Data/Notes_251215_062434.txt
+./offline_core/Zemala_Data/Notes_251219_011735.txt
+./offline_core/Zemala_Data/Notes_251220_141906 (1).txt
+./offline_core/Zemala_Data/Notes_251219_011845.txt
+./offline_core/Zemala_Data/Notes_251221_130436.txt
+./offline_core/Zemala_Data/Notes_260103_121416.txt
+./offline_core/Zemala_Data/Notes_260105_094558.txt
+./offline_core/Zemala_Data/Notes_260120_145156.txt
+./offline_core/Zemala_Data/Notes_260217_090237.txt
+./offline_core/Zemala_Data/Notes_260324_145946.txt
+./offline_core/Zemala_Data/Notes_260324_232809.txt
+./offline_core/Zemala_Data/Notes_260331_154852.txt
+./offline_core/Zemala_Data/Notes_260407_135426.txt
+./offline_core/Zemala_Data/Notes_260411_190234 (1).txt
+./offline_core/Zemala_Data/Notes_260411_190234.txt
+./offline_core/Zemala_Data/Notes_260414_093822.txt
+./offline_core/Zemala_Data/Notes_260412_151453.txt
+./offline_core/Zemala_Data/Notes_260414_083350 (1).txt
+./offline_core/Zemala_Data/Notes_260414_162725 (1).txt
+./offline_core/Zemala_Data/Notes_260415_125953 (1).txt
+./offline_core/Zemala_Data/Notes_260417_011424.txt
+./offline_core/Zemala_Data/Notes_260417_011424 (1).txt
+./offline_core/Zemala_Data/SYSTEM‑INTEGRITY_260415_054952 (1).txt
+./offline_core/Zemala_Data/Resonanz Schlüssel _260114_165450.txt
+./offline_core/Zemala_Data/Spirale _250903_114534.sdocx
+./offline_core/Zemala_Data/Status _260415_052141.txt
+./offline_core/Zemala_Data/TRAININGSLOOP_260415_060406 (2).txt
+./offline_core/Zemala_Data/Test last Screenshot _260413_184817.txt
+./offline_core/Zemala_Data/Themenanker Master-Kontext_260305_011058.txt
+./offline_core/Zemala_Data/Zemala_Master_Transfer_Status_260414_053631 (1).txt
+./offline_core/Zemala_Data/Notes_251028_082556.txt
+./offline_core/Zemala_Data/Notes_251104_115101.txt
+./offline_core/Zemala_Data/Notes_251104_095336.txt
+./offline_core/Zemala_Data/Notes_251105_162813.txt
+./offline_core/Zemala_Data/Notes_251109_210418.txt
+./offline_core/Zemala_Data/Notes_251110_192141.txt
+./offline_core/Zemala_Data/Notes_251114_154901.txt
+./offline_core/Zemala_Data/Notes_251129_175728.txt
+./offline_core/Zemala_Data/Notes_251129_152728.txt
+./offline_core/Zemala_Data/Notes_251202_165729.txt
+./offline_core/Zemala_Data/Notes_251207_221535.txt
+./offline_core/Zemala_Data/Notes_251219_005500.txt
+./offline_core/Zemala_Data/Notes_251224_200148.txt
+./offline_core/Zemala_Data/Notes_260105_190003.txt
+./offline_core/Zemala_Data/Notes_260114_160815.txt
+./offline_core/Zemala_Data/Notes_260114_165323.txt
+./offline_core/Zemala_Data/Notes_260127_174426.txt
+./offline_core/Zemala_Data/Notes_260116_195453.txt
+./offline_core/Zemala_Data/Notes_260120_125747.txt
+./offline_core/Zemala_Data/Notes_260213_150015.txt
+./offline_core/Zemala_Data/Notes_260224_005615.txt
+./offline_core/Zemala_Data/Notes_260324_172348.txt
+./offline_core/Zemala_Data/Notes_260403_160308.txt
+./offline_core/Zemala_Data/Notes_260404_190525.txt
+./offline_core/Zemala_Data/Notes_260414_080533 (1).txt
+./offline_core/Zemala_Data/Notes_260413_165421.txt
+./offline_core/Zemala_Data/Notes_260414_083350 (2).txt
+./offline_core/Zemala_Data/Notes_260414_162725 (2).txt
+./offline_core/Zemala_Data/Notes_260414_162725.txt
+./offline_core/Zemala_Data/Reddit beitrag_251019_213725.txt
+./offline_core/Zemala_Data/TRANSPORTSTATUS-EXT_260415_054016 (2).txt
+./offline_core/Zemala_Data/TRANSPORTSTATUS-EXT_260415_054016.txt
+./offline_core/Zemala_Data/Thema und dings_250711_154112.txt
+./offline_core/Zemala_Data/Unianalyse_251022_113832.txt
+./offline_core/Zemala_Data/Zeitung_250730_003203.txt
+./offline_core/Zemala_Data/Zemala_Master_Transfer_Status_260414_053631.txt
+./offline_core/Zemala_Data/Notes_251109_170420.txt
+./offline_core/Zemala_Data/Notes_251109_200018.txt
+./offline_core/Zemala_Data/Notes_251109_200813.txt
+./offline_core/Zemala_Data/Notes_251109_210651.txt
+./offline_core/Zemala_Data/Notes_251109_210151.txt
+./offline_core/Zemala_Data/Notes_251110_191329.txt
+./offline_core/Zemala_Data/Notes_251111_112717.txt
+./offline_core/Zemala_Data/Notes_251111_140333.txt
+./offline_core/Zemala_Data/Notes_251129_102407.txt
+./offline_core/Zemala_Data/Notes_251201_192349.txt
+./offline_core/Zemala_Data/Notes_251201_202552.txt
+./offline_core/Zemala_Data/Notes_251202_130904.txt
+./offline_core/Zemala_Data/Notes_251211_121255.txt
+./offline_core/Zemala_Data/Notes_251208_141350.txt
+./offline_core/Zemala_Data/Notes_251219_005441.txt
+./offline_core/Zemala_Data/Notes_251219_005104.txt
+./offline_core/Zemala_Data/Notes_251219_011504.txt
+./offline_core/Zemala_Data/Notes_251222_103419.txt
+./offline_core/Zemala_Data/Notes_260105_190128.txt
+./offline_core/Zemala_Data/Notes_251226_101134.txt
+./offline_core/Zemala_Data/Notes_260113_091827.txt
+./offline_core/Zemala_Data/Notes_260121_225826.txt
+./offline_core/Zemala_Data/Notes_260213_143902.txt
+./offline_core/Zemala_Data/Notes_260217_175758.txt
+./offline_core/Zemala_Data/Notes_260220_044336.txt
+./offline_core/Zemala_Data/Notes_260220_075604.txt
+./offline_core/Zemala_Data/Notes_260224_034935.txt
+./offline_core/Zemala_Data/Notes_260224_052340.txt
+./offline_core/Zemala_Data/Notes_260320_093526.txt
+./offline_core/Zemala_Data/Notes_260320_121657.txt
+./offline_core/Zemala_Data/Notes_260324_145155.txt
+./offline_core/Zemala_Data/Notes_260402_150835.txt
+./offline_core/Zemala_Data/Notes_260412_132056 (1).txt
+./offline_core/Zemala_Data/Notes_260413_015412 (1).txt
+./offline_core/Zemala_Data/Notes_260413_154405 (1).txt
+./offline_core/Zemala_Data/Notes_260414_075854 (2).txt
+./offline_core/Zemala_Data/Notes_260414_093822 (1).txt
+./offline_core/Zemala_Data/Notes_260414_203428 (2).txt
+./offline_core/Zemala_Data/Notes_260415_123103 (1).txt
+./offline_core/Zemala_Data/Notes_260416_234632.txt
+./offline_core/Zemala_Data/SYSTEM‑INTEGRITY_260415_054952 (5).txt
+./offline_core/Zemala_Data/Status _260415_052141 (2).txt
+./offline_core/Zemala_Data/Spiralhelix_250903_114659.sdocx
+./offline_core/Zemala_Data/Test same _260413_181234 (1).txt
+./offline_core/Zemala_Data/Von Weltrettung 1107 spirituelle dimension_250720_111038.txt
+./offline_core/Zemala_Data/Von Weltrettung 1407_250714_164432.txt
+./offline_core/Zemala_Data/Von Weltrettung 13 07_250713_165623.txt
+./offline_core/Zemala_Data/Zweiter Kontakt Manuela Rossa _250819_134941.txt
+./offline_core/Zemala_Data/Notes_251109_205049.txt
+./offline_core/Zemala_Data/Notes_251110_085229.txt
+./offline_core/Zemala_Data/Notes_251109_204436.txt
+./offline_core/Zemala_Data/Notes_251120_120850.txt
+./offline_core/Zemala_Data/Notes_251123_163639.txt
+./offline_core/Zemala_Data/Notes_251123_150257.txt
+./offline_core/Zemala_Data/Notes_251123_150936.txt
+./offline_core/Zemala_Data/Notes_251201_190418.txt
+./offline_core/Zemala_Data/Notes_251201_194543.txt
+./offline_core/Zemala_Data/Notes_251201_190540.txt
+./offline_core/Zemala_Data/Notes_251201_204137.txt
+./offline_core/Zemala_Data/Notes_251202_115056.txt
+./offline_core/Zemala_Data/Notes_251202_123126.txt
+./offline_core/Zemala_Data/Notes_251202_122209.txt
+./offline_core/Zemala_Data/Notes_251210_140051.txt
+./offline_core/Zemala_Data/Notes_251219_011845 (1).txt
+./offline_core/Zemala_Data/Notes_251219_005319.txt
+./offline_core/Zemala_Data/Notes_251226_101154.txt
+./offline_core/Zemala_Data/Notes_251220_141906.txt
+./offline_core/Zemala_Data/Notes_251221_130436 (1).txt
+./offline_core/Zemala_Data/Notes_260109_105937.txt
+./offline_core/Zemala_Data/Notes_260115_203452.txt
+./offline_core/Zemala_Data/Notes_260217_005817.txt
+./offline_core/Zemala_Data/Notes_260220_024509.txt
+./offline_core/Zemala_Data/Notes_260220_043852.txt
+./offline_core/Zemala_Data/Notes_260220_075656.txt
+./offline_core/Zemala_Data/Notes_260224_040117.txt
+./offline_core/Zemala_Data/Notes_260223_132353.txt
+./offline_core/Zemala_Data/Notes_260305_101716.txt
+./offline_core/Zemala_Data/Notes_260323_122500.txt
+./offline_core/Zemala_Data/Notes_260324_170334.txt
+./offline_core/Zemala_Data/Notes_260404_195132.txt
+./offline_core/Zemala_Data/Notes_260411_163859.txt
+./offline_core/Zemala_Data/Notes_260413_015412.txt
+./offline_core/Zemala_Data/Notes_260415_123103 (2).txt
+./offline_core/Zemala_Data/Notes_260414_083336.txt
+./offline_core/Zemala_Data/Notes_260414_203428 (1).txt
+./offline_core/Zemala_Data/Notes_260415_125953.txt
+./offline_core/Zemala_Data/Pflegeeinsatz _251129_090356.txt
+./offline_core/Zemala_Data/Prepare_250730_003231.txt
+./offline_core/Zemala_Data/SYSTEM‑INTEGRITY_260415_054952 (2).txt
+./offline_core/Zemala_Data/Test same _260413_181234.txt
+./offline_core/Zemala_Data/Von Weltrettung 1507_250715_180514.txt
+./offline_core/Zemala_Data/️ Cluster-Master-Protokoll 445 Uhr_260409_043807.txt
+./offline_core/Zemala_Data/narrative fibel - Google Docs_251016_153344.txt
+./offline_core/Screenshot_20260226_214952_Permission usage.jpg
+./offline_core/Screenshot_20260226_233127_Permission controller.jpg
+./offline_core/Screenshot_20260226_232919_Settings.jpg
+./offline_core/Screenshot_20260226_215156_My Files.jpg
+./offline_core/Screenshot_20260226_232841_Settings.jpg
+./offline_core/Screenshot_20260226_232946_Settings.jpg
+./offline_core/Screenshot_20260226_232934_Settings.jpg
+./offline_core/Screenshot_20260226_233024_Settings.jpg
+./offline_core/Screenshot_20260227_192249_Google.jpg
+./offline_core/Screenshot_20260301_151211.jpg
+./offline_core/Screenshot_20260226_233014_Settings.jpg
+./offline_core/Screenshot_20260226_233101_Settings.jpg
+./offline_core/Screenshot_20260227_003339_Gallery.jpg
+./offline_core/Screenshot_20260227_003541_Gallery.jpg
+./offline_core/Screenshot_20260227_003614_Gallery.jpg
+./offline_core/Screenshot_20260227_003653_Gallery.jpg
+./offline_core/Screenshot_20260227_003711_Gallery.jpg
+./offline_core/Screenshot_20260227_003547_Gallery.jpg
+./offline_core/Screenshot_20260227_003517_Gallery.jpg
+./offline_core/Screenshot_20260227_003634_Gallery.jpg
+./offline_core/Screenshot_20260227_003809_Gallery.jpg
+./offline_core/Screenshot_20260227_192212_Chrome.jpg
+./offline_core/Screenshot_20260227_004027_Gallery.jpg
+./offline_core/Screenshot_20260227_193700_Chrome.jpg
+./offline_core/Screenshot_20260227_192628_Chrome.jpg
+./offline_core/Screenshot_20260227_193022_Chrome.jpg
+./offline_core/Screenshot_20260227_193106_Chrome.jpg
+./offline_core/Screenshot_20260227_211553_Android System.jpg
+./offline_core/Screenshot_20260301_150058.jpg
+./offline_core/Screenshot_20260227_195127_Google Cloud.jpg
+./offline_core/Screenshot_20260227_193211_Chrome.jpg
+./offline_core/Screenshot_20260227_201226_YT Studio.jpg
+./offline_core/Screenshot_20260227_211307_Chrome.jpg
+./offline_core/Screenshot_20260227_222410_Termux.jpg
+./offline_core/Screenshot_20260227_223005_Termux.jpg
+./offline_core/Test last Screenshot .txt
+./offline_core/Screenshot_20260227_215426_Termux.jpg
+./offline_core/Screenshot_20260227_224554_Settings.jpg
+./offline_core/Screenshot_20260227_222958_Termux.jpg
+./offline_core/Screenshot_20260227_223714_Termux.jpg
+./offline_core/Screenshot_20260227_223934_Termux.jpg
+./offline_core/Screenshot_20260227_224050_Gallery.jpg
+./offline_core/Screenshot_20260227_224527_Settings.jpg
+./offline_core/Screenshot_20260227_224511_Settings.jpg
+./offline_core/Screenshot_20260227_224250_Termux.jpg
+./offline_core/Screenshot_20260227_225949_Termux.jpg
+./offline_core/Screenshot_20260227_224726_Settings.jpg
+./offline_core/Screenshot_20260227_231318_Termux.jpg
+./offline_core/Screenshot_20260227_230205_Termux.jpg
+./offline_core/Screenshot_20260227_225251_Termux.jpg
+./offline_core/Screenshot_20260227_230211_Termux.jpg
+./offline_core/Screenshot_20260227_225421_Termux.jpg
+./offline_core/Screenshot_20260227_234759_Chrome.jpg
+./offline_core/Screenshot_20260228_004250_Chrome.jpg
+./offline_core/Screenshot_20260227_234918_Chrome.jpg
+./offline_core/Screenshot_20260227_232606_Termux.jpg
+./offline_core/Screenshot_20260227_230331_Termux.jpg
+./offline_core/Screenshot_20260227_235014_Chrome.jpg
+./offline_core/Screenshot_20260227_234932_Chrome.jpg
+./offline_core/Screenshot_20260228_004311_Chrome.jpg
+./offline_core/Screenshot_20260228_004959_Termux.jpg
+./offline_core/Screenshot_20260228_005424_Termux.jpg
+./offline_core/Screenshot_20260228_023649_Termux.jpg
+./offline_core/Screenshot_20260228_015445_Termux.jpg
+./offline_core/Screenshot_20260228_013156_Chrome.jpg
+./offline_core/Screenshot_20260228_015034_Chrome.jpg
+./offline_core/Screenshot_20260228_020023_Termux.jpg
+./offline_core/Screenshot_20260228_075524_Chrome.jpg
+./offline_core/Screenshot_20260228_024657_Termux.jpg
+./offline_core/Screenshot_20260228_090926_Chrome.jpg
+./offline_core/Screenshot_20260228_103618_Termux.jpg
+./offline_core/Screenshot_20260228_091951_microG Services.jpg
+./offline_core/Screenshot_20260228_133941_Settings.jpg
+./offline_core/Screenshot_20260228_110709_Settings.jpg
+./offline_core/Screenshot_20260228_112057_Termux.jpg
+./offline_core/Screenshot_20260228_134001_Settings.jpg
+./offline_core/Screenshot_20260228_104443_Termux.jpg
+./offline_core/Screenshot_20260228_233406_Termux.jpg
+./offline_core/Screenshot_20260228_134113_Settings.jpg
+./offline_core/Screenshot_20260301_115214_Google Play Store.jpg
+./offline_core/Screenshot_20260301_081900_Google.jpg
+./offline_core/Screenshot_20260228_233702_Termux.jpg
+./offline_core/Screenshot_20260301_123247_Mimo.jpg
+./offline_core/Screenshot_20260301_081922_Google.jpg
+./offline_core/Screenshot_20260301_121627_NOMone Desktop.jpg
+./offline_core/Screenshot_20260301_121224_Chrome.jpg
+./offline_core/Screenshot_20260301_191501_Chrome.jpg
+./offline_core/Screenshot_20260301_140531_Google.jpg
+./offline_core/Screenshot_20260301_123002_Mimo.jpg
+./offline_core/Screenshot_20260302_165359_My Files.jpg
+./offline_core/11_Spitze_Antenne
+./offline_core/11_Spitze_Antenne/main.dart
+./offline_core/11_Spitze_Antenne/pubspec.yaml
+./offline_core/11_Spitze_Antenne/reconstruct.sh
+./offline_core/applet_access_history.json
+./offline_core/Screenshot_20260302_063759_Chrome.jpg
+./offline_core/ZEMALA_MASTER_SYNC
+./offline_core/ZEMALA_MASTER_SYNC/exportedfile.pdf
+./offline_core/Screenshot_20260227_193405_Chrome.jpg
+./offline_core/Screenshot_20260227_193625_Chrome.jpg
+./offline_core/Screenshot_20260227_194734_Google Cloud.jpg
+./offline_core/Screenshot_20260227_211538_Termux.jpg
+./offline_core/Screenshot_20260227_211443_Chrome.jpg
+./offline_core/Screenshot_20260227_201355_YT Studio.jpg
+./offline_core/Screenshot_20260227_215112_Termux.jpg
+./offline_core/Screenshot_20260227_214503_Termux.jpg
+./offline_core/Screenshot_20260227_215335_Termux.jpg
+./offline_core/Screenshot_20260227_222002_Termux.jpg
+./offline_core/Screenshot_20260227_222332_Termux.jpg
+./offline_core/Screenshot_20260227_222709_Termux.jpg
+./offline_core/Screenshot_20260227_222337_Termux.jpg
+./offline_core/Screenshot_20260227_222554_Termux.jpg
+./offline_core/Screenshot_20260227_224907_Device care.jpg
+./offline_core/Screenshot_20260227_223318_Termux.jpg
+./offline_core/Screenshot_20260227_223630_Termux.jpg
+./offline_core/Screenshot_20260227_232222_Termux.jpg
+./offline_core/Screenshot_20260227_234735_Chrome.jpg
+./offline_core/Screenshot_20260227_231753_Termux.jpg
+./offline_core/Screenshot_20260227_234749_Chrome.jpg
+./offline_core/Screenshot_20260227_234807_Chrome.jpg
+./offline_core/Screenshot_20260228_012519_Termux.jpg
+./offline_core/Screenshot_20260227_234905_Chrome.jpg
+./offline_core/Screenshot_20260227_234946_Chrome.jpg
+./offline_core/Screenshot_20260227_235003_Chrome.jpg
+./offline_core/Screenshot_20260227_234939_Chrome.jpg
+./offline_core/Screenshot_20260228_000721_Termux.jpg
+./offline_core/Screenshot_20260228_001603_Termux.jpg
+./offline_core/Screenshot_20260228_004933_Termux.jpg
+./offline_core/Screenshot_20260301_150035.jpg
+./offline_core/Screenshot_20260228_001838_Termux.jpg
+./offline_core/Screenshot_20260228_005328_Termux.jpg
+./offline_core/Test last Screenshot .sdocx
+./offline_core/Screenshot_20260228_014800_Termux.jpg
+./offline_core/Screenshot_20260228_091934_microG Services.jpg
+./offline_core/Screenshot_20260228_074902_Chrome.jpg
+./offline_core/Screenshot_20260228_091236_Chrome.jpg
+./offline_core/Screenshot_20260228_160351_LM Playground.jpg
+./offline_core/Screenshot_20260228_092100_microG Services.jpg
+./offline_core/Screenshot_20260228_133952_Settings.jpg
+./offline_core/Screenshot_20260228_133935_Settings.jpg
+./offline_core/Screenshot_20260228_145905_CoverScreen.jpg
+./offline_core/Screenshot_20260228_233814_Termux.jpg
+./offline_core/Screenshot_20260228_233935_Termux.jpg
+./offline_core/Screenshot_20260301_081809_Google.jpg
+./offline_core/Screenshot_20260302_064213_Chrome.jpg
+./offline_core/Screenshot_20260301_093857_Copilot.jpg
+./offline_core/Screenshot_20260301_115758_NOMone Desktop.jpg
+./offline_core/Screenshot_20260302_061458_Google.jpg
+./offline_core/Screenshot_20260302_184300_YouTube.jpg
+./offline_core/Screenshot_20260303_184845_Chrome.jpg
+./offline_core/Screenshot_20260303_164346_Chrome.jpg
+./offline_core/Test last Screenshot .pdf
+./offline_core/zemala_video_plugin.py
+./sync_gallery.sh
+./zemala-srl-v0.1
+./zemala-srl-v0.1/README.md
+./zemala-srl-v0.1/core
+./zemala-srl-v0.1/core/marie_srl.py
+./zemala-srl-v0.1/evidence
+./zemala-srl-v0.1/evidence/SRL_IMPLEMENTATION_SUMMARY.txt
+./zemala-srl-v0.1/evidence/SRL_README.md
+./zemala-srl-v0.1/evidence/STRESS_TEST_EXECUTIVE_SUMMARY.txt
+./zemala-srl-v0.1/evidence/STRESS_TEST_RESULTS.md
+./zemala-srl-v0.1/evidence/srl_state.json
+./zemala-srl-v0.1/tests
+./zemala-srl-v0.1/tests/srl_stress_test.py
+./zemala-srl-v0.1/tests/srl_test_example.py
+./zemala-srl-v0.1/fix_srl_deploy.sh
+./zemala-srl-v0.1/docs
+./zemala-srl-v0.1/docs/vision
+./Zemala_System
+./Zemala_System/00_IFR_GATEKEEPER
+./Zemala_System/00_IFR_GATEKEEPER/processed
+./Zemala_System/01_ECHTE_LISTE
+./Zemala_System/01_ECHTE_LISTE/inventur.txt
+./Zemala_System/02_SYSTEM_CODEX
+./Zemala_System/03_MESH_TOPOLOGIE
+./Zemala_System/04_EVENT_LOG
+./Zemala_System/04_EVENT_LOG/events.jsonl
+./Zemala_System/LAST_ACTION.md
+./Zemala_System/local_watcher.sh
+./Zemala_System/00IFRGATEKEEPER
+./Zemala_System/00IFRGATEKEEPER/processed
+./Zemala_System/00IFRGATEKEEPER/token.lock
+./Zemala_System/04EVENTLOG
+./zemala-listener.js
+./node_modules
+./node_modules/accepts
+./node_modules/accepts/LICENSE
+./node_modules/accepts/index.js
+./node_modules/accepts/package.json
+./node_modules/accepts/HISTORY.md
+./node_modules/accepts/README.md
+./node_modules/content-disposition
+./node_modules/content-disposition/LICENSE
+./node_modules/content-disposition/index.js
+./node_modules/content-disposition/package.json
+./node_modules/content-disposition/README.md
+./node_modules/content-type
+./node_modules/content-type/LICENSE
+./node_modules/content-type/index.js
+./node_modules/content-type/package.json
+./node_modules/content-type/HISTORY.md
+./node_modules/content-type/README.md
+./node_modules/cookie-signature
+./node_modules/cookie-signature/LICENSE
+./node_modules/cookie-signature/index.js
+./node_modules/cookie-signature/package.json
+./node_modules/cookie-signature/History.md
+./node_modules/cookie-signature/Readme.md
+./node_modules/debug
+./node_modules/debug/LICENSE
+./node_modules/debug/src
+./node_modules/debug/package.json
+./node_modules/debug/README.md
+./node_modules/encodeurl
+./node_modules/encodeurl/LICENSE
+./node_modules/encodeurl/index.js
+./node_modules/encodeurl/package.json
+./node_modules/encodeurl/README.md
+./node_modules/cookie
+./node_modules/cookie/LICENSE
+./node_modules/cookie/index.js
+./node_modules/cookie/package.json
+./node_modules/cookie/README.md
+./node_modules/cookie/SECURITY.md
+./node_modules/finalhandler
+./node_modules/finalhandler/LICENSE
+./node_modules/finalhandler/index.js
+./node_modules/finalhandler/package.json
+./node_modules/finalhandler/HISTORY.md
+./node_modules/finalhandler/README.md
+./node_modules/fresh
+./node_modules/fresh/LICENSE
+./node_modules/fresh/index.js
+./node_modules/fresh/package.json
+./node_modules/fresh/HISTORY.md
+./node_modules/fresh/README.md
+./node_modules/http-errors
+./node_modules/http-errors/LICENSE
+./node_modules/http-errors/index.js
+./node_modules/http-errors/package.json
+./node_modules/http-errors/HISTORY.md
+./node_modules/http-errors/README.md
+./node_modules/merge-descriptors
+./node_modules/merge-descriptors/license
+./node_modules/merge-descriptors/index.js
+./node_modules/merge-descriptors/package.json
+./node_modules/merge-descriptors/readme.md
+./node_modules/merge-descriptors/index.d.ts
+./node_modules/mime-types
+./node_modules/mime-types/LICENSE
+./node_modules/mime-types/index.js
+./node_modules/mime-types/mimeScore.js
+./node_modules/mime-types/package.json
+./node_modules/mime-types/HISTORY.md
+./node_modules/mime-types/README.md
+./node_modules/depd
+./node_modules/depd/package.json
+./node_modules/depd/History.md
+./node_modules/depd/index.js
+./node_modules/depd/LICENSE
+./node_modules/depd/Readme.md
+./node_modules/depd/lib
+./node_modules/once
+./node_modules/once/package.json
+./node_modules/once/README.md
+./node_modules/once/LICENSE
+./node_modules/once/once.js
+./node_modules/parseurl
+./node_modules/parseurl/package.json
+./node_modules/parseurl/HISTORY.md
+./node_modules/parseurl/index.js
+./node_modules/parseurl/LICENSE
+./node_modules/parseurl/README.md
+./node_modules/proxy-addr
+./node_modules/proxy-addr/LICENSE
+./node_modules/proxy-addr/index.js
+./node_modules/proxy-addr/package.json
+./node_modules/proxy-addr/HISTORY.md
+./node_modules/proxy-addr/README.md
+./node_modules/on-finished
+./node_modules/on-finished/LICENSE
+./node_modules/on-finished/index.js
+./node_modules/on-finished/package.json
+./node_modules/on-finished/HISTORY.md
+./node_modules/on-finished/README.md
+./node_modules/router
+./node_modules/router/LICENSE
+./node_modules/router/index.js
+./node_modules/router/lib
+./node_modules/router/package.json
+./node_modules/router/HISTORY.md
+./node_modules/router/README.md
+./node_modules/qs
+./node_modules/qs/test
+./node_modules/qs/lib
+./node_modules/qs/dist
+./node_modules/qs/package.json
+./node_modules/qs/CHANGELOG.md
+./node_modules/qs/LICENSE.md
+./node_modules/qs/README.md
+./node_modules/qs/eslint.config.mjs
+./node_modules/serve-static
+./node_modules/serve-static/LICENSE
+./node_modules/serve-static/index.js
+./node_modules/serve-static/package.json
+./node_modules/serve-static/README.md
+./node_modules/statuses
+./node_modules/statuses/LICENSE
+./node_modules/statuses/index.js
+./node_modules/statuses/codes.json
+./node_modules/statuses/package.json
+./node_modules/statuses/HISTORY.md
+./node_modules/statuses/README.md
+./node_modules/vary
+./node_modules/vary/package.json
+./node_modules/vary/README.md
+./node_modules/vary/LICENSE
+./node_modules/vary/index.js
+./node_modules/vary/HISTORY.md
+./node_modules/negotiator
+./node_modules/negotiator/LICENSE
+./node_modules/negotiator/lib
+./node_modules/negotiator/index.js
+./node_modules/negotiator/package.json
+./node_modules/negotiator/HISTORY.md
+./node_modules/negotiator/README.md
+./node_modules/range-parser
+./node_modules/range-parser/package.json
+./node_modules/range-parser/HISTORY.md
+./node_modules/range-parser/index.js
+./node_modules/range-parser/LICENSE
+./node_modules/range-parser/README.md
+./node_modules/bytes
+./node_modules/bytes/LICENSE
+./node_modules/bytes/index.js
+./node_modules/bytes/package.json
+./node_modules/bytes/History.md
+./node_modules/bytes/Readme.md
+./node_modules/iconv-lite
+./node_modules/iconv-lite/LICENSE
+./node_modules/iconv-lite/lib
+./node_modules/iconv-lite/encodings
+./node_modules/iconv-lite/package.json
+./node_modules/iconv-lite/README.md
+./node_modules/iconv-lite/types
+./node_modules/raw-body
+./node_modules/raw-body/LICENSE
+./node_modules/raw-body/index.js
+./node_modules/raw-body/package.json
+./node_modules/raw-body/README.md
+./node_modules/raw-body/index.d.ts
+./node_modules/ms
+./node_modules/ms/index.js
+./node_modules/ms/package.json
+./node_modules/ms/license.md
+./node_modules/ms/readme.md
+./node_modules/inherits
+./node_modules/inherits/package.json
+./node_modules/inherits/inherits_browser.js
+./node_modules/inherits/inherits.js
+./node_modules/inherits/LICENSE
+./node_modules/inherits/README.md
+./node_modules/type-is
+./node_modules/type-is/LICENSE
+./node_modules/type-is/index.js
+./node_modules/type-is/package.json
+./node_modules/type-is/HISTORY.md
+./node_modules/type-is/README.md
+./node_modules/escape-html
+./node_modules/escape-html/package.json
+./node_modules/escape-html/LICENSE
+./node_modules/escape-html/index.js
+./node_modules/escape-html/Readme.md
+./node_modules/safer-buffer
+./node_modules/safer-buffer/package.json
+./node_modules/safer-buffer/dangerous.js
+./node_modules/safer-buffer/LICENSE
+./node_modules/safer-buffer/Porting-Buffer.md
+./node_modules/safer-buffer/Readme.md
+./node_modules/safer-buffer/safer.js
+./node_modules/safer-buffer/tests.js
+./node_modules/ee-first
+./node_modules/ee-first/package.json
+./node_modules/ee-first/README.md
+./node_modules/ee-first/LICENSE
+./node_modules/ee-first/index.js
+./node_modules/mime-db
+./node_modules/mime-db/LICENSE
+./node_modules/mime-db/index.js
+./node_modules/mime-db/db.json
+./node_modules/mime-db/package.json
+./node_modules/mime-db/HISTORY.md
+./node_modules/mime-db/README.md
+./node_modules/wrappy
+./node_modules/wrappy/package.json
+./node_modules/wrappy/README.md
+./node_modules/wrappy/LICENSE
+./node_modules/wrappy/wrappy.js
+./node_modules/ipaddr.js
+./node_modules/ipaddr.js/package.json
+./node_modules/ipaddr.js/ipaddr.min.js
+./node_modules/ipaddr.js/LICENSE
+./node_modules/ipaddr.js/README.md
+./node_modules/ipaddr.js/lib
+./node_modules/side-channel
+./node_modules/side-channel/LICENSE
+./node_modules/side-channel/index.js
+./node_modules/side-channel/test
+./node_modules/side-channel/package.json
+./node_modules/side-channel/tsconfig.json
+./node_modules/side-channel/CHANGELOG.md
+./node_modules/side-channel/README.md
+./node_modules/side-channel/index.d.ts
+./node_modules/unpipe
+./node_modules/unpipe/package.json
+./node_modules/unpipe/README.md
+./node_modules/unpipe/LICENSE
+./node_modules/unpipe/index.js
+./node_modules/unpipe/HISTORY.md
+./node_modules/path-to-regexp
+./node_modules/path-to-regexp/LICENSE
+./node_modules/path-to-regexp/dist
+./node_modules/path-to-regexp/package.json
+./node_modules/path-to-regexp/Readme.md
+./node_modules/setprototypeof
+./node_modules/setprototypeof/package.json
+./node_modules/setprototypeof/index.d.ts
+./node_modules/setprototypeof/index.js
+./node_modules/setprototypeof/LICENSE
+./node_modules/setprototypeof/README.md
+./node_modules/setprototypeof/test
+./node_modules/object-inspect
+./node_modules/object-inspect/LICENSE
+./node_modules/object-inspect/example
+./node_modules/object-inspect/test
+./node_modules/object-inspect/index.js
+./node_modules/object-inspect/test-core-js.js
+./node_modules/object-inspect/util.inspect.js
+./node_modules/object-inspect/package-support.json
+./node_modules/object-inspect/package.json
+./node_modules/object-inspect/readme.markdown
+./node_modules/object-inspect/CHANGELOG.md
+./node_modules/toidentifier
+./node_modules/toidentifier/LICENSE
+./node_modules/toidentifier/index.js
+./node_modules/toidentifier/package.json
+./node_modules/toidentifier/HISTORY.md
+./node_modules/toidentifier/README.md
+./node_modules/side-channel-list
+./node_modules/side-channel-list/LICENSE
+./node_modules/side-channel-list/index.js
+./node_modules/side-channel-list/test
+./node_modules/side-channel-list/package.json
+./node_modules/side-channel-list/tsconfig.json
+./node_modules/side-channel-list/CHANGELOG.md
+./node_modules/side-channel-list/README.md
+./node_modules/side-channel-list/index.d.ts
+./node_modules/side-channel-list/list.d.ts
+./node_modules/side-channel-map
+./node_modules/side-channel-map/LICENSE
+./node_modules/side-channel-map/index.js
+./node_modules/side-channel-map/test
+./node_modules/side-channel-map/package.json
+./node_modules/side-channel-map/tsconfig.json
+./node_modules/side-channel-map/CHANGELOG.md
+./node_modules/side-channel-map/README.md
+./node_modules/side-channel-map/index.d.ts
+./node_modules/side-channel-weakmap
+./node_modules/side-channel-weakmap/LICENSE
+./node_modules/side-channel-weakmap/index.js
+./node_modules/side-channel-weakmap/test
+./node_modules/side-channel-weakmap/package.json
+./node_modules/side-channel-weakmap/tsconfig.json
+./node_modules/side-channel-weakmap/CHANGELOG.md
+./node_modules/side-channel-weakmap/README.md
+./node_modules/side-channel-weakmap/index.d.ts
+./node_modules/call-bound
+./node_modules/call-bound/LICENSE
+./node_modules/call-bound/index.js
+./node_modules/call-bound/test
+./node_modules/call-bound/package.json
+./node_modules/call-bound/tsconfig.json
+./node_modules/call-bound/CHANGELOG.md
+./node_modules/call-bound/README.md
+./node_modules/call-bound/index.d.ts
+./node_modules/is-promise
+./node_modules/is-promise/LICENSE
+./node_modules/is-promise/index.js
+./node_modules/is-promise/package.json
+./node_modules/is-promise/readme.md
+./node_modules/is-promise/index.mjs
+./node_modules/is-promise/index.d.ts
+./node_modules/es-errors
+./node_modules/es-errors/LICENSE
+./node_modules/es-errors/eval.js
+./node_modules/es-errors/index.js
+./node_modules/es-errors/test
+./node_modules/es-errors/range.js
+./node_modules/es-errors/ref.js
+./node_modules/es-errors/syntax.js
+./node_modules/es-errors/type.js
+./node_modules/es-errors/uri.js
+./node_modules/es-errors/package.json
+./node_modules/es-errors/tsconfig.json
+./node_modules/es-errors/CHANGELOG.md
+./node_modules/es-errors/README.md
+./node_modules/es-errors/eval.d.ts
+./node_modules/es-errors/index.d.ts
+./node_modules/es-errors/range.d.ts
+./node_modules/es-errors/ref.d.ts
+./node_modules/es-errors/syntax.d.ts
+./node_modules/es-errors/type.d.ts
+./node_modules/es-errors/uri.d.ts
+./node_modules/etag
+./node_modules/etag/package.json
+./node_modules/etag/README.md
+./node_modules/etag/LICENSE
+./node_modules/etag/index.js
+./node_modules/etag/HISTORY.md
+./node_modules/es-define-property
+./node_modules/es-define-property/LICENSE
+./node_modules/es-define-property/index.js
+./node_modules/es-define-property/test
+./node_modules/es-define-property/package.json
+./node_modules/es-define-property/tsconfig.json
+./node_modules/es-define-property/CHANGELOG.md
+./node_modules/es-define-property/README.md
+./node_modules/es-define-property/index.d.ts
+./node_modules/es-object-atoms
+./node_modules/es-object-atoms/LICENSE
+./node_modules/es-object-atoms/index.js
+./node_modules/es-object-atoms/test
+./node_modules/es-object-atoms/isObject.js
+./node_modules/es-object-atoms/RequireObjectCoercible.js
+./node_modules/es-object-atoms/ToObject.js
+./node_modules/es-object-atoms/package.json
+./node_modules/es-object-atoms/tsconfig.json
+./node_modules/es-object-atoms/CHANGELOG.md
+./node_modules/es-object-atoms/README.md
+./node_modules/es-object-atoms/index.d.ts
+./node_modules/es-object-atoms/isObject.d.ts
+./node_modules/es-object-atoms/RequireObjectCoercible.d.ts
+./node_modules/es-object-atoms/ToObject.d.ts
+./node_modules/get-proto
+./node_modules/get-proto/LICENSE
+./node_modules/get-proto/index.js
+./node_modules/get-proto/test
+./node_modules/get-proto/Object.getPrototypeOf.js
+./node_modules/get-proto/Reflect.getPrototypeOf.js
+./node_modules/get-proto/package.json
+./node_modules/get-proto/tsconfig.json
+./node_modules/get-proto/CHANGELOG.md
+./node_modules/get-proto/README.md
+./node_modules/get-proto/index.d.ts
+./node_modules/get-proto/Object.getPrototypeOf.d.ts
+./node_modules/get-proto/Reflect.getPrototypeOf.d.ts
+./node_modules/call-bind-apply-helpers
+./node_modules/call-bind-apply-helpers/LICENSE
+./node_modules/call-bind-apply-helpers/actualApply.js
+./node_modules/call-bind-apply-helpers/applyBind.js
+./node_modules/call-bind-apply-helpers/functionApply.js
+./node_modules/call-bind-apply-helpers/functionCall.js
+./node_modules/call-bind-apply-helpers/index.js
+./node_modules/call-bind-apply-helpers/test
+./node_modules/call-bind-apply-helpers/reflectApply.js
+./node_modules/call-bind-apply-helpers/package.json
+./node_modules/call-bind-apply-helpers/tsconfig.json
+./node_modules/call-bind-apply-helpers/CHANGELOG.md
+./node_modules/call-bind-apply-helpers/README.md
+./node_modules/call-bind-apply-helpers/actualApply.d.ts
+./node_modules/call-bind-apply-helpers/applyBind.d.ts
+./node_modules/call-bind-apply-helpers/functionApply.d.ts
+./node_modules/call-bind-apply-helpers/functionCall.d.ts
+./node_modules/call-bind-apply-helpers/index.d.ts
+./node_modules/call-bind-apply-helpers/reflectApply.d.ts
+./node_modules/hasown
+./node_modules/hasown/LICENSE
+./node_modules/hasown/index.js
+./node_modules/hasown/package.json
+./node_modules/hasown/tsconfig.json
+./node_modules/hasown/CHANGELOG.md
+./node_modules/hasown/README.md
+./node_modules/hasown/eslint.config.mjs
+./node_modules/hasown/index.d.ts
+./node_modules/math-intrinsics
+./node_modules/math-intrinsics/LICENSE
+./node_modules/math-intrinsics/abs.js
+./node_modules/math-intrinsics/floor.js
+./node_modules/math-intrinsics/test
+./node_modules/math-intrinsics/isFinite.js
+./node_modules/math-intrinsics/isInteger.js
+./node_modules/math-intrinsics/isNaN.js
+./node_modules/math-intrinsics/isNegativeZero.js
+./node_modules/math-intrinsics/max.js
+./node_modules/math-intrinsics/constants
+./node_modules/math-intrinsics/min.js
+./node_modules/math-intrinsics/mod.js
+./node_modules/math-intrinsics/pow.js
+./node_modules/math-intrinsics/round.js
+./node_modules/math-intrinsics/sign.js
+./node_modules/math-intrinsics/package.json
+./node_modules/math-intrinsics/tsconfig.json
+./node_modules/math-intrinsics/CHANGELOG.md
+./node_modules/math-intrinsics/README.md
+./node_modules/math-intrinsics/abs.d.ts
+./node_modules/math-intrinsics/floor.d.ts
+./node_modules/math-intrinsics/isFinite.d.ts
+./node_modules/math-intrinsics/isInteger.d.ts
+./node_modules/math-intrinsics/isNaN.d.ts
+./node_modules/math-intrinsics/isNegativeZero.d.ts
+./node_modules/math-intrinsics/max.d.ts
+./node_modules/math-intrinsics/min.d.ts
+./node_modules/math-intrinsics/mod.d.ts
+./node_modules/math-intrinsics/pow.d.ts
+./node_modules/math-intrinsics/round.d.ts
+./node_modules/math-intrinsics/sign.d.ts
+./node_modules/function-bind
+./node_modules/function-bind/test
+./node_modules/function-bind/LICENSE
+./node_modules/function-bind/implementation.js
+./node_modules/function-bind/index.js
+./node_modules/function-bind/package.json
+./node_modules/function-bind/CHANGELOG.md
+./node_modules/function-bind/README.md
+./node_modules/dunder-proto
+./node_modules/dunder-proto/LICENSE
+./node_modules/dunder-proto/get.js
+./node_modules/dunder-proto/test
+./node_modules/dunder-proto/set.js
+./node_modules/dunder-proto/package.json
+./node_modules/dunder-proto/tsconfig.json
+./node_modules/dunder-proto/CHANGELOG.md
+./node_modules/dunder-proto/README.md
+./node_modules/dunder-proto/get.d.ts
+./node_modules/dunder-proto/set.d.ts
+./node_modules/express
+./node_modules/express/LICENSE
+./node_modules/express/lib
+./node_modules/express/index.js
+./node_modules/express/package.json
+./node_modules/express/Readme.md
+./node_modules/gopd
+./node_modules/gopd/LICENSE
+./node_modules/gopd/gOPD.js
+./node_modules/gopd/index.js
+./node_modules/gopd/test
+./node_modules/gopd/package.json
+./node_modules/gopd/tsconfig.json
+./node_modules/gopd/CHANGELOG.md
+./node_modules/gopd/README.md
+./node_modules/gopd/gOPD.d.ts
+./node_modules/gopd/index.d.ts
+./node_modules/media-typer
+./node_modules/media-typer/package.json
+./node_modules/media-typer/HISTORY.md
+./node_modules/media-typer/index.js
+./node_modules/media-typer/LICENSE
+./node_modules/media-typer/README.md
+./node_modules/forwarded
+./node_modules/forwarded/LICENSE
+./node_modules/forwarded/index.js
+./node_modules/forwarded/package.json
+./node_modules/forwarded/HISTORY.md
+./node_modules/forwarded/README.md
+./node_modules/get-intrinsic
+./node_modules/get-intrinsic/LICENSE
+./node_modules/get-intrinsic/test
+./node_modules/get-intrinsic/index.js
+./node_modules/get-intrinsic/package.json
+./node_modules/get-intrinsic/CHANGELOG.md
+./node_modules/get-intrinsic/README.md
+./node_modules/has-symbols
+./node_modules/has-symbols/LICENSE
+./node_modules/has-symbols/test
+./node_modules/has-symbols/index.js
+./node_modules/has-symbols/shams.js
+./node_modules/has-symbols/package.json
+./node_modules/has-symbols/tsconfig.json
+./node_modules/has-symbols/CHANGELOG.md
+./node_modules/has-symbols/README.md
+./node_modules/has-symbols/index.d.ts
+./node_modules/has-symbols/shams.d.ts
+./node_modules/body-parser
+./node_modules/body-parser/LICENSE
+./node_modules/body-parser/index.js
+./node_modules/body-parser/lib
+./node_modules/body-parser/package.json
+./node_modules/body-parser/README.md
+./node_modules/send
+./node_modules/send/LICENSE
+./node_modules/send/index.js
+./node_modules/send/package.json
+./node_modules/send/README.md
+./package.json
+./package-lock.json
+./candidates.txt
+./llama.cpp
+./llama.cpp/AGENTS.md
+./llama.cpp/AUTHORS
+./llama.cpp/CLAUDE.md
+./llama.cpp/CMakeLists.txt
+./llama.cpp/CMakePresets.json
+./llama.cpp/CODEOWNERS
+./llama.cpp/CONTRIBUTING.md
+./llama.cpp/LICENSE
+./llama.cpp/Makefile
+./llama.cpp/README.md
+./llama.cpp/SECURITY.md
+./llama.cpp/benches
+./llama.cpp/benches/dgx-spark
+./llama.cpp/benches/mac-m2-ultra
+./llama.cpp/benches/nemotron
+./llama.cpp/build-xcframework.sh
+./llama.cpp/ci
+./llama.cpp/ci/README-MUSA.md
+./llama.cpp/ci/README.md
+./llama.cpp/ci/run.sh
+./llama.cpp/cmake
+./llama.cpp/cmake/arm64-apple-clang.cmake
+./llama.cpp/cmake/arm64-linux-clang.cmake
+./llama.cpp/cmake/arm64-windows-llvm.cmake
+./llama.cpp/cmake/build-info.cmake
+./llama.cpp/cmake/common.cmake
+./llama.cpp/cmake/download-models.cmake
+./llama.cpp/cmake/git-vars.cmake
+./llama.cpp/cmake/license.cmake
+./llama.cpp/cmake/llama-config.cmake.in
+./llama.cpp/cmake/llama.pc.in
+./llama.cpp/cmake/riscv64-spacemit-linux-gnu-gcc.cmake
+./llama.cpp/cmake/x64-windows-llvm.cmake
+./llama.cpp/common
+./llama.cpp/common/CMakeLists.txt
+./llama.cpp/common/arg.cpp
+./llama.cpp/common/arg.h
+./llama.cpp/common/base64.hpp
+./llama.cpp/common/build-info.cpp.in
+./llama.cpp/common/build-info.h
+./llama.cpp/common/chat-auto-parser-generator.cpp
+./llama.cpp/common/chat-auto-parser-helpers.cpp
+./llama.cpp/common/chat-auto-parser-helpers.h
+./llama.cpp/common/chat-auto-parser.h
+./llama.cpp/common/chat-diff-analyzer.cpp
+./llama.cpp/common/chat-peg-parser.cpp
+./llama.cpp/common/chat-peg-parser.h
+./llama.cpp/common/chat.cpp
+./llama.cpp/common/chat.h
+./llama.cpp/common/common.cpp
+./llama.cpp/common/common.h
+./llama.cpp/common/console.cpp
+./llama.cpp/common/console.h
+./llama.cpp/common/debug.cpp
+./llama.cpp/common/debug.h
+./llama.cpp/common/download.cpp
+./llama.cpp/common/download.h
+./llama.cpp/common/fit.cpp
+./llama.cpp/common/fit.h
+./llama.cpp/common/hf-cache.cpp
+./llama.cpp/common/hf-cache.h
+./llama.cpp/common/http.h
+./llama.cpp/common/jinja
+./llama.cpp/common/json-partial.cpp
+./llama.cpp/common/json-partial.h
+./llama.cpp/common/json-schema-to-grammar.cpp
+./llama.cpp/common/json-schema-to-grammar.h
+./llama.cpp/common/llguidance.cpp
+./llama.cpp/common/log.cpp
+./llama.cpp/common/log.h
+./llama.cpp/common/ngram-cache.cpp
+./llama.cpp/common/ngram-cache.h
+./llama.cpp/common/ngram-map.cpp
+./llama.cpp/common/ngram-map.h
+./llama.cpp/common/ngram-mod.cpp
+./llama.cpp/common/ngram-mod.h
+./llama.cpp/common/peg-parser.cpp
+./llama.cpp/common/peg-parser.h
+./llama.cpp/common/preset.cpp
+./llama.cpp/common/preset.h
+./llama.cpp/common/reasoning-budget.cpp
+./llama.cpp/common/reasoning-budget.h
+./llama.cpp/common/regex-partial.cpp
+./llama.cpp/common/regex-partial.h
+./llama.cpp/common/sampling.cpp
+./llama.cpp/common/sampling.h
+./llama.cpp/common/speculative.cpp
+./llama.cpp/common/speculative.h
+./llama.cpp/common/unicode.cpp
+./llama.cpp/common/unicode.h
+./llama.cpp/convert_hf_to_gguf.py
+./llama.cpp/convert_hf_to_gguf_update.py
+./llama.cpp/convert_llama_ggml_to_gguf.py
+./llama.cpp/convert_lora_to_gguf.py
+./llama.cpp/docs
+./llama.cpp/docs/android.md
+./llama.cpp/docs/android
+./llama.cpp/docs/autoparser.md
+./llama.cpp/docs/backend
+./llama.cpp/docs/build-riscv64-spacemit.md
+./llama.cpp/docs/build-s390x.md
+./llama.cpp/docs/build.md
+./llama.cpp/docs/development
+./llama.cpp/docs/docker.md
+./llama.cpp/docs/function-calling.md
+./llama.cpp/docs/install.md
+./llama.cpp/docs/llguidance.md
+./llama.cpp/docs/multi-gpu.md
+./llama.cpp/docs/multimodal.md
+./llama.cpp/docs/multimodal
+./llama.cpp/docs/ops.md
+./llama.cpp/docs/ops
+./llama.cpp/docs/preset.md
+./llama.cpp/docs/speculative.md
+./llama.cpp/examples
+./llama.cpp/examples/CMakeLists.txt
+./llama.cpp/examples/batched.swift
+./llama.cpp/examples/batched
+./llama.cpp/examples/convert-llama2c-to-ggml
+./llama.cpp/examples/convert_legacy_llama.py
+./llama.cpp/examples/debug
+./llama.cpp/examples/deprecation-warning
+./llama.cpp/examples/diffusion
+./llama.cpp/examples/embedding
+./llama.cpp/examples/eval-callback
+./llama.cpp/examples/gen-docs
+./llama.cpp/examples/gguf-hash
+./llama.cpp/examples/gguf
+./llama.cpp/examples/idle
+./llama.cpp/examples/json_schema_pydantic_example.py
+./llama.cpp/examples/json_schema_to_grammar.py
+./llama.cpp/examples/llama-eval
+./llama.cpp/examples/llama.android
+./llama.cpp/examples/llama.swiftui
+./llama.cpp/examples/llama.vim
+./llama.cpp/examples/lookahead
+./llama.cpp/examples/lookup
+./llama.cpp/examples/model-conversion
+./llama.cpp/examples/parallel
+./llama.cpp/examples/passkey
+./llama.cpp/examples/pydantic_models_to_grammar.py
+./llama.cpp/examples/pydantic_models_to_grammar_examples.py
+./llama.cpp/examples/reason-act.sh
+./llama.cpp/examples/regex_to_grammar.py
+./llama.cpp/examples/retrieval
+./llama.cpp/examples/save-load-state
+./llama.cpp/examples/server-llama2-13B.sh
+./llama.cpp/examples/server_embd.py
+./llama.cpp/examples/simple-chat
+./llama.cpp/examples/simple-cmake-pkg
+./llama.cpp/examples/simple
+./llama.cpp/examples/speculative-simple
+./llama.cpp/examples/speculative
+./llama.cpp/examples/sycl
+./llama.cpp/examples/training
+./llama.cpp/examples/ts-type-to-grammar.sh
+./llama.cpp/flake.nix
+./llama.cpp/ggml
+./llama.cpp/ggml/CMakeLists.txt
+./llama.cpp/ggml/cmake
+./llama.cpp/ggml/include
+./llama.cpp/ggml/src
+./llama.cpp/gguf-py
+./llama.cpp/gguf-py/LICENSE
+./llama.cpp/gguf-py/README.md
+./llama.cpp/gguf-py/examples
+./llama.cpp/gguf-py/gguf
+./llama.cpp/gguf-py/pyproject.toml
+./llama.cpp/gguf-py/tests
+./llama.cpp/grammars
+./llama.cpp/grammars/README.md
+./llama.cpp/grammars/arithmetic.gbnf
+./llama.cpp/grammars/c.gbnf
+./llama.cpp/grammars/chess.gbnf
+./llama.cpp/grammars/english.gbnf
+./llama.cpp/grammars/japanese.gbnf
+./llama.cpp/grammars/json.gbnf
+./llama.cpp/grammars/json_arr.gbnf
+./llama.cpp/grammars/list.gbnf
+./llama.cpp/include
+./llama.cpp/include/llama-cpp.h
+./llama.cpp/include/llama.h
+./llama.cpp/licenses
+./llama.cpp/licenses/LICENSE-jsonhpp
+./llama.cpp/media
+./llama.cpp/media/llama0-banner.png
+./llama.cpp/media/llama0-logo.png
+./llama.cpp/media/llama1-banner.png
+./llama.cpp/media/llama1-icon-transparent.png
+./llama.cpp/media/llama1-icon-transparent.svg
+./llama.cpp/media/llama1-icon.png
+./llama.cpp/media/llama1-icon.svg
+./llama.cpp/media/llama1-logo.png
+./llama.cpp/media/llama1-logo.svg
+./llama.cpp/media/matmul.png
+./llama.cpp/media/matmul.svg
+./llama.cpp/models
+./llama.cpp/models/ggml-vocab-aquila.gguf
+./llama.cpp/models/ggml-vocab-baichuan.gguf
+./llama.cpp/models/ggml-vocab-bert-bge.gguf
+./llama.cpp/models/ggml-vocab-bert-bge.gguf.inp
+./llama.cpp/models/ggml-vocab-bert-bge.gguf.out
+./llama.cpp/models/ggml-vocab-command-r.gguf
+./llama.cpp/models/ggml-vocab-command-r.gguf.inp
+./llama.cpp/models/ggml-vocab-command-r.gguf.out
+./llama.cpp/models/ggml-vocab-deepseek-coder.gguf
+./llama.cpp/models/ggml-vocab-deepseek-coder.gguf.inp
+./llama.cpp/models/ggml-vocab-deepseek-coder.gguf.out
+./llama.cpp/models/ggml-vocab-deepseek-llm.gguf
+./llama.cpp/models/ggml-vocab-deepseek-llm.gguf.inp
+./llama.cpp/models/ggml-vocab-deepseek-llm.gguf.out
+./llama.cpp/models/ggml-vocab-falcon.gguf
+./llama.cpp/models/ggml-vocab-falcon.gguf.inp
+./llama.cpp/models/ggml-vocab-falcon.gguf.out
+./llama.cpp/models/ggml-vocab-gemma-4.gguf
+./llama.cpp/models/ggml-vocab-gemma-4.gguf.inp
+./llama.cpp/models/ggml-vocab-gemma-4.gguf.out
+./llama.cpp/models/ggml-vocab-gpt-2.gguf
+./llama.cpp/models/ggml-vocab-gpt-2.gguf.inp
+./llama.cpp/models/ggml-vocab-gpt-2.gguf.out
+./llama.cpp/models/ggml-vocab-gpt-neox.gguf
+./llama.cpp/models/ggml-vocab-llama-bpe.gguf
+./llama.cpp/models/ggml-vocab-llama-bpe.gguf.inp
+./llama.cpp/models/ggml-vocab-llama-bpe.gguf.out
+./llama.cpp/models/ggml-vocab-llama-spm.gguf
+./llama.cpp/models/ggml-vocab-llama-spm.gguf.inp
+./llama.cpp/models/ggml-vocab-llama-spm.gguf.out
+./llama.cpp/models/ggml-vocab-mpt.gguf
+./llama.cpp/models/ggml-vocab-mpt.gguf.inp
+./llama.cpp/models/ggml-vocab-mpt.gguf.out
+./llama.cpp/models/ggml-vocab-nomic-bert-moe.gguf
+./llama.cpp/models/ggml-vocab-phi-3.gguf
+./llama.cpp/models/ggml-vocab-phi-3.gguf.inp
+./llama.cpp/models/ggml-vocab-phi-3.gguf.out
+./llama.cpp/models/ggml-vocab-qwen2.gguf
+./llama.cpp/models/ggml-vocab-qwen2.gguf.inp
+./llama.cpp/models/ggml-vocab-qwen2.gguf.out
+./llama.cpp/models/ggml-vocab-refact.gguf
+./llama.cpp/models/ggml-vocab-refact.gguf.inp
+./llama.cpp/models/ggml-vocab-refact.gguf.out
+./llama.cpp/models/ggml-vocab-starcoder.gguf
+./llama.cpp/models/ggml-vocab-starcoder.gguf.inp
+./llama.cpp/models/ggml-vocab-starcoder.gguf.out
+./llama.cpp/models/templates
+./llama.cpp/mypy.ini
+./llama.cpp/pocs
+./llama.cpp/pocs/CMakeLists.txt
+./llama.cpp/pocs/vdot
+./llama.cpp/pyproject.toml
+./llama.cpp/pyrightconfig.json
+./llama.cpp/requirements.txt
+./llama.cpp/requirements
+./llama.cpp/requirements/requirements-all.txt
+./llama.cpp/requirements/requirements-compare-llama-bench.txt
+./llama.cpp/requirements/requirements-convert_hf_to_gguf.txt
+./llama.cpp/requirements/requirements-convert_hf_to_gguf_update.txt
+./llama.cpp/requirements/requirements-convert_legacy_llama.txt
+./llama.cpp/requirements/requirements-convert_llama_ggml_to_gguf.txt
+./llama.cpp/requirements/requirements-convert_lora_to_gguf.txt
+./llama.cpp/requirements/requirements-gguf_editor_gui.txt
+./llama.cpp/requirements/requirements-pydantic.txt
+./llama.cpp/requirements/requirements-server-bench.txt
+./llama.cpp/requirements/requirements-test-tokenizer-random.txt
+./llama.cpp/requirements/requirements-tool_bench.txt
+./llama.cpp/scripts
+./llama.cpp/scripts/apple
+./llama.cpp/scripts/bench-models.sh
+./llama.cpp/scripts/build-info.sh
+./llama.cpp/scripts/check-requirements.sh
+./llama.cpp/scripts/compare-commits.sh
+./llama.cpp/scripts/compare-llama-bench.py
+./llama.cpp/scripts/compare-logprobs.py
+./llama.cpp/scripts/create_ops_docs.py
+./llama.cpp/scripts/debug-test.sh
+./llama.cpp/scripts/fetch_server_test_models.py
+./llama.cpp/scripts/gen-authors.sh
+./llama.cpp/scripts/gen-unicode-data.py
+./llama.cpp/scripts/get-flags.mk
+./llama.cpp/scripts/get-hellaswag.sh
+./llama.cpp/scripts/get-pg.sh
+./llama.cpp/scripts/get-wikitext-2.sh
+./llama.cpp/scripts/get-winogrande.sh
+./llama.cpp/scripts/get_chat_template.py
+./llama.cpp/scripts/git-bisect-run.sh
+./llama.cpp/scripts/git-bisect.sh
+./llama.cpp/scripts/hf.sh
+./llama.cpp/scripts/hip
+./llama.cpp/scripts/install-oneapi.bat
+./llama.cpp/scripts/jinja
+./llama.cpp/scripts/pr2wt.sh
+./llama.cpp/scripts/serve-static.js
+./llama.cpp/scripts/server-bench.py
+./llama.cpp/scripts/server-test-function-call.py
+./llama.cpp/scripts/server-test-model.py
+./llama.cpp/scripts/server-test-parallel-tc.py
+./llama.cpp/scripts/server-test-structured.py
+./llama.cpp/scripts/snapdragon
+./llama.cpp/scripts/sync-ggml-am.sh
+./llama.cpp/scripts/sync-ggml.last
+./llama.cpp/scripts/sync-ggml.sh
+./llama.cpp/scripts/sync_vendor.py
+./llama.cpp/scripts/tool_bench.py
+./llama.cpp/scripts/tool_bench.sh
+./llama.cpp/scripts/verify-checksum-models.py
+./llama.cpp/scripts/wc2wt.sh
+./llama.cpp/scripts/xxd.cmake
+./llama.cpp/src
+./llama.cpp/src/CMakeLists.txt
+./llama.cpp/src/llama-adapter.cpp
+./llama.cpp/src/llama-adapter.h
+./llama.cpp/src/llama-arch.cpp
+./llama.cpp/src/llama-arch.h
+./llama.cpp/src/llama-batch.cpp
+./llama.cpp/src/llama-batch.h
+./llama.cpp/src/llama-chat.cpp
+./llama.cpp/src/llama-chat.h
+./llama.cpp/src/llama-context.cpp
+./llama.cpp/src/llama-context.h
+./llama.cpp/src/llama-cparams.cpp
+./llama.cpp/src/llama-cparams.h
+./llama.cpp/src/llama-ext.h
+./llama.cpp/src/llama-grammar.cpp
+./llama.cpp/src/llama-grammar.h
+./llama.cpp/src/llama-graph.cpp
+./llama.cpp/src/llama-graph.h
+./llama.cpp/src/llama-hparams.cpp
+./llama.cpp/src/llama-hparams.h
+./llama.cpp/src/llama-impl.cpp
+./llama.cpp/src/llama-impl.h
+./llama.cpp/src/llama-io.cpp
+./llama.cpp/src/llama-io.h
+./llama.cpp/src/llama-kv-cache-iswa.cpp
+./llama.cpp/src/llama-kv-cache-iswa.h
+./llama.cpp/src/llama-kv-cache.cpp
+./llama.cpp/src/llama-kv-cache.h
+./llama.cpp/src/llama-kv-cells.h
+./llama.cpp/src/llama-memory-hybrid-iswa.cpp
+./llama.cpp/src/llama-memory-hybrid-iswa.h
+./llama.cpp/src/llama-memory-hybrid.cpp
+./llama.cpp/src/llama-memory-hybrid.h
+./llama.cpp/src/llama-memory-recurrent.cpp
+./llama.cpp/src/llama-memory-recurrent.h
+./llama.cpp/src/llama-memory.cpp
+./llama.cpp/src/llama-memory.h
+./llama.cpp/src/llama-mmap.cpp
+./llama.cpp/src/llama-mmap.h
+./llama.cpp/src/llama-model-loader.cpp
+./llama.cpp/src/llama-model-loader.h
+./llama.cpp/src/llama-model-saver.cpp
+./llama.cpp/src/llama-model-saver.h
+./llama.cpp/src/llama-model.cpp
+./llama.cpp/src/llama-model.h
+./llama.cpp/src/llama-quant.cpp
+./llama.cpp/src/llama-quant.h
+./llama.cpp/src/llama-sampler.cpp
+./llama.cpp/src/llama-sampler.h
+./llama.cpp/src/llama-vocab.cpp
+./llama.cpp/src/llama-vocab.h
+./llama.cpp/src/llama.cpp
+./llama.cpp/src/models
+./llama.cpp/src/unicode-data.cpp
+./llama.cpp/src/unicode-data.h
+./llama.cpp/src/unicode.cpp
+./llama.cpp/src/unicode.h
+./llama.cpp/tests
+./llama.cpp/tests/CMakeLists.txt
+./llama.cpp/tests/export-graph-ops.cpp
+./llama.cpp/tests/get-model.cpp
+./llama.cpp/tests/get-model.h
+./llama.cpp/tests/gguf-model-data.cpp
+./llama.cpp/tests/gguf-model-data.h
+./llama.cpp/tests/peg-parser
+./llama.cpp/tests/snapshots
+./llama.cpp/tests/test-alloc.cpp
+./llama.cpp/tests/test-arg-parser.cpp
+./llama.cpp/tests/test-autorelease.cpp
+./llama.cpp/tests/test-backend-ops.cpp
+./llama.cpp/tests/test-backend-sampler.cpp
+./llama.cpp/tests/test-barrier.cpp
+./llama.cpp/tests/test-c.c
+./llama.cpp/tests/test-chat-auto-parser.cpp
+./llama.cpp/tests/test-chat-peg-parser.cpp
+./llama.cpp/tests/test-chat-template.cpp
+./llama.cpp/tests/test-chat.cpp
+./llama.cpp/tests/test-double-float.cpp
+./llama.cpp/tests/test-gbnf-validator.cpp
+./llama.cpp/tests/test-gguf-model-data.cpp
+./llama.cpp/tests/test-gguf.cpp
+./llama.cpp/tests/test-grammar-integration.cpp
+./llama.cpp/tests/test-grammar-llguidance.cpp
+./llama.cpp/tests/test-grammar-parser.cpp
+./llama.cpp/tests/test-jinja.cpp
+./llama.cpp/tests/test-json-partial.cpp
+./llama.cpp/tests/test-json-schema-to-grammar.cpp
+./llama.cpp/tests/test-llama-archs.cpp
+./llama.cpp/tests/test-llama-grammar.cpp
+./llama.cpp/tests/test-log.cpp
+./llama.cpp/tests/test-lora-conversion-inference.sh
+./llama.cpp/tests/test-model-load-cancel.cpp
+./llama.cpp/tests/test-mtmd-c-api.c
+./llama.cpp/tests/test-opt.cpp
+./llama.cpp/tests/test-peg-parser.cpp
+./llama.cpp/tests/test-quant-type-selection.cpp
+./llama.cpp/tests/test-quantize-fns.cpp
+./llama.cpp/tests/test-quantize-perf.cpp
+./llama.cpp/tests/test-quantize-stats.cpp
+./llama.cpp/tests/test-reasoning-budget.cpp
+./llama.cpp/tests/test-regex-partial.cpp
+./llama.cpp/tests/test-rope.cpp
+./llama.cpp/tests/test-sampling.cpp
+./llama.cpp/tests/test-state-restore-fragmented.cpp
+./llama.cpp/tests/test-thread-safety.cpp
+./llama.cpp/tests/test-tokenizer-0.cpp
+./llama.cpp/tests/test-tokenizer-0.py
+./llama.cpp/tests/test-tokenizer-0.sh
+./llama.cpp/tests/test-tokenizer-1-bpe.cpp
+./llama.cpp/tests/test-tokenizer-1-spm.cpp
+./llama.cpp/tests/test-tokenizer-random.py
+./llama.cpp/tests/test-tokenizers-repo.sh
+./llama.cpp/tests/testing.h
+./llama.cpp/tools
+./llama.cpp/tools/CMakeLists.txt
+./llama.cpp/tools/batched-bench
+./llama.cpp/tools/cli
+./llama.cpp/tools/completion
+./llama.cpp/tools/cvector-generator
+./llama.cpp/tools/export-lora
+./llama.cpp/tools/fit-params
+./llama.cpp/tools/gguf-split
+./llama.cpp/tools/imatrix
+./llama.cpp/tools/llama-bench
+./llama.cpp/tools/mtmd
+./llama.cpp/tools/parser
+./llama.cpp/tools/perplexity
+./llama.cpp/tools/quantize
+./llama.cpp/tools/results
+./llama.cpp/tools/rpc
+./llama.cpp/tools/server
+./llama.cpp/tools/tokenize
+./llama.cpp/tools/tts
+./llama.cpp/ty.toml
+./llama.cpp/vendor
+./llama.cpp/vendor/cpp-httplib
+./llama.cpp/vendor/miniaudio
+./llama.cpp/vendor/nlohmann
+./llama.cpp/vendor/sheredom
+./llama.cpp/vendor/stb
+./llama.cpp/build
+./llama.cpp/build/CMakeFiles
+./llama.cpp/build/ggml
+./llama.cpp/build/src
+./llama.cpp/build/common
+./llama.cpp/build/vendor
+./llama.cpp/build/Testing
+./llama.cpp/build/tests
+./llama.cpp/build/examples
+./llama.cpp/build/DartConfiguration.tcl
+./llama.cpp/build/pocs
+./llama.cpp/build/tools
+./llama.cpp/build/license.cpp
+./llama.cpp/build/CMakeCache.txt
+./llama.cpp/build/llama.pc
+./llama.cpp/build/llama-config.cmake
+./llama.cpp/build/llama-version.cmake
+./llama.cpp/build/bin
+./llama.cpp/build/Release
+./llama.cpp/build/build.ninja
+./llama.cpp/build/cmake_install.cmake
+./llama.cpp/build/CTestTestfile.cmake
+./llama.cpp/build/compile_commands.json
+./zemala-event-cockpit
+./zemala-event-cockpit/index.html
+./zemala-event-cockpit/app.js
+./zemala-event-cockpit/README.md
+./zemala-event-cockpit/logo.svg
+./zemala-event-cockpit/status.json
+./zemala-event-cockpit/data
+./zemala-event-cockpit/data/status.json
+./core
+./scripts
+./vault
+./vault/inbox
+./zemala-backups
+./zemala-backups/zemala-core-backup-20260518T135743Z
+./zemala-backups/zemala-core-backup-20260518T135743Z/README.md
+./zemala-backups/zemala-core-backup-20260518T135743Z/health.txt
+./zemala-backups/zemala-core-backup-20260518T135743Z/core
+./zemala-backups/zemala-core-backup-20260518T135743Z/logs
+./zemala-backups/zemala-core-backup-20260518T135743Z/scripts
+./zemala-backups/zemala-core-backup-20260518T135743Z/docs
+./zemala-backups/zemala-core-backup-20260518T135743Z/web
+./zemala-backups/zemala-core-backup-20260518T135743Z/vault
+./zemala-backups/zemala-core-backup-20260518T135743Z/CHANGELOG.md
+./zemala-backups/zemala-core-backup-20260518T135743Z/LICENSE
+./zemala-backups/zemala-core-backup-20260518T135743Z/zemala.sh
+./zemala-backups/zemala-core-backup-20260518T135743Z/examples
+./zemala-backups/zemala-core-backup-20260518T135743Z/inbox
+./zemala-backups/zemala-core-backup-20260518T135743Z/archive
+./zemala-backups/zemala-core-backup-20260518T135743Z/ledger
+./zemala-backups/zemala-core-backup-20260518T135743Z/script_report.txt
+./zemala-backups/zemala-core-backup-20260518T135743Z/proc_report.txt
+./zemala-backups/zemala-core-backup-20260518T135743Z/reports
+./navel_ergebnis.txt
+./marie_fix_uifre.sh
+./_DORF
+./_DORF/core
+./_DORF/core/Zemala
+./_DORF/core/zemala
+./_DORF/core/ZEMALA_CORE_MAP.md
+./_DORF/core/zemala-core
+./_DORF/core/zelle
+./_DORF/core/zelle_core
+./_DORF/core/zema-la-release
+./_DORF/core/zemala_adapters
+./_DORF/core/zemala_api
+./_DORF/core/zemala_archive
+./_DORF/core/zemala_benchmark.sh
+./_DORF/core/zemala_cool_relay.py
+./_DORF/core/zemala_core
+./_DORF/core/zemala_core_node.py
+./_DORF/core/zemala_dashboard.sh
+./_DORF/core/zemala_delta.sh
+./_DORF/core/zemala_delta.sh.bak
+./_DORF/core/zemala_emitter.sh
+./_DORF/core/zemala_evidence
+./_DORF/core/zemala_final.py.
+./_DORF/core/zemala_final_stufe100.py
+./_DORF/core/zemala_logs
+./_DORF/core/zemala_node
+./_DORF/core/zemala_omni.sh
+./_DORF/core/zemala_relay
+./_DORF/core/zemala_scan.sh
+./_DORF/core/zemala_server.py.
+./_DORF/core/zemala_shared
+./_DORF/core/zemala_sonde
+./_DORF/core/zemala_staging
+./_DORF/core/zemala_state.json
+./_DORF/core/zemala_system
+./_DORF/core/zemala_termux_fix.py
+./_DORF/core/zemala_termux_master.py
+./_DORF/core/zemala_test_ledger.jsonl
+./_DORF/core/zemala_watchdog.sh
+./_DORF/core/zemala_watchdog_stc.sh
+./_DORF/marie
+./_DORF/marie/Marie
+./_DORF/marie/marie
+./_DORF/marie/marie-instanz
+./_DORF/marie/marie-setup.sh
+./_DORF/bridge
+./_DORF/bridge/airclone
+./_DORF/bridge/a2a_bridge.py
+./_DORF/bridge/bridge_v3.py
+./_DORF/bridge/zbridge.py
+./_DORF/bridge/zemala-bridge
+./_DORF/bridge/gateway
+./_DORF/bridge/marie_gateway_v2.py
+./_DORF/bridge/pipeline
+./_DORF/ledger
+./_DORF/ledger/deterministic-ledger
+./_DORF/ledger/logs
+./_DORF/ledger/z_logs.json
+./_DORF/ledger/audit
+./_DORF/ledger/trigger_zemala.py
+./_DORF/agents
+./_DORF/agents/agents
+./_DORF/agents/ai
+./_DORF/agents/LocalAI
+./_DORF/agents/localai
+./_DORF/agents/smallthinker
+./_DORF/agents/schachmaster
+./_DORF/agents/goliath.py
+./_DORF/agents/kristall.py
+./_DORF/runtime
+./_DORF/runtime/TERMUX_HANDBUCH_V1.md
+./_DORF/runtime/TERMUX_INVENTUR.md
+./_DORF/runtime/start_dashboard.sh
+./_DORF/runtime/start_smallthinker.sh
+./_DORF/runtime/start_zemala.sh
+./_DORF/runtime/start_zen.sh
+./_DORF/runtime/om-audit.sh
+./_DORF/runtime/om-system
+./_DORF/runtime/bin
+./_DORF/runtime/opt
+./_DORF/runtime/storage
+./_DORF/runtime/dashboard.html
+./_DORF/runtime/dashboard.py
+./_DORF/runtime/ifr-dashboard.sh
+./_DORF/runtime/skriptinventar.txt
+./_DORF/runtime/skriptinventar_detail.txt
+./navel.txt
+./zemalaapi
+./zemalaapi/websocket_bridge.py
+./zemalaapi/ws_log.jsonl
+./zemalaapi/logs
+./zemalaapi/health.sh
+./zemalaapi/metrics.sh
+./zemalaapi/tail.sh
+./zemalaapi/observe.sh
+./zemalaapi/ws.out
+./zemalaapi/supervisor.out
+./zemalaapi/start_supervisor.sh
+./gletscher_watch.sh
+./port3000_hits.txt
+./history_check.txt
+./README.md
+./Takeout_Zemala
+./Takeout_Zemala/Takeout
+./Takeout_Zemala/Takeout/archive_browser.html
+./Takeout_Zemala/Takeout/Gemini
+./Takeout_Zemala/gemini_gold_pure.txt
+./Takeout_Zemala/takeout-20260619T140725Z-3-001.zip
+./Takeout_Zemala/takeout-20260619T140725Z-001.zip
+./dcim_storage
+./marie_uifre_only_fix.sh
+./_ARCHIV
+./_ARCHIV/_bak
+./_ARCHIV/_bak/gather_and_encrypt.sh.bak.20260223T204348Z
+./_ARCHIV/bridge.log
+./_ARCHIV/inbound-sync.log
+./_ARCHIV/llama.log

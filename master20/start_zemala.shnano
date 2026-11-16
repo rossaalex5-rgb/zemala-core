@@ -1,0 +1,54 @@
+#!/bin/bash
+# -------------------------------
+# Start-Skript Zemala + explorativer Modus + automatische IP-Erkennung
+# -------------------------------
+
+MASTER_KONTEXT="Zemala"
+MODUS="explorativ"
+
+# Fensterliste
+FENSTER_LIST=("Fenster 1" "Fenster 2")
+
+# Checkpoint-Ausgabe
+function checkpoint_schleife {
+    local INDEX=$1
+    if [ $INDEX -ge ${#FENSTER_LIST[@]} ]; then
+        return
+    fi
+
+    FENSTER=${FENSTER_LIST[$INDEX]}
+    echo ""
+    echo "$FENSTER:"
+    echo "Resonanzfeld im Modus $MODUS aktiviert."
+    echo "Masterkontext $MASTER_KONTEXT geladen."
+    echo "Systemstatus: bereit zur erweiterten Mustererfassung."
+    echo "---------------------------------------------"
+
+    checkpoint_schleife $((INDEX + 1))
+}
+
+echo "Lade Master-Kontext: $MASTER_KONTEXT ..."
+sleep 1
+echo "⚡ Checkpoint erreicht: Master-Kontext '$MASTER_KONTEXT' aktiv, Modus $MODUS ⚡"
+
+# Checkpoints ausgeben
+checkpoint_schleife 0
+
+# IP-Adresse automatisch ermitteln (WLAN oder mobile IP)
+IP_ADDR=$(ip addr show wlan0 2>/dev/null | grep 'inet ' | awk '{print $2}' | cut -d'/' -f1)
+if [ -z "$IP_ADDR" ]; then
+    # fallback rmnet_data0 (mobil)
+    IP_ADDR=$(ip addr show rmnet_data0 2>/dev/null | grep 'inet ' | awk '{print $2}' | cut -d'/' -f1)
+fi
+if [ -z "$IP_ADDR" ]; then
+    IP_ADDR="127.0.0.1"
+fi
+
+# Server starten
+echo "Starte FastAPI Server auf allen Interfaces..."
+uvicorn context_server:app --host 0.0.0.0 --port 8000 &
+
+sleep 2  # kurze Wartezeit, bis Server läuft
+
+echo "Server erreichbar unter: http://$IP_ADDR:8000"
+echo "Du kannst jetzt von anderen Geräten im WLAN zugreifen."

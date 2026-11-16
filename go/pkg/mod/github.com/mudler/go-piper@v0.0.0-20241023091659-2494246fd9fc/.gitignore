@@ -1,0 +1,6 @@
+*.o
+*.a
+*.onnx
+*.json
+*.tar.gz
+example/main

@@ -1,0 +1,692 @@
+{
+  "inventory": [
+    {
+      "path": "/data/data/com.termux/files/home/core/ledger.jsonl",
+      "exists": true,
+      "format": "dirigent",
+      "size": 4121,
+      "lines": 11,
+      "first_keys": [
+        "node_id",
+        "payload",
+        "prev_hash",
+        "sha256_seal",
+        "status",
+        "timestamp"
+      ],
+      "reason": ""
+    },
+    {
+      "path": "/data/data/com.termux/files/home/core/observations.jsonl",
+      "exists": false,
+      "format": "missing",
+      "size": 0,
+      "lines": 0,
+      "first_keys": [],
+      "reason": "file not found"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/ledger.jsonl",
+      "exists": true,
+      "format": "default_state",
+      "size": 908175,
+      "lines": 6260,
+      "first_keys": [
+        "timestamp",
+        "level",
+        "payload"
+      ],
+      "reason": ""
+    },
+    {
+      "path": "/data/data/com.termux/files/home/m84_target/ledger.jsonl",
+      "exists": true,
+      "format": "default_state",
+      "size": 907923,
+      "lines": 6266,
+      "first_keys": [
+        "timestamp",
+        "level",
+        "payload"
+      ],
+      "reason": ""
+    },
+    {
+      "path": "/data/data/com.termux/files/home/observations.jsonl",
+      "exists": false,
+      "format": "missing",
+      "size": 0,
+      "lines": 0,
+      "first_keys": [],
+      "reason": "file not found"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/space/core/ledger.jsonl",
+      "exists": false,
+      "format": "missing",
+      "size": 0,
+      "lines": 0,
+      "first_keys": [],
+      "reason": "file not found"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/space/core/observations.jsonl",
+      "exists": false,
+      "format": "missing",
+      "size": 0,
+      "lines": 0,
+      "first_keys": [],
+      "reason": "file not found"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/space/ledger.jsonl",
+      "exists": true,
+      "format": "allein_start",
+      "size": 1190237,
+      "lines": 15253,
+      "first_keys": [
+        "ts",
+        "event",
+        "herzschlag"
+      ],
+      "reason": ""
+    },
+    {
+      "path": "/data/data/com.termux/files/home/space/observations.jsonl",
+      "exists": false,
+      "format": "missing",
+      "size": 0,
+      "lines": 0,
+      "first_keys": [],
+      "reason": "file not found"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/space/space/ledger.jsonl",
+      "exists": false,
+      "format": "missing",
+      "size": 0,
+      "lines": 0,
+      "first_keys": [],
+      "reason": "file not found"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/space/space/observations.jsonl",
+      "exists": false,
+      "format": "missing",
+      "size": 0,
+      "lines": 0,
+      "first_keys": [],
+      "reason": "file not found"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/space/termux/zemala_core/ledger.jsonl",
+      "exists": false,
+      "format": "missing",
+      "size": 0,
+      "lines": 0,
+      "first_keys": [],
+      "reason": "file not found"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/space/termux/zemala_core/observations.jsonl",
+      "exists": false,
+      "format": "missing",
+      "size": 0,
+      "lines": 0,
+      "first_keys": [],
+      "reason": "file not found"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/space/zemala/ledger.jsonl",
+      "exists": false,
+      "format": "missing",
+      "size": 0,
+      "lines": 0,
+      "first_keys": [],
+      "reason": "file not found"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/space/zemala/observations.jsonl",
+      "exists": false,
+      "format": "missing",
+      "size": 0,
+      "lines": 0,
+      "first_keys": [],
+      "reason": "file not found"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/space/zemala-core/ledger.jsonl",
+      "exists": false,
+      "format": "missing",
+      "size": 0,
+      "lines": 0,
+      "first_keys": [],
+      "reason": "file not found"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/space/zemala-core/observations.jsonl",
+      "exists": false,
+      "format": "missing",
+      "size": 0,
+      "lines": 0,
+      "first_keys": [],
+      "reason": "file not found"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/space/zemala_core/ledger.jsonl",
+      "exists": false,
+      "format": "missing",
+      "size": 0,
+      "lines": 0,
+      "first_keys": [],
+      "reason": "file not found"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/space/zemala_core/observations.jsonl",
+      "exists": false,
+      "format": "missing",
+      "size": 0,
+      "lines": 0,
+      "first_keys": [],
+      "reason": "file not found"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/termux/zemala_core/ledger.jsonl",
+      "exists": false,
+      "format": "missing",
+      "size": 0,
+      "lines": 0,
+      "first_keys": [],
+      "reason": "file not found"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/termux/zemala_core/observations.jsonl",
+      "exists": false,
+      "format": "missing",
+      "size": 0,
+      "lines": 0,
+      "first_keys": [],
+      "reason": "file not found"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/zemala/core/ledger.jsonl",
+      "exists": false,
+      "format": "missing",
+      "size": 0,
+      "lines": 0,
+      "first_keys": [],
+      "reason": "file not found"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/zemala/core/observations.jsonl",
+      "exists": false,
+      "format": "missing",
+      "size": 0,
+      "lines": 0,
+      "first_keys": [],
+      "reason": "file not found"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/zemala/ledger.jsonl",
+      "exists": false,
+      "format": "missing",
+      "size": 0,
+      "lines": 0,
+      "first_keys": [],
+      "reason": "file not found"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/zemala/observations.jsonl",
+      "exists": true,
+      "format": "plain_text_status",
+      "size": 226,
+      "lines": 1,
+      "first_keys": [],
+      "reason": "plain text: 2026-11-03 23:42 - 5 Creator Mails ready - Maddy 370K viral Jugend - c_t Architektur SSoT - ARIES Projekt 12 Welten - Sm"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/zemala/space/ledger.jsonl",
+      "exists": false,
+      "format": "missing",
+      "size": 0,
+      "lines": 0,
+      "first_keys": [],
+      "reason": "file not found"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/zemala/space/observations.jsonl",
+      "exists": false,
+      "format": "missing",
+      "size": 0,
+      "lines": 0,
+      "first_keys": [],
+      "reason": "file not found"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/zemala/termux/zemala_core/ledger.jsonl",
+      "exists": false,
+      "format": "missing",
+      "size": 0,
+      "lines": 0,
+      "first_keys": [],
+      "reason": "file not found"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/zemala/termux/zemala_core/observations.jsonl",
+      "exists": false,
+      "format": "missing",
+      "size": 0,
+      "lines": 0,
+      "first_keys": [],
+      "reason": "file not found"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/zemala/zemala/ledger.jsonl",
+      "exists": false,
+      "format": "missing",
+      "size": 0,
+      "lines": 0,
+      "first_keys": [],
+      "reason": "file not found"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/zemala/zemala/observations.jsonl",
+      "exists": false,
+      "format": "missing",
+      "size": 0,
+      "lines": 0,
+      "first_keys": [],
+      "reason": "file not found"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/zemala/zemala-core/ledger.jsonl",
+      "exists": false,
+      "format": "missing",
+      "size": 0,
+      "lines": 0,
+      "first_keys": [],
+      "reason": "file not found"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/zemala/zemala-core/observations.jsonl",
+      "exists": false,
+      "format": "missing",
+      "size": 0,
+      "lines": 0,
+      "first_keys": [],
+      "reason": "file not found"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/zemala/zemala_core/ledger.jsonl",
+      "exists": false,
+      "format": "missing",
+      "size": 0,
+      "lines": 0,
+      "first_keys": [],
+      "reason": "file not found"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/zemala/zemala_core/observations.jsonl",
+      "exists": false,
+      "format": "missing",
+      "size": 0,
+      "lines": 0,
+      "first_keys": [],
+      "reason": "file not found"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/zemala-core/core/ledger.jsonl",
+      "exists": true,
+      "format": "dirigent",
+      "size": 3053,
+      "lines": 8,
+      "first_keys": [
+        "node_id",
+        "payload",
+        "prev_hash",
+        "sha256_seal",
+        "status",
+        "timestamp"
+      ],
+      "reason": ""
+    },
+    {
+      "path": "/data/data/com.termux/files/home/zemala-core/core/observations.jsonl",
+      "exists": false,
+      "format": "missing",
+      "size": 0,
+      "lines": 0,
+      "first_keys": [],
+      "reason": "file not found"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/zemala-core/ledger.jsonl",
+      "exists": true,
+      "format": "allein_start",
+      "size": 940717,
+      "lines": 11875,
+      "first_keys": [
+        "ts",
+        "event",
+        "herzschlag"
+      ],
+      "reason": ""
+    },
+    {
+      "path": "/data/data/com.termux/files/home/zemala-core/observations.jsonl",
+      "exists": true,
+      "format": "genesis_block",
+      "size": 476884,
+      "lines": 869,
+      "first_keys": [
+        "status",
+        "takt",
+        "timestamp"
+      ],
+      "reason": ""
+    },
+    {
+      "path": "/data/data/com.termux/files/home/zemala-core/space/ledger.jsonl",
+      "exists": false,
+      "format": "missing",
+      "size": 0,
+      "lines": 0,
+      "first_keys": [],
+      "reason": "file not found"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/zemala-core/space/observations.jsonl",
+      "exists": false,
+      "format": "missing",
+      "size": 0,
+      "lines": 0,
+      "first_keys": [],
+      "reason": "file not found"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/zemala-core/termux/zemala_core/ledger.jsonl",
+      "exists": false,
+      "format": "missing",
+      "size": 0,
+      "lines": 0,
+      "first_keys": [],
+      "reason": "file not found"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/zemala-core/termux/zemala_core/observations.jsonl",
+      "exists": false,
+      "format": "missing",
+      "size": 0,
+      "lines": 0,
+      "first_keys": [],
+      "reason": "file not found"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/zemala-core/zemala/ledger.jsonl",
+      "exists": false,
+      "format": "missing",
+      "size": 0,
+      "lines": 0,
+      "first_keys": [],
+      "reason": "file not found"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/zemala-core/zemala/observations.jsonl",
+      "exists": false,
+      "format": "missing",
+      "size": 0,
+      "lines": 0,
+      "first_keys": [],
+      "reason": "file not found"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/zemala-core/zemala-core/ledger.jsonl",
+      "exists": true,
+      "format": "default_state",
+      "size": 48727,
+      "lines": 348,
+      "first_keys": [
+        "timestamp",
+        "level",
+        "payload"
+      ],
+      "reason": ""
+    },
+    {
+      "path": "/data/data/com.termux/files/home/zemala-core/zemala-core/observations.jsonl",
+      "exists": false,
+      "format": "missing",
+      "size": 0,
+      "lines": 0,
+      "first_keys": [],
+      "reason": "file not found"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/zemala-core/zemala_core/ledger.jsonl",
+      "exists": false,
+      "format": "missing",
+      "size": 0,
+      "lines": 0,
+      "first_keys": [],
+      "reason": "file not found"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/zemala-core/zemala_core/observations.jsonl",
+      "exists": false,
+      "format": "missing",
+      "size": 0,
+      "lines": 0,
+      "first_keys": [],
+      "reason": "file not found"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/zemala-user-v0.1/storage/ledger.jsonl",
+      "exists": true,
+      "format": "user_prompt",
+      "size": 4160,
+      "lines": 7,
+      "first_keys": [
+        "id",
+        "timestamp",
+        "prompt",
+        "response",
+        "sha256"
+      ],
+      "reason": ""
+    },
+    {
+      "path": "/data/data/com.termux/files/home/zemala_core/ledger.jsonl",
+      "exists": false,
+      "format": "missing",
+      "size": 0,
+      "lines": 0,
+      "first_keys": [],
+      "reason": "file not found"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/zemala_core/observations.jsonl",
+      "exists": false,
+      "format": "missing",
+      "size": 0,
+      "lines": 0,
+      "first_keys": [],
+      "reason": "file not found"
+    }
+  ],
+  "proposals": [
+    {
+      "prio": 1,
+      "path": "/data/data/com.termux/files/home/space/ledger.jsonl",
+      "format": "allein_start",
+      "size": 1190237,
+      "title": "Haupt-Ledger an Twin anbinden",
+      "action": "Adapter Dry-Run common model mapping read-only fuer /data/data/com.termux/files/home/space/ledger.jsonl",
+      "next_step": "python evolution_manager.py --check /data/data/com.termux/files/home/space/ledger.jsonl",
+      "risk": "low - read only"
+    },
+    {
+      "prio": 1,
+      "path": "/data/data/com.termux/files/home/zemala-core/ledger.jsonl",
+      "format": "allein_start",
+      "size": 940717,
+      "title": "Haupt-Ledger an Twin anbinden",
+      "action": "Adapter Dry-Run common model mapping read-only fuer /data/data/com.termux/files/home/zemala-core/ledger.jsonl",
+      "next_step": "python evolution_manager.py --check /data/data/com.termux/files/home/zemala-core/ledger.jsonl",
+      "risk": "low - read only"
+    },
+    {
+      "prio": 2,
+      "path": "/data/data/com.termux/files/home/zemala-core/observations.jsonl",
+      "format": "genesis_block",
+      "size": 476884,
+      "title": "Zustandsmodell an Live Cockpit",
+      "action": "Zustandsmodell aus /data/data/com.termux/files/home/zemala-core/observations.jsonl an /api/status anbinden",
+      "next_step": "GET /api/status statt static status.json",
+      "risk": "low"
+    },
+    {
+      "prio": 3,
+      "path": "/data/data/com.termux/files/home/zemala/observations.jsonl",
+      "format": "plain_text_status",
+      "size": 226,
+      "title": "Plain Text Status als Snapshot",
+      "action": "Als STATUS_SNAPSHOT in Twin importieren, nicht als Ledger: /data/data/com.termux/files/home/zemala/observations.jsonl",
+      "next_step": "TWIN_IMPORT wrapper mit kind STATUS_SNAPSHOT",
+      "risk": "low"
+    },
+    {
+      "prio": 4,
+      "path": "/data/data/com.termux/files/home/ledger.jsonl",
+      "format": "default_state",
+      "size": 908175,
+      "title": "Legacy Format inventarisieren",
+      "action": "Format default_state aus /data/data/com.termux/files/home/ledger.jsonl nur inventarisieren, nicht aktiv anbinden",
+      "next_step": "Archiv, kein aktiver Import",
+      "risk": "low"
+    },
+    {
+      "prio": 4,
+      "path": "/data/data/com.termux/files/home/m84_target/ledger.jsonl",
+      "format": "default_state",
+      "size": 907923,
+      "title": "Legacy Format inventarisieren",
+      "action": "Format default_state aus /data/data/com.termux/files/home/m84_target/ledger.jsonl nur inventarisieren, nicht aktiv anbinden",
+      "next_step": "Archiv, kein aktiver Import",
+      "risk": "low"
+    },
+    {
+      "prio": 4,
+      "path": "/data/data/com.termux/files/home/zemala-core/zemala-core/ledger.jsonl",
+      "format": "default_state",
+      "size": 48727,
+      "title": "Legacy Format inventarisieren",
+      "action": "Format default_state aus /data/data/com.termux/files/home/zemala-core/zemala-core/ledger.jsonl nur inventarisieren, nicht aktiv anbinden",
+      "next_step": "Archiv, kein aktiver Import",
+      "risk": "low"
+    },
+    {
+      "prio": 4,
+      "path": "/data/data/com.termux/files/home/zemala-user-v0.1/storage/ledger.jsonl",
+      "format": "user_prompt",
+      "size": 4160,
+      "title": "Legacy Format inventarisieren",
+      "action": "Format user_prompt aus /data/data/com.termux/files/home/zemala-user-v0.1/storage/ledger.jsonl nur inventarisieren, nicht aktiv anbinden",
+      "next_step": "Archiv, kein aktiver Import",
+      "risk": "low"
+    },
+    {
+      "prio": 4,
+      "path": "/data/data/com.termux/files/home/core/ledger.jsonl",
+      "format": "dirigent",
+      "size": 4121,
+      "title": "Legacy Format inventarisieren",
+      "action": "Format dirigent aus /data/data/com.termux/files/home/core/ledger.jsonl nur inventarisieren, nicht aktiv anbinden",
+      "next_step": "Archiv, kein aktiver Import",
+      "risk": "low"
+    },
+    {
+      "prio": 4,
+      "path": "/data/data/com.termux/files/home/zemala-core/core/ledger.jsonl",
+      "format": "dirigent",
+      "size": 3053,
+      "title": "Legacy Format inventarisieren",
+      "action": "Format dirigent aus /data/data/com.termux/files/home/zemala-core/core/ledger.jsonl nur inventarisieren, nicht aktiv anbinden",
+      "next_step": "Archiv, kein aktiver Import",
+      "risk": "low"
+    },
+    {
+      "prio": 5,
+      "path": "/data/data/com.termux/files/home/core/ledger.jsonl, /data/data/com.termux/files/home/zemala-core/core/ledger.jsonl",
+      "format": "duplicate",
+      "size": 0,
+      "title": "Duplikat deduplizieren",
+      "action": "Duplikat first_line_hash 1d3a2dc1675f15f8 - nicht doppelt importieren: ['/data/data/com.termux/files/home/core/ledger.jsonl', '/data/data/com.termux/files/home/zemala-core/core/ledger.jsonl']",
+      "next_step": "Nur Haupt-Ledger importieren, andere als Referenz",
+      "risk": "low"
+    },
+    {
+      "prio": 5,
+      "path": "/data/data/com.termux/files/home/ledger.jsonl, /data/data/com.termux/files/home/m84_target/ledger.jsonl",
+      "format": "duplicate",
+      "size": 0,
+      "title": "Duplikat deduplizieren",
+      "action": "Duplikat first_line_hash 5efeab27a7f3505d - nicht doppelt importieren: ['/data/data/com.termux/files/home/ledger.jsonl', '/data/data/com.termux/files/home/m84_target/ledger.jsonl', '/data/data/com.termux/files/home/zemala-core/zemala-core/ledger.jsonl']",
+      "next_step": "Nur Haupt-Ledger importieren, andere als Referenz",
+      "risk": "low"
+    },
+    {
+      "prio": 5,
+      "path": "/data/data/com.termux/files/home/space/ledger.jsonl, /data/data/com.termux/files/home/zemala-core/ledger.jsonl",
+      "format": "duplicate",
+      "size": 0,
+      "title": "Duplikat deduplizieren",
+      "action": "Duplikat first_line_hash 2c59f5649fc7fb73 - nicht doppelt importieren: ['/data/data/com.termux/files/home/space/ledger.jsonl', '/data/data/com.termux/files/home/zemala-core/ledger.jsonl']",
+      "next_step": "Nur Haupt-Ledger importieren, andere als Referenz",
+      "risk": "low"
+    }
+  ],
+  "duplicates": [
+    {
+      "hash": "1d3a2dc1675f15f8",
+      "paths": [
+        "/data/data/com.termux/files/home/core/ledger.jsonl",
+        "/data/data/com.termux/files/home/zemala-core/core/ledger.jsonl"
+      ],
+      "type": "first_line_hash"
+    },
+    {
+      "hash": "5efeab27a7f3505d",
+      "paths": [
+        "/data/data/com.termux/files/home/ledger.jsonl",
+        "/data/data/com.termux/files/home/m84_target/ledger.jsonl",
+        "/data/data/com.termux/files/home/zemala-core/zemala-core/ledger.jsonl"
+      ],
+      "type": "first_line_hash"
+    },
+    {
+      "hash": "2c59f5649fc7fb73",
+      "paths": [
+        "/data/data/com.termux/files/home/space/ledger.jsonl",
+        "/data/data/com.termux/files/home/zemala-core/ledger.jsonl"
+      ],
+      "type": "first_line_hash"
+    }
+  ],
+  "cockpit": {
+    "from": "static status.json",
+    "to": [
+      "GET /api/status",
+      "GET /api/capabilities",
+      "GET /api/events?limit=50",
+      "GET /api/verify"
+    ],
+    "mapping": {
+      "status.json": "wird ersetzt durch Twin API live",
+      "observations.jsonl plain_text_status": "-> STATUS_SNAPSHOT via TWIN_IMPORT",
+      "allein_start ledger": "-> common model {event_id system_id node_id sequence timestamp kind payload prev_hash hash source_format verified}"
+    },
+    "proposals_count": 13,
+    "note": "Explorer -> Runtime -> Trust & Evidence -> Evolution"
+  },
+  "invariant": "Jede neue Infrastrukturkomponente muss entweder eine konkrete Nutzerfaehigkeit ermoeglichen oder die Faehigkeit von ZEMALA verbessern, fehlende Funktionen selbst zu erkennen, zu bauen, zu testen und zu integrieren."
+}

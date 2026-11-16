@@ -1,0 +1,1011 @@
+<untrusted_context>
+Output: downloads/:
+total 88
+drwx------.  2 u0_a380 u0_a380  3452 Nov 10 01:00 .
+drwx------. 60 u0_a380 u0_a380 53248 Nov 16 15:08 ..
+-rw-------.  1 u0_a380 u0_a380  2272 Nov 10 01:00 Copilot dings.sdocx
+-rw-------.  1 u0_a380 u0_a380  2419 Nov 10 01:00 MAKRO-VISIBILITY_.sdocx
+-rw-------.  1 u0_a380 u0_a380  2437 Nov 10 01:00 SYSTEM‑INTEGRITY_260415_054952.sdocx
+-rw-------.  1 u0_a380 u0_a380 18595 Nov 10 01:00 marie_srl.py
+-rw-------.  1 u0_a380 u0_a380   378 Nov 10 01:00 reconstruct.sh
+-rw-------.  1 u0_a380 u0_a380  7978 Nov 10 01:00 srl_test_example.py
+
+storage_downloads/:
+total 2677219
+-rw-rw----. 1 u0_a263 media_rw        32 Nov 10 03:20 .exmu-cfg1.data
+drwxrws---. 2 u0_a263 media_rw      3452 Nov 10 03:22 .tdc7850_5CA8B9749B2D063AA003A17A4422D43CEF1B9DEE40EE26FB9FBF640C3FE7A04E1E2B64B56C9CE6C4B2A463BDFF557734
+-rw-rw----. 1 u0_a263 media_rw     56978 Nov  6 12:46 06112026.txt
+-rwxrwx---. 1 u0_a263 media_rw       415 May  1  2026 1000064711
+-rw-rw----. 1 u0_a263 media_rw   3200477 Jun 21 17:43 1782056623929.pdf
+-rw-rw----. 1 u0_a263 media_rw   3200477 Jun 21 17:43 1782056628699.pdf
+-rw-rw----. 1 u0_a263 media_rw   3200477 Jun 21 17:43 1782056629462.pdf
+-rw-rw----. 1 u0_a263 media_rw     18288 Aug  7 16:54 2 Seminar Konzepte für ihk_260807_165436.txt
+-rw-rw----. 1 u0_a263 media_rw    168316 Aug 20 08:30 20082026_260820_082740.sdocx
+-rw-rw----. 1 u0_a263 media_rw     61363 Aug 20 08:27 20082026_260820_082740.txt
+-rw-rw----. 1 u0_a263 media_rw     52314 Aug 22 18:03 22082026 sri_260822_180323.txt
+-rw-rw----. 1 u0_a263 media_rw    235050 Aug 22 17:44 22082026 termux2_260822_174446.txt
+-rw-rw----. 1 u0_a263 media_rw    260585 Aug 22 17:44 22082026 termux_260822_174409.txt
+-rwxrwx---. 1 u0_a263 media_rw    185534 Nov  3 20:12 3d_x5f_welten_x5f_dashboard_x5f_und (1).html
+-rwxrwx---. 1 u0_a263 media_rw    185534 Nov  3 21:32 3d_x5f_welten_x5f_dashboard_x5f_und (2).html
+-rwxrwx---. 1 u0_a263 media_rw    185534 Nov  3 21:32 3d_x5f_welten_x5f_dashboard_x5f_und (3).html
+-rwxrwx---. 1 u0_a263 media_rw    185534 Nov  3 20:12 3d_x5f_welten_x5f_dashboard_x5f_und.html
+-rw-rw----. 1 u0_a263 media_rw    105890 Nov  6 18:07 4all.txt
+-rwxrwx---. 1 u0_a263 media_rw   3596854 May 30 17:37 4eve.txt
+-rwxrwx---. 1 u0_a263 media_rw  47394376 Aug  3 19:14 5000_Stunden_Code_am_Klapphandy.m4a
+-rwxrwx---. 1 u0_a263 media_rw      4788 May 19 16:40 5index.html
+-rw-rw----. 1 u0_a263 media_rw    246624 Sep 16 17:29 795289217_4583738121839985_1631559597297810311_n.webp.jpg
+-rw-rw----. 1 u0_a263 media_rw    157200 Sep  6 09:17 795485431_4662012894032855_688617378206564986_n.webp
+-rw-rw----. 1 u0_a263 media_rw    267778 Sep 16 16:44 797418584_2052499665404714_1327771140944557777_n.webp.jpg
+-rw-rw----. 1 u0_a263 media_rw    180438 Sep 16 14:04 797471857_975671728891932_7313138395822115462_n.webp
+-rw-rw----. 1 u0_a263 media_rw    205604 Sep 16 14:04 797625291_1256075529987962_2670102331110868850_n.webp
+-rw-rw----. 1 u0_a263 media_rw    335471 Sep 16 18:31 799334062_1619346143126296_1395993258006810427_n.webp
+-rw-rw----. 1 u0_a263 media_rw    265210 Sep 16 17:54 799334068_1697804211290510_7287871178960715275_n.webp
+-rw-rw----. 1 u0_a263 media_rw    306885 Sep 16 18:40 799361128_1429490102379739_8311579467104886452_n.webp
+-rw-rw----. 1 u0_a263 media_rw    257260 Sep 16 17:46 799361128_1436391668072147_5074456616711335127_n.webp
+-rw-rw----. 1 u0_a263 media_rw    168317 Sep 16 14:04 799458949_1606779791497821_2987565319913067647_n.webp
+-rw-rw----. 1 u0_a263 media_rw    257060 Sep 16 17:36 799724586_1439650011371156_7534987669097151990_n.webp
+-rw-rw----. 1 u0_a263 media_rw    271964 Sep 16 17:38 799770471_1693173446151292_8206567010548134475_n.webp
+-rw-rw----. 1 u0_a263 media_rw    241627 Sep 16 18:07 799770521_1745150410248315_8371984141061427833_n-1.webp.jpg
+-rw-rw----. 1 u0_a263 media_rw    241627 Sep 16 18:06 799770521_1745150410248315_8371984141061427833_n.webp
+-rw-rw----. 1 u0_a263 media_rw    254466 Sep 16 16:47 799958663_28636126176078370_7338772258190690948_n.webp
+-rw-rw----. 1 u0_a263 media_rw    153674 Sep 16 14:04 800066046_935079462998209_2167729068303766052_n.webp
+-rw-rw----. 1 u0_a263 media_rw    257394 Sep 16 16:46 800259609_2130839277516663_7406880733195489445_n-1.webp
+-rw-rw----. 1 u0_a263 media_rw    257394 Sep 16 16:02 800259609_2130839277516663_7406880733195489445_n.webp
+-rw-rw----. 1 u0_a263 media_rw     91217 Sep 16 14:08 806987379_4484659221853293_7895201725747109820_n.webp
+-rw-rw----. 1 u0_a263 media_rw    174821 Sep 16 14:04 807759555_1415555927166212_8027395822618290238_n.webp
+-rw-rw----. 1 u0_a263 media_rw    153114 Sep 16 14:04 807843965_1958255308435324_778015544823486768_n.webp
+-rw-rw----. 1 u0_a263 media_rw    269867 Sep 16 16:42 809373955_1287430800088245_7703504795679467698_n.webp
+-rw-rw----. 1 u0_a263 media_rw    244618 Sep 15 10:25 810118405_1082988057426235_1338286022966996463_n.webp
+-rw-rw----. 1 u0_a263 media_rw    342062 Sep 15 10:18 810118422_1640413774372237_1653652458625859674_n.webp
+-rw-rw----. 1 u0_a263 media_rw    208498 Sep 15 13:02 810449127_2973940032941027_6155903144267124463_n.webp
+-rw-rw----. 1 u0_a263 media_rw    122329 Sep 15 11:39 810485535_1741778751290423_855219128281926208_n.webp
+-rw-rw----. 1 u0_a263 media_rw    167494 Sep 15 11:36 810556703_1614208586739650_306569383862633484_n.webp
+-rw-rw----. 1 u0_a263 media_rw    154456 Sep 15 11:36 810593969_1110628028138092_5764192585225969700_n.webp
+-rw-rw----. 1 u0_a263 media_rw    156191 Sep 15 11:42 810699867_1426535452201900_3727923794807925019_n.webp
+-rw-rw----. 1 u0_a263 media_rw    171580 Sep 15 11:38 810731067_1866904727606154_4466361673399630675_n.webp
+-rw-rw----. 1 u0_a263 media_rw    324118 Sep 15 10:22 810813807_4325242971139139_1130475458406513250_n.webp
+-rw-rw----. 1 u0_a263 media_rw    132891 Sep 15 11:42 810900469_1041767445349850_1307357440266678251_n.webp
+-rw-rw----. 1 u0_a263 media_rw    194140 Sep 15 11:39 810900469_1601384815109545_5885038081295498613_n.webp
+-rw-rw----. 1 u0_a263 media_rw    180273 Sep 15 13:02 810900474_2027481557891430_6231147342128130190_n.webp
+-rw-rw----. 1 u0_a263 media_rw    185105 Sep 15 11:38 811056626_1607546244157388_2596229830946333007_n.webp
+-rw-rw----. 1 u0_a263 media_rw    188462 Sep 15 11:36 811102677_1370023048627905_3974301369264717356_n.webp.jpg
+-rw-rw----. 1 u0_a263 media_rw    197823 Sep 15 12:59 811203123_28261750553489120_2088470535576557236_n.webp
+-rw-rw----. 1 u0_a263 media_rw    204856 Sep 15 13:02 811303754_1388503810030143_2644333234678662929_n.webp
+-rw-rw----. 1 u0_a263 media_rw    198244 Sep 15 12:58 811501238_2220132388612891_330279491022543666_n.webp
+-rw-rw----. 1 u0_a263 media_rw    113847 Sep 15 11:42 811534028_1505828934640081_6603018900190167638_n.webp.jpg
+-rw-rw----. 1 u0_a263 media_rw    186995 Sep 15 12:59 812224047_2157592998437892_6266759846434293753_n.webp
+-rw-rw----. 1 u0_a263 media_rw    170375 Sep 16 14:03 812281476_1090093450063840_2542136095662179479_n.webp
+-rw-rw----. 1 u0_a263 media_rw    237954 Sep 16 14:05 812400376_1062923946358029_3662680530362473854_n.webp
+-rw-rw----. 1 u0_a263 media_rw    246596 Sep 16 16:43 812612007_974422909021193_9024904609196524247_n.webp
+-rw-rw----. 1 u0_a263 media_rw    302578 Sep 16 16:47 812612017_1628400358731110_5915553145050463408_n-1.webp
+-rw-rw----. 1 u0_a263 media_rw    302578 Sep 16 15:58 812612017_1628400358731110_5915553145050463408_n.webp
+-rw-rw----. 1 u0_a263 media_rw    141672 Sep 16 14:04 812696995_1510312021142221_2272997687916624241_n.webp
+-rw-rw----. 1 u0_a263 media_rw    183920 Sep 16 15:05 812697005_1579690836497185_8418218958413284455_n.webp
+-rw-rw----. 1 u0_a263 media_rw    382079 Sep 16 14:04 812697009_1762383301342498_7794727554687386936_n.webp
+-rw-rw----. 1 u0_a263 media_rw    255306 Sep 16 14:04 812754968_4530807303806453_2567301332093554770_n.webp
+-rw-rw----. 1 u0_a263 media_rw    254191 Sep 16 18:10 812781718_2085397648723436_6095107343257548416_n.webp
+-rw-rw----. 1 u0_a263 media_rw    301163 Sep 16 18:42 812781734_2005599713428649_5176479341576973852_n.webp
+-rw-rw----. 1 u0_a263 media_rw     84680 Sep 16 14:08 812781762_1391141623133636_4147508974606954232_n.webp.jpg
+-rw-rw----. 1 u0_a263 media_rw    192957 Sep 16 16:04 812781770_1068331646118055_1256611381485453297_n.webp
+-rw-rw----. 1 u0_a263 media_rw    267947 Sep 16 16:41 812781777_1113289374715994_8050802544924930907_n.webp
+-rw-rw----. 1 u0_a263 media_rw    324076 Sep 16 18:09 812817255_1595116392068686_7802678563099990745_n.webp
+-rw-rw----. 1 u0_a263 media_rw    313060 Sep 16 16:46 812875218_1099880669128698_3091041063624617677_n.webp
+-rw-rw----. 1 u0_a263 media_rw    129916 Sep 16 15:05 812903654_1441385227863819_7882321889859917279_n.webp
+-rw-rw----. 1 u0_a263 media_rw    269213 Sep 16 18:34 812903663_1816537482856670_3972275812483864659_n.webp
+-rw-rw----. 1 u0_a263 media_rw    170598 Sep 16 14:04 812940317_1802529764098491_1465410691414029852_n.webp
+-rw-rw----. 1 u0_a263 media_rw    279240 Sep 16 16:46 813101583_1756586552269630_3220862744459599691_n-1.webp
+-rw-rw----. 1 u0_a263 media_rw    279240 Sep 16 16:04 813101583_1756586552269630_3220862744459599691_n.webp
+-rw-rw----. 1 u0_a263 media_rw    300332 Sep 16 18:12 813101593_1594570535792664_449868815544812587_n.webp
+-rw-rw----. 1 u0_a263 media_rw    243482 Sep 17 09:03 813243856_4048238605483735_852959010819987581_n.webp.jpg
+-rw-rw----. 1 u0_a263 media_rw    220723 Sep 16 14:05 813282274_2295276054635969_729179434312574644_n.webp
+-rw-rw----. 1 u0_a263 media_rw    233686 Sep 16 17:42 813320875_28651331084492925_1644092960406348213_n.webp
+-rw-rw----. 1 u0_a263 media_rw    211718 Sep 16 16:44 813320882_2294500894440198_6033493094528858368_n.webp
+-rw-rw----. 1 u0_a263 media_rw    273487 Sep 16 15:52 813344950_1401227664705528_3955779939980929467_n.webp
+-rw-rw----. 1 u0_a263 media_rw    279040 Sep 16 18:19 813344952_1771867014049437_5500082322135350137_n.webp
+-rw-rw----. 1 u0_a263 media_rw    313288 Sep 16 16:44 813372180_1443257637669761_78141541265481712_n.webp.jpg
+-rw-rw----. 1 u0_a263 media_rw    184820 Sep 16 14:03 813406717_1081761614821670_6367565182451683841_n.webp
+-rw-rw----. 1 u0_a263 media_rw    273359 Sep 16 16:42 813406720_1076905721617104_4909409456217224872_n.webp
+-rw-rw----. 1 u0_a263 media_rw    326378 Sep 16 16:41 813420921_1807418824013829_7609488072203963913_n.webp
+-rw-rw----. 1 u0_a263 media_rw    291454 Sep 16 18:27 813420921_2151869172380259_1678512944041057628_n.webp
+-rw-rw----. 1 u0_a263 media_rw    306993 Sep 16 17:32 813428685_1377051624599377_1898541674613464384_n.webp
+-rw-rw----. 1 u0_a263 media_rw    306993 Sep 16 17:31 813428685_1377051624599377_1898541674613464384_n.webp.jpg
+-rw-rw----. 1 u0_a263 media_rw    243557 Sep 16 16:44 813428691_28798016089815571_5828831216924592499_n.webp.jpg
+-rw-rw----. 1 u0_a263 media_rw    312573 Sep 16 18:34 813467175_1610134540641787_6161800623157075873_n-1.webp.jpg
+-rw-rw----. 1 u0_a263 media_rw    312573 Sep 16 18:31 813467175_1610134540641787_6161800623157075873_n.webp
+-rw-rw----. 1 u0_a263 media_rw    278308 Sep 16 16:47 813467177_28236089592709432_3892734859444176069_n.webp
+-rw-rw----. 1 u0_a263 media_rw    121627 Sep 16 14:08 813520335_1648104433505033_5741544208049270132_n-1.webp.jpg
+-rw-rw----. 1 u0_a263 media_rw    121627 Sep 16 14:08 813520335_1648104433505033_5741544208049270132_n.webp
+-rw-rw----. 1 u0_a263 media_rw    276742 Sep 16 17:39 813525467_1808799393727383_4890867983475732318_n.webp
+-rw-rw----. 1 u0_a263 media_rw    279956 Sep 16 17:42 813525473_1790945162323978_589714870103585054_n.webp
+-rw-rw----. 1 u0_a263 media_rw    101312 Sep 16 14:08 813525503_2067935043828130_1132883382404469444_n.webp
+-rw-rw----. 1 u0_a263 media_rw    294558 Sep 17 09:03 813582771_1609933770568846_5421684522773113778_n.webp
+-rw-rw----. 1 u0_a263 media_rw    247708 Sep 16 16:43 813645744_1767090807773991_1703917736193760835_n.webp.jpg
+-rw-rw----. 1 u0_a263 media_rw    306636 Sep 16 18:13 813645747_1103675365528856_6272610586643426855_n.webp
+-rw-rw----. 1 u0_a263 media_rw    340721 Sep 16 18:13 813672377_1290227729797670_5509562235960978855_n.webp
+-rw-rw----. 1 u0_a263 media_rw    223859 Sep 16 14:04 813733743_1576897270884168_4663458080208264478_n.webp
+-rw-rw----. 1 u0_a263 media_rw    253647 Sep 16 17:42 813825493_1245573601062699_6363223468227573172_n.webp
+-rw-rw----. 1 u0_a263 media_rw    317668 Sep 16 18:03 813825509_2305048063365748_6615061833668604538_n-1.webp
+-rw-rw----. 1 u0_a263 media_rw    317668 Sep 16 17:55 813825509_2305048063365748_6615061833668604538_n.webp
+-rw-rw----. 1 u0_a263 media_rw    267206 Sep 16 16:47 813872189_2989292471431964_697784502647316700_n-1.webp.jpg
+-rw-rw----. 1 u0_a263 media_rw    267206 Sep 16 15:59 813872189_2989292471431964_697784502647316700_n.webp
+-rw-rw----. 1 u0_a263 media_rw    287773 Sep 16 16:46 813878290_1402864871994695_4867045147873407110_n.webp
+-rw-rw----. 1 u0_a263 media_rw    306431 Sep 16 18:03 813878301_2489814858180687_5255729067553708700_n-1.webp
+-rw-rw----. 1 u0_a263 media_rw    306431 Sep 16 17:56 813878301_2489814858180687_5255729067553708700_n.webp
+-rw-rw----. 1 u0_a263 media_rw    254288 Sep 17 19:53 814470979_918398147656410_4512374436583460589_n.webp
+-rw-rw----. 1 u0_a263 media_rw    323910 Sep 18 14:05 814507239_1953671745308804_4270160294197454642_n.webp
+-rw-rw----. 1 u0_a263 media_rw    231237 Sep 17 20:05 814800434_1605410714597608_1313046608214071177_n.webp
+-rw-rw----. 1 u0_a263 media_rw    251697 Sep 17 19:46 814800436_1642899414027526_4112157863632525038_n.webp.jpg
+-rw-rw----. 1 u0_a263 media_rw    236586 Sep 18 14:05 814800440_2546642472475159_8379582064284357623_n.webp
+-rw-rw----. 1 u0_a263 media_rw    234580 Sep 18 14:05 815138569_929581109769176_1707464946207988328_n.webp
+-rw-rw----. 1 u0_a263 media_rw    103390 Sep 28 11:10 825292087_1771313363994634_2916666721151517228_n.webp
+-rw-rw----. 1 u0_a263 media_rw         0 Sep 27 13:11 825292556_1112926231133354_9086672358005054460_n.webp
+-rw-rw----. 1 u0_a263 media_rw         0 Sep 27 13:04 825292733_1567394062052206_1282185619990416566_n-1.webp
+-rw-rw----. 1 u0_a263 media_rw         0 Sep 27 13:03 825292733_1567394062052206_1282185619990416566_n.webp
+-rw-rw----. 1 u0_a263 media_rw    113511 Sep 28 11:02 825292783_1088167527527628_8381730166915128674_n.webp
+-rw-rw----. 1 u0_a263 media_rw    110724 Sep 28 11:10 829604273_945402991456109_7244811059343110314_n.webp
+-rw-rw----. 1 u0_a263 media_rw         0 Oct  7 03:00 835720609_1474913937955192_2027082594959694191_n.png
+-rw-rw----. 1 u0_a263 media_rw    285146 Oct  9 21:47 840005163_984346724706651_8577998217337327232_n.webp
+-rw-rw----. 1 u0_a263 media_rw    245035 Oct  9 21:36 840103310_1710437984420409_3944950699644408992_n.webp.jpg
+-rw-rw----. 1 u0_a263 media_rw    244429 Oct  9 21:23 840659872_1669030158162193_3733713341430974954_n.webp
+-rw-rw----. 1 u0_a263 media_rw    328797 Oct  9 21:52 841388059_1098690116269689_7560127722862737953_n.webp
+-rw-rw----. 1 u0_a263 media_rw    373999 Oct  9 21:51 841603708_1138730815515078_1294147726291112603_n.webp
+-rw-rw----. 1 u0_a263 media_rw    150318 Oct  9 21:29 842556173_919529164374605_2936354993106477993_n.webp
+-rw-rw----. 1 u0_a263 media_rw    348255 Oct  9 21:51 844686625_2587584265088653_5980833915793761028_n.webp
+-rw-rw----. 1 u0_a263 media_rw    419941 Oct 13 13:10 848482286_1707777176984842_6769569088680577402_n.webp
+-rw-rw----. 1 u0_a263 media_rw     50915 Oct 16 21:07 853882173_2155449815098031_8429099091018513133_n.webp
+-rw-rw----. 1 u0_a263 media_rw     64456 Oct 19 06:44 855306061_28743792748617963_3734936724281637860_n.webp.jpg
+-rwxrwx---. 1 u0_a263 media_rw      2500 Sep 15 00:41 A2A_CASCADE_EVIDENCE_PACK.md
+-rwxrwx---. 1 u0_a263 media_rw      3803 Aug 12 13:36 AG_x5f_Itzehoe_x5f_90C47-26_x5f_EINSEITER_x5f_V6.pdf
+-rwxrwx---. 1 u0_a263 media_rw      3954 Aug 12 14:20 AG_x5f_Itzehoe_x5f_90C47-26_x5f_EINSEITER_x5f_V7_x5f_FINAL.pdf
+-rwxrwx---. 1 u0_a263 media_rw      4707 Aug 12 13:19 AG_x5f_Itzehoe_x5f_90C47-26_x5f_FINAL_x5f_MERGE_x5f_V3.pdf
+-rwxrwx---. 1 u0_a263 media_rw      4751 Aug 12 13:23 AG_x5f_Itzehoe_x5f_90C47-26_x5f_FINAL_x5f_V4_x5f_versandfertig (1).pdf
+-rwxrwx---. 1 u0_a263 media_rw      5132 Aug 12 13:18 AG_x5f_Itzehoe_x5f_90C47-26_x5f_Verteidigungsanzeige_x5f_Wiedereinsetzung.pdf
+-rw-rw----. 1 u0_a263 media_rw    799136 Jun  8 11:16 AI Act_ Regeln für Unternehmen beim Einsatz künstlicher Intelligenz.PDF
+-rwxrwx---. 1 u0_a263 media_rw      7526 Oct  6 23:36 ALLE_x5f_WAESCHE_x5f_FUER_x5f_THERMOMIX.sh.txt
+-rwxrwx---. 1 u0_a263 media_rw       896 Nov  4 00:39 ARIES_x5f_5_x5f_Studenten.txt
+-rw-rw----. 1 u0_a263 media_rw    141292 Nov  6 19:59 Aggregat Wechsel beobachtet dokumentiert 3 Teilnehmer .txt
+-rw-rw----. 1 u0_a263 media_rw     38942 Jul 29 10:08 Alles drin 11.txt
+-rw-rw----. 1 u0_a263 media_rw    186306 Jul 23 09:20 Alles drin 5.txt
+-rw-rw----. 1 u0_a263 media_rw    131658 Jul 24 10:57 Alles drin 6.txt
+-rw-rw----. 1 u0_a263 media_rw     49971 Jul 24 15:30 Alles drin 7.txt
+-rw-rw----. 1 u0_a263 media_rw    178981 Jul 24 16:21 Alles drin 8.txt
+-rw-rw----. 1 u0_a263 media_rw    139546 Jul 25 18:44 Alles drin 9.txt
+-rw-rw----. 1 u0_a263 media_rw    311431 Jul 22 13:21 Alles drin anfang.txt
+-rw-rw----. 1 u0_a263 media_rw    181613 Jul 22 15:20 Alles drin final (vlt).txt
+-rw-rw----. 1 u0_a263 media_rw    181613 Jul 22 15:31 Alles drin final.txt
+-rw-rw----. 1 u0_a263 media_rw    405298 Jul 22 13:20 Alles drin fortsetzung .txt
+-rw-rw----. 1 u0_a263 media_rw    181047 Jul 22 15:34 Alles drin teil 3.txt
+-rw-rw----. 1 u0_a263 media_rw    204056 Jul 22 16:37 Alles drin teil 4.txt
+-rwxrwx---. 1 u0_a263 media_rw  39257721 Sep 26 18:24 Altenpflege_mit_Minecraft_und_lokaler_KI.m4a
+-rwxrwx---. 1 u0_a263 media_rw  45455115 Jul 14 13:31 Altes_Smartphone_knackt_das_EU-KI-Gesetz.m4a
+-rw-rw----. 1 u0_a263 media_rw     56940 Apr 14  2026 An mich datein Google ki Injektion 7.sdocx
+-rw-rw----. 1 u0_a263 media_rw    357340 Jul 10 06:42 An mich datein mintest und bezeugung 4all 267s_260323_100032.txt
+-rwxrwx---. 1 u0_a263 media_rw  43162262 Oct 14 01:39 Analyse__Zemala_Superzelle.mp4
+-rw-rw----. 1 u0_a263 media_rw      4851 Aug  4 07:42 Andockblatt.pdf
+-rwxrwx---. 1 u0_a263 media_rw      7759 Aug 16 13:32 Anhang_x5f_1_x5f_Wirtschaftliche_x5f_Basis_x5f_FINAL_x5f_Neumann.pdf
+-rwxrwx---. 1 u0_a263 media_rw     30639 Aug 16 13:32 Anhang_x5f_2_x5f_Produktkonzept_x5f_Audit_x5f_Zelle_x5f_v01.pdf
+-rwxrwx---. 1 u0_a263 media_rw   1347156 Oct 23 18:30 Audio von Alexander Rossa - ZEMALA Core - Local-First Enterprise.oga
+-rw-rw----. 1 u0_a263 media_rw     88090 May 18 12:59 Begriffen 2_.txt
+-rw-rw----. 1 u0_a263 media_rw    353926 May 18 12:57 Begriffen_.txt
+-rw-rw----. 1 u0_a263 media_rw     10817 Aug 11 13:14 Bericht dings.txt
+-rw-rw----. 1 u0_a263 media_rw     22078 Aug  1 10:23 Biophotonik.txt
+-rw-rw----. 1 u0_a263 media_rw    298598 Nov  6 15:29 Bitch_260417_112915.txt
+-rw-rw----. 1 u0_a263 media_rw    226645 Jun  2 18:45 Bitte prüfen auch aucu_260602_184501.txt
+-rw-rw----. 1 u0_a263 media_rw    218448 Jun  2 18:44 Bitte prüfen auch_260602_184409.txt
+-rw-rw----. 1 u0_a263 media_rw    217127 Jun  2 18:39 Bitte prüfen_260602_183910.txt
+-rw-rw----. 1 u0_a263 media_rw     28269 Jun  1 12:30 Brief_Gewobau_Allee18-v2_260601_123004.pdf
+-rwxrwx---. 1 u0_a263 media_rw     29671 Jun 28 20:27 Brief_Landesjugendamt_Kiel-v1_260601_162558 (1).pdf
+-rw-rw----. 1 u0_a263 media_rw     29671 Jun  1 16:26 Brief_Landesjugendamt_Kiel-v1_260601_162558.pdf
+-rw-rw----. 1 u0_a263 media_rw     28617 Jun  1 12:24 Brief_Vermieter_Allee18_Final_vermieter__260601_122418.pdf
+-rw-rw----. 1 u0_a263 media_rw     83026 Sep  4 13:05 Businessplan_ZEMALA_Pre-Validation_v1.0.docx
+-rw-rw----. 1 u0_a263 media_rw      2153 Aug 28 14:28 CHANGELOG-1.md
+-rw-rw----. 1 u0_a263 media_rw      2153 Aug 28 14:28 CHANGELOG.md
+-rw-rw----. 1 u0_a263 media_rw     51261 Jun  9 15:20 Code_html.txt
+-rw-rw----. 1 u0_a263 media_rw     76620 Jun  8 14:56 Copilot mache html_260608_145653.txt
+-rw-rw----. 1 u0_a263 media_rw    123157 Jun  8 15:04 Copilot mache htmlyes yo_260608_150030.txt
+-rw-rw----. 1 u0_a263 media_rw    240190 Jun  8 15:18 Copilot machexxx html_260608_151826.txt
+-rw-rw----. 1 u0_a263 media_rw  10529706 Jul  2 02:48 DOC-20260702-WA0001.
+-rw-rw----. 1 u0_a263 media_rw     43102 Nov  7 15:58 Dann ma los.txt
+-rw-rw----. 1 u0_a263 media_rw     82695 May 27 18:31 Das muss raus.txt
+-rwxrwx---. 1 u0_a263 media_rw   4922758 Jun 10 17:36 Das_HYGMA-Siegel__Digitale_Hygiene.png
+-rwxrwx---. 1 u0_a263 media_rw  41186523 Aug 20 11:40 Das_Klapphandy_als_unbestechliche_KI-Festung.m4a
+-rwxrwx---. 1 u0_a263 media_rw  50273013 Aug  1 15:47 Das_Leuchten_der_Zellen_als_KI-Architektur.m4a
+-rwxrwx---. 1 u0_a263 media_rw  23532851 Sep  1 10:08 Das_Z_Flip3_als_unbestechliche_Wahrheitsmaschine.m4a
+-rwxrwx---. 1 u0_a263 media_rw  38990912 Nov  3 20:01 Das_kryptografische_KI-Betriebssystem_in_3D.m4a
+-rwxrwx---. 1 u0_a263 media_rw  49659462 Sep 29 18:42 Der_brutale_Krieg_gegen_winzige_Invasoren.m4a
+-rwxrwx---. 1 u0_a263 media_rw  42205832 Jul 18 19:17 Der_unbestechliche_Fahrtenschreiber_für_KI.m4a
+-rw-rw----. 1 u0_a263 media_rw     94220 Jul  2 21:50 Die neue.txt
+-rwxrwx---. 1 u0_a263 media_rw  43301338 Aug  8 09:41 Die_RIFRE-Methode_ordnet_KI_und_Alltag.m4a
+-rwxrwx---. 1 u0_a263 media_rw  37655508 Sep  1 10:22 Die_Zemala-Zelle_erzwingt_logische_Souveränität.m4a
+-rwxrwx---. 1 u0_a263 media_rw   5542301 Jun 19 19:53 Die_Zemala-Zwinge__Technischer_Haftungsschutz.png
+-rw-rw----. 1 u0_a263 media_rw    349998 Jul 29 19:27 Dings gpt.txt
+-rwxrwx---. 1 u0_a263 media_rw      2095 Sep  4 20:51 Dockerfile-zemala-v1.txt
+-rw-rw----. 1 u0_a263 media_rw     18911 Oct 17 10:25 Dossier ZEMALA Core für DQ Solutions.docx
+-rwxrwx---. 1 u0_a263 media_rw     39577 Jul 22 12:28 Drop-In-Hamburg-Systemanalyse (1).html
+-rwxrwx---. 1 u0_a263 media_rw     39577 Jul 22 12:11 Drop-In-Hamburg-Systemanalyse.html
+-rwxrwx---. 1 u0_a263 media_rw       206 Oct  6 23:36 EINMALIG_x5f_TERMUX.txt
+-rwxrwx---. 1 u0_a263 media_rw      2013 Oct  6 23:36 ERKLAERUNG_x5f_3_x5f_47_x5f_RHYTHMUS.txt
+-rwxrwx---. 1 u0_a263 media_rw  43705710 Jul 20 10:15 EU_AI_Act_als_wirtschaftlicher_Burggraben.m4a
+-rwxrwx---. 1 u0_a263 media_rw      4475 Sep  8 18:48 EVIDENCE_INVENTORY.md
+-rwxrwx---. 1 u0_a263 media_rw   7222311 Sep  1 11:19 Echter_Code_gegen_Compliance-Theater.png
+-rw-rw----. 1 u0_a263 media_rw     30799 Jun  9 19:09 Eigentlich basis.txt
+-rwxrwx---. 1 u0_a263 media_rw  47355530 Jul 14 13:30 Ein_Klapphandy_bändigt_die_KI_Giganten.m4a
+-rwxrwx---. 1 u0_a263 media_rw  45951265 Aug 27 11:18 Ein_Smartphone_als_unbestechlicher_Notar.m4a
+-rwxrwx---. 1 u0_a263 media_rw  37972350 Jul 10 16:15 Ein_digitales_Gewissen_namens_Marie.m4a
+drwxrws---. 2 u0_a263 media_rw      3452 Nov  8 10:16 Eingabe dings
+-rwxrwx---. 1 u0_a263 media_rw  27227486 Aug  1 15:47 Eiskalter_Klapphandy-Code_für_meinen_Sohn.m4a
+-rw-rw----. 1 u0_a263 media_rw     42766 Aug  3 18:55 Endlich gleich Meilenstein .txt
+-rwxrwx---. 1 u0_a263 media_rw       287 Nov  5 17:10 Erstelle eine zugänglichere Einleitung - Shared Copilot Response.txt
+-rwxrwx---. 1 u0_a263 media_rw  24434128 Sep 13 10:38 Euer_Vertrag_braucht_Veto_und_Kill-Switch.m4a
+-rwxrwx---. 1 u0_a263 media_rw      1354 Oct  6 23:36 FIX_x5f_ANLEITUNG.txt
+-rw-rw----. 1 u0_a263 media_rw     67320 Aug  3 21:39 Feddisch.txt
+-rw-rw----. 1 u0_a263 media_rw     18503 Aug 16 16:26 Genervt .txt
+-rw-rw----. 1 u0_a263 media_rw     55937 Jul  9 17:19 Gesendet Emails ohne bilder.txt
+-rw-rw----. 1 u0_a263 media_rw  41964349 Jul  9 17:18 Gesendet-emails pdf.pdf
+-rw-rw----. 1 u0_a263 media_rw    119397 Nov  6 18:39 Gpt Meta Alex Teilnehmer .txt
+-rwxrwx---. 1 u0_a263 media_rw  49725201 Jul  3 10:31 Haftungssichere_KI_aus_der_Hosentasche.m4a
+-rwxrwx---. 1 u0_a263 media_rw  51488908 Jul 12 12:41 Haftungssichere_KI_durch_lokale_Smartphone-Kryptografie.m4a
+-rwxrwx---. 1 u0_a263 media_rw         0 Nov  4 00:38 Heim
+-rw-rw----. 1 u0_a263 media_rw      6108 May 27 12:02 Heute Tag danach_260527_120226.txt
+-rw-rw----. 1 u0_a263 media_rw     12853 Oct  1 17:21 IHK_EVIDENZREKONSTRUKTION_2026-10-05.md
+-rw-rw----. 1 u0_a263 media_rw     22669 Jun 19 21:37 Ich mich schulen_1.txt
+-rw-rw----. 1 u0_a263 media_rw     22669 Jun 19 15:15 Ich mich schulen_260619_151537.txt
+-rw-rw----. 1 u0_a263 media_rw    357517 Aug 21 17:16 Ich suche stresstest .txt
+-rw-rw----. 1 u0_a263 media_rw     11629 Nov 15 07:13 Ideen Bidirektional .txt
+-rw-rw----. 1 u0_a263 media_rw       343 Jun 29 12:31 Indexx.html
+-rwxrwx---. 1 u0_a263 media_rw   5147213 Jun 19 19:48 Infografik__Pfad_der_unbestechlichen_Wahrheit.png
+-rw-rw----. 1 u0_a263 media_rw   1300371 Aug 23 10:01 K1_revised_The_Einstein_Test_and_Beyond__The_Archi_260823_100134.pdf
+-rwxrwx---. 1 u0_a263 media_rw  45523843 Jul 13 11:12 KI-Haftungsschutz_vom_Klapphandy_statt_Silicon_Valley (1).m4a
+-rwxrwx---. 1 u0_a263 media_rw  49156473 Aug 26 10:24 KI-Halluzinationen_per_Smartphone_mathematisch_beweisen.m4a
+-rwxrwx---. 1 u0_a263 media_rw  26241794 Aug 19 12:33 KI-Kontrolle_durch_Kybernetik_und_Minetest (1).m4a
+-rw-rw----. 1 u0_a263 media_rw     61851 Nov  6 12:45 Kann nicht mehr .txt
+-rwxrwx---. 1 u0_a263 media_rw  32880174 Jul 24 13:34 Klapphandy_überlistet_die_deutsche_Pflegebürokratie.m4a
+-rw-rw----. 1 u0_a263 media_rw    122057 Sep  9 17:32 Kooperationsvertrag_ZEMALA_V2 (1).pdf
+-rw-rw----. 1 u0_a263 media_rw    249143 Sep 10 08:05 Kooperationsvertrag_ZEMALA_V3.pdf
+-rwxrwx---. 1 u0_a263 media_rw  44637507 Sep  1 11:18 Kryptografische_Beweise_beenden_die_KI-Lava-Logik.m4a
+-rwxrwx---. 1 u0_a263 media_rw   3735114 Jul 29 11:08 Kryptografische_Ledger_beenden_den_KI-Blindflug.m4a
+-rwxrwx---. 1 u0_a263 media_rw  22937977 Jul 29 11:08 Kryptografische_Wahrheit_statt_probabilistisches_Gas.m4a
+-rw-rw----. 1 u0_a263 media_rw     47370 Jun 11 15:55 Kurz vor Geburt_260611_155513.txt
+-rwxrwx---. 1 u0_a263 media_rw       896 Sep  4 20:48 LICENSE.txt
+-rwxrwx---. 1 u0_a263 media_rw  46736003 Jul 14 13:30 Logik-Samen_gegen_Pflege-Bürokratie_im_Klapphandy.m4a
+-rwxrwx---. 1 u0_a263 media_rw  38934990 Aug 22 18:21 Lokale_kryptografische_Beweise_für_rechtssichere_KI.m4a
+-rwxrwx---. 1 u0_a263 media_rw      3472 Sep 27 15:59 MDK_PRUEFBERICHT_Dings,dings.pdf
+-rwxrwx---. 1 u0_a263 media_rw      3546 Oct 26 20:38 MDK_PRUEFBERICHT_Dingsdings (1).pdf
+-rwxrwx---. 1 u0_a263 media_rw      3538 Oct 25 13:06 MDK_PRUEFBERICHT_Dingsdings.pdf
+-rwxrwx---. 1 u0_a263 media_rw      3428 Sep 18 09:22 MDK_PRUEFBERICHT_Mueller, Max (1).pdf
+-rwxrwx---. 1 u0_a263 media_rw      3382 Sep 27 15:36 MDK_PRUEFBERICHT_Mueller, Max (2).pdf
+-rwxrwx---. 1 u0_a263 media_rw      4928 Sep 27 15:50 MDK_PRUEFBERICHT_Mueller, Max (3).pdf
+-rwxrwx---. 1 u0_a263 media_rw      3410 Sep 18 09:22 MDK_PRUEFBERICHT_Mueller, Max.pdf
+-rwxrwx---. 1 u0_a263 media_rw      5030 Oct 29 13:08 MDK_PRUEFBERICHT_MuellerMax.pdf
+-rw-rw----. 1 u0_a263 media_rw     87748 Aug 15 09:47 Maaaaaaan.txt
+-rw-rw----. 1 u0_a263 media_rw     63541 Aug 15 09:19 Maaaan.txt
+-rwxrwx---. 1 u0_a263 media_rw      1137 Nov  4 00:39 Maddy_x5f_370K_x5f_TikTok.txt
+-rwxrwx---. 1 u0_a263 media_rw  39962410 Aug 26 10:24 Manipulationssichere_KI_auf_dem_alten_Klapphandy.m4a
+drwxrws---. 2 u0_a263 media_rw      3452 Jun 28 22:38 Marie
+-rw-rw----. 1 u0_a263 media_rw     49517 May 31 15:51 Master_Spezifikation_Reallabor_Allee_18_V4_260531_155049.pdf
+-rw-rw----. 1 u0_a263 media_rw     49517 May 31 19:51 Master_Spezifikation_Reallabor_Allee_18_V4_260531_195142.pdf
+-rw-rw----. 1 u0_a263 media_rw     31026 Jul 20 09:00 Master_Spezifikation_Reallabor_Allee_18_V5_Kompakt_260531_195239-1.pdf
+-rw-rw----. 1 u0_a263 media_rw     31026 May 31 19:52 Master_Spezifikation_Reallabor_Allee_18_V5_Kompakt_260531_195239.pdf
+drwxrws---. 2 u0_a263 media_rw    118784 Nov 13 09:15 Meta AI
+-rw-rw----. 1 u0_a263 media_rw    346552 Nov  3 16:42 Meta_AI_882313163_1155556970303978_5125099790909628878_n_20261103_164227.webp
+-rw-rw----. 1 u0_a263 media_rw    301810 Nov  3 17:12 Meta_AI_882861541_1586504696133407_6653586938376033967_n_20261103_171159.webp
+-rw-rw----. 1 u0_a263 media_rw    301810 Nov  3 17:42 Meta_AI_882861541_1586504696133407_6653586938376033967_n_20261103_174232.webp
+-rw-rw----. 1 u0_a263 media_rw    248878 Nov  3 16:42 Meta_AI_885670047_1442309452294575_1530337360881881750_n_20261103_164235.webp
+-rw-rw----. 1 u0_a263 media_rw    335747 Nov  6 05:06 Meta_AI_890551130_1041966405392192_411509574252170778_n_20261106_050643.webp
+-rw-rw----. 1 u0_a263 media_rw         0 Nov 12 20:23 Meta_AI_901025457_2715477368895659_1293193442739128419_n_20261112_202341.webp
+-rw-rw----. 1 u0_a263 media_rw         0 Nov 13 05:56 Meta_AI_906370284_1138503005215995_1241730318803424020_n_20261113_055608.webp
+-rw-rw----. 1 u0_a263 media_rw         0 Nov 13 05:56 Meta_AI_906370284_1138503005215995_1241730318803424020_n_20261113_055615.webp
+-rw-rw----. 1 u0_a263 media_rw         0 Nov 12 20:23 Meta_AI_906733446_1565994965247546_4737386390062172645_n_20261112_202358.webp
+-rw-rw----. 1 u0_a263 media_rw         0 Nov 15 02:05 Meta_AI_907277258_2217615275805540_2751184598230298483_n_20261115_020539.webp
+-rw-rw----. 1 u0_a263 media_rw         0 Nov 15 01:56 Meta_AI_907303377_2198976011496320_7985013661891002977_n_20261115_015608.webp
+-rw-rw----. 1 u0_a263 media_rw         0 Nov 15 02:05 Meta_AI_907485558_1411131307463965_6468814512807982887_n_20261115_020530.webp
+-rw-rw----. 1 u0_a263 media_rw         0 Nov 15 06:35 Meta_AI_907687466_1123033787094009_1135024871789761664_n_20261115_063541.jpg
+-rw-rw----. 1 u0_a263 media_rw         0 Nov 15 02:05 Meta_AI_907892776_1858696798589437_7294777559012697885_n_20261115_020509.webp
+-rw-rw----. 1 u0_a263 media_rw         0 Nov 15 02:05 Meta_AI_909495796_1450324933135191_2791324803623403464_n_20261115_020523.webp
+-rw-rw----. 1 u0_a263 media_rw         0 Nov 15 02:04 Meta_AI_910054235_1888082069217475_4151831661227332768_n_20261115_020457.webp
+-rw-rw----. 1 u0_a263 media_rw         0 Nov 15 02:05 Meta_AI_910848422_1712054707214905_2578884513362088344_n_20261115_020502.webp
+-rw-rw----. 1 u0_a263 media_rw         0 Nov 15 02:05 Meta_AI_911226838_1155293173699781_2189604759542265696_n_20261115_020547.webp
+-rw-rw----. 1 u0_a263 media_rw         0 Nov 15 02:19 Meta_AI_AQNIcuG-TzNHt89DrhAd3j1BvFLTdvvEo7ifAe1GwJptmJpicoQmcw0bbvhD4DXZaoq7vS6RN5CWYcqcR3OiQln4_20261115_021928.webp
+-rw-rw----. 1 u0_a263 media_rw    894361 Nov  4 11:57 Meta_AI_photo1142664742150877162_20261104_115704.jpeg
+-rw-rw----. 1 u0_a263 media_rw    515612 Nov  4 11:57 Meta_AI_photo2556555057372674298_20261104_115705.jpeg
+-rw-rw----. 1 u0_a263 media_rw    395211 Nov  4 11:57 Meta_AI_photo2619999973369047614_20261104_115706.jpeg
+-rw-rw----. 1 u0_a263 media_rw    297507 Nov  4 11:57 Meta_AI_photo9110387111842568903_20261104_115703.jpeg
+-rw-rw----. 1 u0_a263 media_rw         0 Nov 15 03:01 Meta_AI_wechselbild_vier_farben_gold_20261115_030133.png
+-rw-rw----. 1 u0_a263 media_rw         0 Nov 15 03:01 Meta_AI_wechselbild_vier_farben_gold_20261115_030138.png
+-rwxrwx---. 1 u0_a263 media_rw  29153300 Sep 26 17:32 Millionen-Serverfarmen_kaufen_und_sofort_zerlegen.m4a
+-rw-rw----. 1 u0_a263 media_rw     46053 Jul 10 06:41 Minetest vielleicht.txt
+-rw-rw----. 1 u0_a263 media_rw    160892 Jul 10 06:40 Minetest_vieleicht richtige datei.txt
+-rw-rw----. 1 u0_a263 media_rw      7352 Jun 28 23:15 Mit Claude ai_260628_231536.txt
+-rw-rw----. 1 u0_a263 media_rw     28270 May 31 19:56 Mitteilung_Vermieter_Allee18_vermieter_260531_195613.pdf
+-rw-rw----. 1 u0_a263 media_rw     25276 Jun  1 16:59 Navel .pdf
+-rwxrwx---. 1 u0_a263 media_rw       725 Nov  4 00:39 NetworkChuck.txt
+-rw-rw----. 1 u0_a263 media_rw    100718 Jun 13 13:33 Notebook lm .txt
+-rw-rw----. 1 u0_a263 media_rw 111117367 Jun  8 14:12 Notebook lm output _260608_140511.pdf
+-rw-rw----. 1 u0_a263 media_rw    224330 Jun  8 14:08 Notebook lm output _260608_140511.txt
+-rw-rw----. 1 u0_a263 media_rw    244326 Aug 14 14:46 NotebookLM Gnosis .txt
+-rw-rw----. 1 u0_a263 media_rw        59 May 18 14:55 Notes2notebook lm.txt
+-rw-rw----. 1 u0_a263 media_rw    960867 Jun  4 15:06 Notes_260604_150457.pdf
+-rw-rw----. 1 u0_a263 media_rw       468 Nov  5 17:27 One.txt
+-rwxrwx---. 1 u0_a263 media_rw       562 Sep 27 15:58 PFLEGE_BERICHT_Dings,dings.md
+-rwxrwx---. 1 u0_a263 media_rw       658 Oct 26 20:38 PFLEGE_BERICHT_Dingsdings (1).md
+-rwxrwx---. 1 u0_a263 media_rw       658 Oct 25 13:06 PFLEGE_BERICHT_Dingsdings.md
+-rwxrwx---. 1 u0_a263 media_rw       476 Sep 27 15:36 PFLEGE_BERICHT_Mueller, Max (1).md
+-rwxrwx---. 1 u0_a263 media_rw      1389 Sep 27 15:50 PFLEGE_BERICHT_Mueller, Max (2).md
+-rwxrwx---. 1 u0_a263 media_rw       497 Sep 18 09:05 PFLEGE_BERICHT_Mueller, Max.md
+-rwxrwx---. 1 u0_a263 media_rw      1540 Oct 29 13:08 PFLEGE_BERICHT_MuellerMax.md
+-rw-rw----. 1 u0_a263 media_rw    322477 May 14  2026 Paar Tränen 2.txt
+-rw-rw----. 1 u0_a263 media_rw     55020 May 25 22:55 Pass auf.txt
+-rw-rw----. 1 u0_a263 media_rw      1637 Nov  6 15:40 Payload .txt
+-rw-rw----. 1 u0_a263 media_rw     25034 Aug 24 10:56 Pilot-SOP.html
+-rw-rw----. 1 u0_a263 media_rw     56182 Jul 31 10:14 Produkt.html
+-rw-rw----. 1 u0_a263 media_rw     67287 Jul 30 20:27 Produkt1.txt
+-rw-rw----. 1 u0_a263 media_rw     97493 Jul 30 21:11 Produktx.txt
+-rwxrwx---. 1 u0_a263 media_rw      2933 Sep  4 20:47 README.md
+-rwxrwx---. 1 u0_a263 media_rw      2564 Nov  4 08:45 README_x5f_V1_x5f_Integration (1).md
+-rwxrwx---. 1 u0_a263 media_rw      2564 Nov  4 08:39 README_x5f_V1_x5f_Integration.md
+-rw-rw----. 1 u0_a263 media_rw     51261 Jun 25 12:47 Ratgeber code1.txt
+-rwxrwx---. 1 u0_a263 media_rw     41277 Oct 21 10:21 React Artifact
+-rwxrwx---. 1 u0_a263 media_rw    130311 Nov  4 00:35 React Artifact (1)
+-rw-rw----. 1 u0_a263 media_rw    398371 Aug 30 12:48 React Artifact(1).PDF
+-rw-rw----. 1 u0_a263 media_rw    290962 Aug 30 13:07 React Artifact(2).PDF
+-rw-rw----. 1 u0_a263 media_rw     94953 Nov  5 18:49 React Artifact(3).PDF
+-rw-rw----. 1 u0_a263 media_rw     95412 Nov  5 18:52 React Artifact(3)PDF_261105_185246.pdf
+-rw-rw----. 1 u0_a263 media_rw    212647 Nov  6 06:32 React Artifact(4).PDF
+-rw-rw----. 1 u0_a263 media_rw    213242 Nov  6 06:34 React Artifact(4)PDF_261106_063407.pdf
+-rw-rw----. 1 u0_a263 media_rw   1570952 Nov  6 01:48 React Artifact(6)PDF_261106_014743.pdf
+-rw-rw----. 1 u0_a263 media_rw    478370 Aug 29 14:58 React Artifact.PDF
+-rw-rw----. 1 u0_a263 media_rw      2479 Jun  4 15:09 Reallabor_Allee18_Kostenstruktur.pdf
+-rwxrwx---. 1 u0_a263 media_rw   6331722 Sep  4 20:22 Rekonstruktion_der_KI-Systemarchitektur.png
+-rw-rw----. 1 u0_a263 media_rw    186653 May 18 15:52 Rep1_260518_155157.txt
+-rw-rw----. 1 u0_a263 media_rw    228395 May 18 15:52 Rep2_260518_155222.txt
+-rw-rw----. 1 u0_a263 media_rw    139559 May 18 15:52 Rep3_260518_155243.txt
+-rw-rw----. 1 u0_a263 media_rw    281809 May 18 16:01 Rep4_260518_160058.txt
+-rw-rw----. 1 u0_a263 media_rw    265846 May 18 16:01 Rep5_260518_160118.txt
+-rw-rw----. 1 u0_a263 media_rw      6380 May 18 16:29 Rep6_260518_162942.txt
+-rw-rw----. 1 u0_a263 media_rw     53989 Aug 20 23:49 Resonet.txt
+-rwxrwx---. 1 u0_a263 media_rw      2421 Jun 28 22:38 START-HIER.txt
+-rw-rw----. 1 u0_a263 media_rw     18793 May 26 18:38 Schade alles _260526_183831.txt
+-rwxrwx---. 1 u0_a263 media_rw    969622 Feb 20  2026 Screenshot_20260220_070331_Google Cloud.jpg
+-rwxrwx---. 1 u0_a263 media_rw    335373 Feb 25  2026 Screenshot_20260225_011213_Chrome.jpg
+-rwxrwx---. 1 u0_a263 media_rw    664397 Mar 11  2026 Screenshot_20260311_113515_Google.jpg
+-rwxrwx---. 1 u0_a263 media_rw    446295 Mar 11  2026 Screenshot_20260311_113759_Google.jpg
+-rwxrwx---. 1 u0_a263 media_rw    627437 Mar 11  2026 Screenshot_20260311_114507_Google.jpg
+-rwxrwx---. 1 u0_a263 media_rw    382251 Mar 11  2026 Screenshot_20260311_115317_Google.jpg
+-rwxrwx---. 1 u0_a263 media_rw    366760 Mar 11  2026 Screenshot_20260311_115324_Google.jpg
+-rwxrwx---. 1 u0_a263 media_rw   1423789 Mar 11  2026 Screenshot_20260311_162840_Chrome.jpg
+-rwxrwx---. 1 u0_a263 media_rw    699898 Apr 12  2026 Screenshot_20260412_022411_Termux.jpg
+-rwxrwx---. 1 u0_a263 media_rw    578525 Apr 12  2026 Screenshot_20260412_022513_Termux.jpg
+-rwxrwx---. 1 u0_a263 media_rw     41004 Aug  8 16:11 Seminarkonzept_IHKLW_Seminar2_V1.docx.txt
+-rwxrwx---. 1 u0_a263 media_rw     40816 Aug  7 15:27 Seminarkonzept_IHKLW_V2_5_final.docx (1).txt
+-rwxrwx---. 1 u0_a263 media_rw      9783 Aug  8 16:16 Seminarkonzept_IHK_LW_Seminar2_V1 (1).pdf
+-rwxrwx---. 1 u0_a263 media_rw      9771 Aug  9 19:19 Seminarkonzept_IHK_LW_Seminar2_V2.pdf
+-rwxrwx---. 1 u0_a263 media_rw      4919 Aug  9 19:26 Seminarkonzept_IHK_LW_Seminar2_V2_FINAL (1).pdf
+-rwxrwx---. 1 u0_a263 media_rw     10441 Aug 10 09:28 Seminarkonzept_IHK_LW_Seminar2_V3_VOLL.pdf
+-rw-rw----. 1 u0_a263 media_rw     10569 Aug 29 15:04 Seminarkonzept_IHK_LW_Seminar2_V3_VOLL_260829_150428.pdf
+-rwxrwx---. 1 u0_a263 media_rw       643 Nov  4 00:39 SmartHome_x5f_yourself_x5f_35K.txt
+-rwxrwx---. 1 u0_a263 media_rw  11551174 Aug  7 17:04 So_dirigierst_du_deinen_KI-Vogelschwarm.m4a
+-rw-rw----. 1 u0_a263 media_rw     87262 Aug 21 18:22 Sowas .txt
+-rw-rw----. 1 u0_a263 media_rw     67389 Jul  3 14:43 Spec1+2+contract+build+_260703_144302.txt
+-rw-rw----. 1 u0_a263 media_rw     69774 Jul  3 14:52 Spec1+2+contract+build+guided links.txt
+-rw-rw----. 1 u0_a263 media_rw     27698 Aug 22 12:03 Spiralanalyse_250910_085225.sdocx
+-rw-rw----. 1 u0_a263 media_rw     26247 Aug 22 12:03 Spiralhelix_250903_114659.sdocx
+-rw-rw----. 1 u0_a263 media_rw     79432 May 27 17:51 Stellung echt echt muss leider vorab raus _.txt
+-rw-rw----. 1 u0_a263 media_rw     36040 May 27 16:03 Stellung echt muss leider vorab raus _echt.txt
+-rw-rw----. 1 u0_a263 media_rw  15688321 May 27 21:52 Stellung muss leider vorab leider raus _260527_215046.pdf
+-rw-rw----. 1 u0_a263 media_rw  16091847 May 27 21:46 Stellung muss leider vorab raus _260527_182012.pdf
+-rw-rw----. 1 u0_a263 media_rw     28265 May 26 20:04 Stellung muss leider vorab raus_260526_200436.txt
+-rw-rw----. 1 u0_a263 media_rw     26455 May 27 14:01 Stellungnahme nicht roh_260527_140111.txt
+-rwxrwx---. 1 u0_a263 media_rw     23448 Oct 14 00:11 Superzelle_App_Prototype.html
+-rwxrwx---. 1 u0_a263 media_rw     17485 Oct 14 00:20 Superzelle_App_v2_Warmversion.html
+-rwxrwx---. 1 u0_a263 media_rw     16891 Oct 14 00:45 Superzelle_FirstContact.html
+-rwxrwx---. 1 u0_a263 media_rw     28464 Oct 14 01:36 Superzelle_v1.0_Complete.html
+-rw-rw----. 1 u0_a263 media_rw     87262 Aug 21 18:45 Termux Daten n_260821_184510.txt
+-rw-rw----. 1 u0_a263 media_rw     12030 Aug 14 12:09 Termux NotebookLM .txt
+-rw-rw----. 1 u0_a263 media_rw     86710 Aug 14 09:37 Termux daten.txt
+-rw-rw----. 1 u0_a263 media_rw      9852 Jun  2 18:40 Termux home glaub_260602_184019.txt
+-rw-rw----. 1 u0_a263 media_rw     11166 Jul 17 16:29 Termuxx_260717_162945.txt
+-rw-rw----. 1 u0_a263 media_rw    210911 Jul 17 16:34 Termuxxx_260717_163413.txt
+-rw-rw----. 1 u0_a263 media_rw      2114 May 19 17:02 Trigger Erinnerung schätzelke_.txt
+-rw-rw----. 1 u0_a263 media_rw    354330 Jun  2 18:42 Trigger Erinnerung schätzelke_260519_173706.txt
+-rw-rw----. 1 u0_a263 media_rw    138254 Aug 21 18:13 Tzz_260821_181300.txt
+-rwxrwx---. 1 u0_a263 media_rw  29713170 Aug 22 18:22 Unbestechliche_KI_Beweise_statt_Narrative_Inflation.m4a
+-rwxrwx---. 1 u0_a263 media_rw  34214101 Jul 24 13:01 Unbestechliche_Pflegeberichte_für_das_Jugendamt.m4a
+-rw-rw----. 1 u0_a263 media_rw     25973 Nov 10 16:00 Unternehmen .txt
+-rw-rw----. 1 u0_a263 media_rw    405298 Sep  1 19:15 Untersuchen bitte.txt
+-rw-rw----. 1 u0_a263 media_rw     15511 Aug 10 20:47 V100.txt
+-rwxrwx---. 1 u0_a263 media_rw  40739562 Aug 11 10:22 Verlässliche_KI-Prozesse_durch_die_Lochkarten-Logik.m4a
+-rwxrwx---. 1 u0_a263 media_rw     11214 Oct  9 16:16 Versorgungslotse_Landingpage.html
+-rwxrwx---. 1 u0_a263 media_rw     35832 Sep  6 23:05 Versorgungslotse_x5f_SH_x5f_Arbeitsmappe.html
+-rwxrwx---. 1 u0_a263 media_rw     34703 Sep  6 23:35 Versorgungslotse_x5f_SH_x5f_Final.html
+-rwxrwx---. 1 u0_a263 media_rw     29945 Sep  6 23:10 Versorgungslotse_x5f_SH_x5f_V2.html
+-rwxrwx---. 1 u0_a263 media_rw     29121 Sep  6 23:36 Versorgungslotse_x5f_SH_x5f_Verhoer_x5f_V3.html
+-rwxrwx---. 1 u0_a263 media_rw   5384323 Sep 30 16:43 Viren,_Bakterien_und_Immunabwehr.png
+-rwxrwx---. 1 u0_a263 media_rw   5932643 Nov  8 11:00 Vogelschwarm-Modell_für_Multi-Agenten-Orchestrierung.png
+-rwxrwx---. 1 u0_a263 media_rw  46683711 Aug  8 09:41 Vom_KI-Chaos_zur_souveränen_Chat-Orchestrierung.m4a
+-rw-rw----. 1 u0_a263 media_rw    205657 Jul 22 12:41 Von meta ai dazu.txt
+-rwxrwx---. 1 u0_a263 media_rw      3850 Oct  6 23:36 WAS_x5f_DU_x5f_TUN_x5f_SOLST_x5f_FALLS_x5f_DU_x5f_DINGS_x5f_VERPASST.txt
+-rwxrwx---. 1 u0_a263 media_rw      2083 Oct  6 23:36 WO_x5f_AUSFUEHREN_x5f_AM_x5f_BESTEN.txt
+-rw-rw----. 1 u0_a263 media_rw      3177 Jun  4 12:54 WTSH_1Pager_Allee18.pdf
+-rw-rw----. 1 u0_a263 media_rw     54633 May 16  2026 Was anderes.txt
+-rw-rw----. 1 u0_a263 media_rw    326643 May 16  2026 Was das_.txt
+-rw-rw----. 1 u0_a263 media_rw    357504 Nov 14 18:12 Wende zemala an 1.txt
+-rw-rw----. 1 u0_a263 media_rw     40005 Nov 14 18:13 Wende zemala an 2.txt
+-rw-rw----. 1 u0_a263 media_rw    266121 Nov 14 17:58 Wende zemala an.txt
+-rw-rw----. 1 u0_a263 media_rw    152569 Aug  3 17:47 Wenn nix zu tun ist dann weiter mit dem naechsten.txt
+-rwxrwx---. 1 u0_a263 media_rw  48292665 Jul 25 19:08 Wie_Minetest_den_KI-Kontrollverlust_stoppt.m4a
+-rwxrwx---. 1 u0_a263 media_rw  11501287 Oct 14 01:39 Wie_Superzelle_aus_Chaos_strukturierte_Projekte_baut.mp4
+-rwxrwx---. 1 u0_a263 media_rw  41542976 Jul 23 15:36 Wie_Wilster_die_KI-Giganten_bändigt (1).m4a
+-rwxrwx---. 1 u0_a263 media_rw   5501312 Nov  6 08:45 Wie_ZEMALA_die_KI_bändigt.mp4
+-rwxrwx---. 1 u0_a263 media_rw  44488846 Aug  3 19:14 Wie_Zell-Leuchten_Software_unhackbar_macht.m4a
+-rwxrwx---. 1 u0_a263 media_rw  13451793 Sep  8 18:10 Wie_Zemala_Core_KI-Halluzinationen_stoppt.mp4
+-rwxrwx---. 1 u0_a263 media_rw   9222903 Nov  6 09:07 Wie_Zemala_der_KI_ein_echtes_Gedächtnis_gibt.mp4
+-rwxrwx---. 1 u0_a263 media_rw  12257159 Sep  4 20:25 Wie_der_ZEMALA-Datenfluss_arbeitet.mp4
+-rwxrwx---. 1 u0_a263 media_rw   6492531 Sep  8 18:36 Wie_ein_Hash_KI-Halluzinationen_stoppt.mp4
+-rw-rw----. 1 u0_a263 media_rw      9600 May 21 16:23 Woody_260521_162325.txt
+-rw-rw----. 1 u0_a263 media_rw     76454 Jul 28 09:17 Youtube video.txt
+-rwxrwx---. 1 u0_a263 media_rw    241569 Oct 10 15:07 ZEMALA CORE - B2B Master Executive Dossier & Trillion Model.pdf
+-rwxrwx---. 1 u0_a263 media_rw     25107 Oct 22 19:48 ZEMALA CORE - Spatial HMI Control Center (1).html
+-rwxrwx---. 1 u0_a263 media_rw     25107 Oct 22 19:47 ZEMALA CORE - Spatial HMI Control Center.html
+-rwxrwx---. 1 u0_a263 media_rw     47727 Oct 22 19:53 ZEMALA CORE Enterprise Spatial Workspace.html
+-rw-rw----. 1 u0_a263 media_rw    244906 Aug 29 12:56 ZEMALA Pilot-SOP v1.0 — Audit-Zelle v0.PDF
+-rwxrwx---. 1 u0_a263 media_rw     31745 Nov  8 12:54 ZEMALA Stufe 3_4 Gateway.html
+-rwxrwx---. 1 u0_a263 media_rw     10083 Nov 13 05:49 ZEMALA vs. Industrie – Architekturvergleich.html
+-rwxrwx---. 1 u0_a263 media_rw      2827 Nov 13 05:49 ZEMALA vs. Industrie – Architekturvergleich.md
+-rwxrwx---. 1 u0_a263 media_rw      5148 Nov  6 06:55 ZEMALA · Evidence Chain (1).html
+-rwxrwx---. 1 u0_a263 media_rw      5148 Nov  6 06:56 ZEMALA · Evidence Chain (2).html
+-rwxrwx---. 1 u0_a263 media_rw      5148 Nov  6 06:55 ZEMALA · Evidence Chain.html
+-rwxrwx---. 1 u0_a263 media_rw      3081 Oct 10 12:51 ZEMALA_1500EUR_PILOT_AUDIT_CHECKLIST.md
+-rwxrwx---. 1 u0_a263 media_rw      1989 Oct 10 12:51 ZEMALA_1500EUR_PILOT_AUDIT_RECHNUNG_MUSTER.md
+-rw-rw----. 1 u0_a263 media_rw      1002 Sep  1 16:31 ZEMALA_AUDIT_REPORT.md
+-rwxrwx---. 1 u0_a263 media_rw     25922 Oct 10 12:22 ZEMALA_B2B_COMPLIANCE_DATENBLATT_2026.pdf
+-rwxrwx---. 1 u0_a263 media_rw   4967488 Sep  1 11:18 ZEMALA_Core__Unbestechliche_Edge-Architektur.png
+-rwxrwx---. 1 u0_a263 media_rw      4751 Oct 10 12:22 ZEMALA_DIENSTLEISTUNGEN_LINKEDIN_2026.md
+-rwxrwx---. 1 u0_a263 media_rw     21382 Oct 13 11:09 ZEMALA_Dashboard_HMI.html
+-rwxrwx---. 1 u0_a263 media_rw      5981 Sep 14 10:55 ZEMALA_EPISTEMIC_SSOT_PARADIGM.md
+-rwxrwx---. 1 u0_a263 media_rw     56968 Jun 11 19:20 ZEMALA_Expose_V3_navelrobotics.txt
+-rwxrwx---. 1 u0_a263 media_rw     49037 Jun 11 18:56 ZEMALA_Expose_navelrobotics.html
+-rwxrwx---. 1 u0_a263 media_rw      5499 Sep 14 10:55 ZEMALA_GENESIS_ARCHAEOLOGY.md
+-rwxrwx---. 1 u0_a263 media_rw      9687 Oct 11 19:21 ZEMALA_GESAMTSYNTHESE_ALLER_INSTANZEN_2026.pdf
+-rwxrwx---. 1 u0_a263 media_rw    175644 Oct 13 12:38 ZEMALA_Hunderunde_minimal (1).html
+-rwxrwx---. 1 u0_a263 media_rw    177767 Oct 13 18:50 ZEMALA_Hunderunde_minimal (2).html
+-rwxrwx---. 1 u0_a263 media_rw    175569 Oct 13 11:33 ZEMALA_Hunderunde_minimal.html
+-rwxrwx---. 1 u0_a263 media_rw      4890 Sep 13 12:08 ZEMALA_IP_PROTECTION_DIRECTIVE.md
+-rwxrwx---. 1 u0_a263 media_rw     26678 Sep 30 13:54 ZEMALA_Krankenhaus_Winsen_Dashboard.html
+-rwxrwx---. 1 u0_a263 media_rw      6966 Sep 17 16:57 ZEMALA_MASTER_ASSEMBLY_V3.md
+-rwxrwx---. 1 u0_a263 media_rw      1084 Sep 14 10:55 ZEMALA_MASTER_FOUNDATION.jsonl.txt
+-rwxrwx---. 1 u0_a263 media_rw      3906 Oct 10 12:51 ZEMALA_MUSTERRECHNUNG_PILOT_AUDIT_2026.pdf
+-rwxrwx---. 1 u0_a263 media_rw    201029 Oct 21 21:08 ZEMALA_Mittelverwendung_Backlog_DETAIL-1.pdf
+-rw-rw----. 1 u0_a263 media_rw    190450 Oct 21 19:31 ZEMALA_Mittelverwendung_Backlog_DETAIL_261021_193103.pdf
+-rwxrwx---. 1 u0_a263 media_rw      3280 Sep 14 12:22 ZEMALA_ORCHESTRA_ROLES_V2.md
+-rwxrwx---. 1 u0_a263 media_rw      6821 Oct 10 12:50 ZEMALA_PILOT_AUDIT_ANGEBOT_UND_CHECKLISTE_2026.pdf
+-rwxrwx---. 1 u0_a263 media_rw      8571 Oct 10 13:07 ZEMALA_POSITIONIERUNG_HOMEPAGE_VS_SSOT_2026.pdf
+-rwxrwx---. 1 u0_a263 media_rw     48521 Oct  1 13:11 ZEMALA_Qualifikationsmodell (1).html
+-rwxrwx---. 1 u0_a263 media_rw     48521 Oct  1 13:11 ZEMALA_Qualifikationsmodell.html
+-rwxrwx---. 1 u0_a263 media_rw      1737 Sep 14 12:57 ZEMALA_STATE.md
+-rwxrwx---. 1 u0_a263 media_rw  22424900 Sep 26 17:34 ZEMALA_Sovereign_AI_Infrastructure.pdf
+-rw-rw----. 1 u0_a263 media_rw    513108 Oct 21 09:51 ZEMALA_Test_Kit_Detail_AG_261021_095059.pdf
+-rw-rw----. 1 u0_a263 media_rw     72293 Oct 10 15:23 ZEMALA_Trillionenmodell_Positionierung.pdf
+-rwxrwx---. 1 u0_a263 media_rw  57283831 Nov  3 20:14 ZEMALA__DSGVO_zum_3D-Raum.mp4
+-rwxrwx---. 1 u0_a263 media_rw   4634748 Sep 26 17:37 ZEMALA__Dezentrale_KI-Infrastruktur_Logik (1).png
+-rwxrwx---. 1 u0_a263 media_rw   4634748 Sep 26 17:37 ZEMALA__Dezentrale_KI-Infrastruktur_Logik.png
+-rwxrwx---. 1 u0_a263 media_rw   5422949 Sep  4 20:12 ZEMALA__Die_Ordnung_der_Gültigkeit.png
+-rwxrwx---. 1 u0_a263 media_rw  40169659 Nov  3 20:10 ZEMALA__Souveräner_Agent.mp4
+-rwxrwx---. 1 u0_a263 media_rw   4060087 Sep 18 08:33 ZEMALA_fliegende_pflege.pdf
+-rw-rw----. 1 u0_a263 media_rw    109981 Oct  9 18:15 ZEMALA_vs_LOKI_Tabelle_Jannik.png
+-rwxrwx---. 1 u0_a263 media_rw      6492 Nov  4 10:01 ZEMALA_x5f_BESTANDSREKONSTRUKTION_x5f_7_x5f_EBENEN.md
+-rwxrwx---. 1 u0_a263 media_rw    196624 Sep 10 14:48 ZEMALA_x5f_Businessplan_x5f_Extern_x5f_Neumann (1).html
+-rwxrwx---. 1 u0_a263 media_rw    200054 Sep 10 14:23 ZEMALA_x5f_Businessplan_x5f_egw_x5f_Neumann.html
+-rwxrwx---. 1 u0_a263 media_rw   4060087 Sep 17 19:45 ZEMALA_x5f_Gesamtpaket_x5f_Dana_x5f_Pflegedienst_x5f_9xA4_x5f_DRUCKFERTIG_x5f_ERWEITERT.pdf
+-rwxrwx---. 1 u0_a263 media_rw      5955 Nov  3 21:32 ZEMALA_x5f_INSTANZ_x5f_SWITCH_x5f_KIT_x5f_V2_x5f_REKURSIV (1) (1).md
+-rwxrwx---. 1 u0_a263 media_rw      5955 Nov  3 20:12 ZEMALA_x5f_INSTANZ_x5f_SWITCH_x5f_KIT_x5f_V2_x5f_REKURSIV (1).md
+-rwxrwx---. 1 u0_a263 media_rw      5955 Nov  3 21:32 ZEMALA_x5f_INSTANZ_x5f_SWITCH_x5f_KIT_x5f_V2_x5f_REKURSIV (2).md
+-rwxrwx---. 1 u0_a263 media_rw      5955 Nov  3 21:32 ZEMALA_x5f_INSTANZ_x5f_SWITCH_x5f_KIT_x5f_V2_x5f_REKURSIV (3).md
+-rwxrwx---. 1 u0_a263 media_rw      5955 Nov  3 21:32 ZEMALA_x5f_INSTANZ_x5f_SWITCH_x5f_KIT_x5f_V2_x5f_REKURSIV (4).md
+-rwxrwx---. 1 u0_a263 media_rw      5955 Nov  3 20:12 ZEMALA_x5f_INSTANZ_x5f_SWITCH_x5f_KIT_x5f_V2_x5f_REKURSIV.md
+-rwxrwx---. 1 u0_a263 media_rw    187905 Sep 10 16:19 ZEMALA_x5f_Kooperationsvertrag_x5f_4_x5f_1_x5f_Jannik_x5f_only.html
+-rwxrwx---. 1 u0_a263 media_rw   2026861 Sep 16 16:46 ZEMALA_x5f_Pflege_x5f_Karussell.pdf
+-rwxrwx---. 1 u0_a263 media_rw      6424 Sep 17 09:01 ZEMALA_x5f_Pflegedienst_x5f_Pitch_x5f_SSoT (2).pdf
+-rwxrwx---. 1 u0_a263 media_rw      5717 Nov  3 21:32 ZEMALA_x5f_SELBST_x5f_KONSOLIDIERUNG_x5f_WAS_x5f_MICH_x5f_AUSMACHT (1) (1).md
+-rwxrwx---. 1 u0_a263 media_rw      5717 Nov  3 20:12 ZEMALA_x5f_SELBST_x5f_KONSOLIDIERUNG_x5f_WAS_x5f_MICH_x5f_AUSMACHT (1).md
+-rwxrwx---. 1 u0_a263 media_rw      5717 Nov  3 20:12 ZEMALA_x5f_SELBST_x5f_KONSOLIDIERUNG_x5f_WAS_x5f_MICH_x5f_AUSMACHT.md
+-rwxrwx---. 1 u0_a263 media_rw    191039 Sep 10 16:40 ZEMALA_x5f_Sauberes_x5f_Partnermodell_x5f_100_x5f_IP.html
+-rwxrwx---. 1 u0_a263 media_rw      4800 Sep 18 12:21 ZEMALA_x5f_Transparenzpapier_x5f_QPR2026_x5f_PDL.pdf
+-rwxrwx---. 1 u0_a263 media_rw      3618 Nov  7 12:52 ZEMALA_x5f_ZUSTANDSUEBERGANG_x5f_2026-11-06.md
+-rwxrwx---. 1 u0_a263 media_rw  37371499 Nov  6 08:45 ZEMALA_zwingt_KI_zur_kryptografischen_Wahrheit.m4a
+-rwxrwx---. 1 u0_a263 media_rw  45092685 Sep 13 10:53 ZEMALAs_Hardstop_statt_juristischer_Kompromisse.m4a
+drwxrws---. 2 u0_a263 media_rw      3452 May 12  2026 Zelle_ Spezifikation, Funktion, Wirkung
+-rw-rw----. 1 u0_a263 media_rw     34412 Jun 15 12:09 Zemala 2 dataport.html
+-rw-rw----. 1 u0_a263 media_rw     19970 Aug 16 14:07 Zemala Audit Zelle.pdf
+-rw-rw----. 1 u0_a263 media_rw    274545 Aug 29 12:54 Zemala Audit-Zelle v0(1)-1.PDF
+-rw-rw----. 1 u0_a263 media_rw    274545 Aug 29 12:39 Zemala Audit-Zelle v0(1).PDF
+-rw-rw----. 1 u0_a263 media_rw    169645 Aug 29 12:38 Zemala Audit-Zelle v0.PDF
+-rwxrwx---. 1 u0_a263 media_rw      4841 Nov 11 21:53 Zemala OS - KI-Automatisierung.txt
+-rwxrwx---. 1 u0_a263 media_rw   2886839 Sep 17 07:42 Zemala fuer Pflegedienst.pdf
+-rwxrwx---. 1 u0_a263 media_rw     81418 Oct 22 20:40 Zemala – Compliance durch Architektur- Das müssen KMUs und Behörden wissen
+-rwxrwx---. 1 u0_a263 media_rw     81418 Oct 22 20:45 Zemala – Compliance durch Architektur- Das müssen KMUs und Behörden wissen (2)
+-rwxrwx---. 1 u0_a263 media_rw  32410801 Aug 11 10:23 Zemala_Architektur_bändigt_das_KI_Chaos.m4a
+-rw-rw----. 1 u0_a263 media_rw     19739 Aug 16 14:26 Zemala_Audit_Zelle_v01_260816_142617.pdf
+drwxrws---. 2 u0_a263 media_rw      3452 May  5  2026 Zemala_Core
+-rwxrwx---. 1 u0_a263 media_rw   5101080 Aug 27 14:50 Zemala_Core_Update_Stufe_100.png
+-rwxrwx---. 1 u0_a263 media_rw  42199855 Jul 22 13:38 Zemala_Core_und_dein_Schutzschild_aus_Code (1).m4a
+-rwxrwx---. 1 u0_a263 media_rw  45171872 Jul 22 18:41 Zemala_Das_Betriebssystem_für_Hamburger_Obdachlosenhilfe.m4a
+-rwxrwx---. 1 u0_a263 media_rw  23458032 Oct 14 11:16 Zemala_Das_unbestechliche_KI-Gedächtnis_fürs_Smartphone.m4a
+-rwxrwx---. 1 u0_a263 media_rw  11252331 Jul  5 14:07 Zemala_Gold_Compliance_Dossier.pdf
+-rwxrwx---. 1 u0_a263 media_rw   9066031 Jun 23 18:36 Zemala_Gold_Institutional_AI_Standard.pdf
+drwxrws---. 2 u0_a263 media_rw      3452 May  5  2026 Zemala_Sync
+-rwxrwx---. 1 u0_a263 media_rw   4760253 Oct 10 12:22 Zemala_Systemarchitektur__Stufe_100_Systemhygiene.png
+-rwxrwx---. 1 u0_a263 media_rw  44874434 Jul 12 12:41 Zemala_V2.m4a
+-rwxrwx---. 1 u0_a263 media_rw  40975151 Oct 14 11:16 Zemala__Das_neue_Paradigma.mp4
+-rwxrwx---. 1 u0_a263 media_rw  51308756 Jul 23 15:36 Zemala_beendet_den_KI-Blindflug.m4a
+-rwxrwx---. 1 u0_a263 media_rw  47319672 Sep  4 20:36 Zemala_bändigt_KI-Chaos_mit_lokaler_Kryptografie.m4a
+-rwxrwx---. 1 u0_a263 media_rw  39527513 Aug  7 11:18 Zemala_bändigt_die_unberechenbare_KI-Lava.m4a
+drwxrws---. 3 u0_a263 media_rw      3452 Jun 23 11:35 Zemala_go
+-rwxrwx---. 1 u0_a263 media_rw  39928276 Nov  3 20:15 Zemala_macht_KI_kryptografisch_beweisbar.m4a
+drwxrws---. 2 u0_a263 media_rw      3452 Jun 24 13:56 Zemala_one
+-rwxrwx---. 1 u0_a263 media_rw  46457989 Aug  3 19:14 Zemala_verwandelt_Zellleuchten_in_fälschungssichere_KI.m4a
+-rwxrwx---. 1 u0_a263 media_rw     12003 Aug 16 13:27 Zemala_x5f_Audit_x5f_Zelle_x5f_FINAL_x5f_Neumann_x5f_V3.html
+-rwxrwx---. 1 u0_a263 media_rw     12138 Aug 16 13:16 Zemala_x5f_Audit_x5f_Zelle_x5f_Produkt_x5f_mit_x5f_Wirtschaft_x5f_V1.html
+-rwxrwx---. 1 u0_a263 media_rw  49363519 Sep 13 10:38 Zemala_zwingt_KI_in_12_Zustände.m4a
+-rwxrwx---. 1 u0_a263 media_rw      7830 Sep 14 12:23 a2a_agenten_handbuch.pdf
+-rwxrwx---. 1 u0_a263 media_rw      4102 Sep 15 00:41 a2a_cascade_dispatcher.py
+-rwxrwx---. 1 u0_a263 media_rw     82741 Sep 15 00:41 a2a_compliance_presentation.pdf
+-rwxrwx---. 1 u0_a263 media_rw      4761 Aug 28 15:37 a2a_gnosis.py
+-rwxrwx---. 1 u0_a263 media_rw      2920 Sep 14 13:09 a2a_handshake_simulator.py
+-rwxrwx---. 1 u0_a263 media_rw      6351 Oct 14 01:27 a2a_hello_handler-v2.py
+-rwxrwx---. 1 u0_a263 media_rw      7179 Sep  1 12:13 a2a_marie_agent.py
+-rwxrwx---. 1 u0_a263 media_rw      5267 Sep  1 12:01 a2a_meta_memory.py
+-rwxrwx---. 1 u0_a263 media_rw    204343 Nov  3 20:12 a2a_x5f_mcp_x5f_haushalt_x5f_grenzen (1).html
+-rwxrwx---. 1 u0_a263 media_rw      1755 Oct  3 22:18 a2a_x5f_mcp_x5f_stempel.py.txt
+-rwxrwx---. 1 u0_a263 media_rw      7483 Sep  3 13:48 audit-evidence-allee18-run-card-v2.pdf
+-rwxrwx---. 1 u0_a263 media_rw      7265 Sep  3 13:41 audit-evidence-allee18-run-card.pdf
+-rwxrwx---. 1 u0_a263 media_rw      4045 Sep  3 13:00 audit-evidence-allee18.md
+-rwxrwx---. 1 u0_a263 media_rw      2089 Nov  6 06:28 autostart.sh.txt
+-rwxrwx---. 1 u0_a263 media_rw      1876 Sep 14 13:09 autostart_zollstation.sh
+-rwxrwx---. 1 u0_a263 media_rw     17367 Oct  7 01:15 bescheid_x5f_kamera_x5f_zuklappen_x5f_stimme_x5f_weniger_x5f_mehr.html
+-rwxrwx---. 1 u0_a263 media_rw      4903 Nov  4 10:01 bestandsrekonstruktion_x5f_7_x5f_ebenen.json.txt
+-rwxrwx---. 1 u0_a263 media_rw      1725 Oct  4 08:49 brille_x5f_live_x5f_v1.sh (2).txt
+-rwxrwx---. 1 u0_a263 media_rw      1725 Oct  4 08:10 brille_x5f_live_x5f_v1.sh.txt
+-rwxrwx---. 1 u0_a263 media_rw      3281 Oct  6 23:36 brille_x5f_live_x5f_v3.sh.txt
+-rwxrwx---. 1 u0_a263 media_rw      3809 Oct  6 23:36 brille_x5f_live_x5f_v4.sh.txt
+-rwxrwx---. 1 u0_a263 media_rw       961 Oct  6 23:36 brille_x5f_live_x5f_v4_x5f_simple.sh (1).txt
+-rwxrwx---. 1 u0_a263 media_rw       961 Oct  6 23:36 brille_x5f_live_x5f_v4_x5f_simple.sh.txt
+-rwxrwx---. 1 u0_a263 media_rw      3419 Oct  3 10:15 brille_x5f_v1_x5f_handys_x5f_realisation.sh.txt
+-rwxrwx---. 1 u0_a263 media_rw      1901 Oct  6 23:36 bundle_x5f_allein.sh.txt
+-rwxrwx---. 1 u0_a263 media_rw       898 Nov  4 00:39 c_x5f_t_x5f_Magazin.txt
+-rwxrwx---. 1 u0_a263 media_rw       415 May  1  2026 client_secret_815652850631-tiicuo0hsmn3go59ue13cd8u9i2s8h5u.apps.googleusercontent.com.json
+-rwxrwx---. 1 u0_a263 media_rw      1153 Nov  6 06:28 consent.json.txt
+-rwxrwx---. 1 u0_a263 media_rw      3090 Sep 15 19:07 dashboard_ledger_bridge.py
+-rwxrwx---. 1 u0_a263 media_rw    190160 Nov  3 20:12 dashboard_x5f_raum_x5f_fuhrung_x5f_prasentation (1).html
+-rwxrwx---. 1 u0_a263 media_rw    160447 Oct 19 05:15 dateien_x5f_fur_x5f_jannik.html
+-rwxrwx---. 1 u0_a263 media_rw      2057 Sep  4 20:51 docker-run.sh
+-rwxrwx---. 1 u0_a263 media_rw       150 Sep  4 20:51 dockerignore-zemala.txt
+-rwxrwx---. 1 u0_a263 media_rw    179299 Oct 19 01:58 dq_x5f_solutions_x5f_zemala_x5f_bereinigt.html
+-rwxrwx---. 1 u0_a263 media_rw    224825 Aug  7 19:29 dropin-journalistisches-paket-blog (1).html
+-rwxrwx---. 1 u0_a263 media_rw    191776 Aug  7 19:27 dropin-journalistisches-paket-blog.html
+-rw-rw----. 1 u0_a263 media_rw    476884 Oct 15 18:19 echt_hechte.jsonl
+-rw-rw----. 1 u0_a263 media_rw    476884 Oct 15 18:21 echt_hechte_869.jsonl
+-rwxrwx---. 1 u0_a263 media_rw       321 Nov  4 00:32 email_inbox_intelligenz.jsonl
+-rwxrwx---. 1 u0_a263 media_rw       142 Nov  3 23:25 env
+-rwxrwx---. 1 u0_a263 media_rw       142 Nov  3 23:29 env (1)
+-rwxrwx---. 1 u0_a263 media_rw       142 Nov  3 23:30 env (2)
+-rwxrwx---. 1 u0_a263 media_rw       287 May 15  2026 event-evt-1778799692657.json
+-rwxrwx---. 1 u0_a263 media_rw     18553 Nov  4 08:32 evolution_x5f_manager.py (1).txt
+-rwxrwx---. 1 u0_a263 media_rw     18553 Nov  4 08:39 evolution_x5f_manager.py (2).txt
+-rwxrwx---. 1 u0_a263 media_rw     18553 Nov  4 08:45 evolution_x5f_manager.py (3).txt
+-rwxrwx---. 1 u0_a263 media_rw     18553 Nov  4 08:52 evolution_x5f_manager.py (4).txt
+-rwxrwx---. 1 u0_a263 media_rw     18553 Nov  4 08:16 evolution_x5f_manager.py.txt
+-rwxrwx---. 1 u0_a263 media_rw     18553 Nov  4 08:39 evolution_x5f_manager_x5f_final_x5f_v1.py (1).txt
+-rwxrwx---. 1 u0_a263 media_rw     18553 Nov  4 08:32 evolution_x5f_manager_x5f_final_x5f_v1.py.txt
+-rwxrwx---. 1 u0_a263 media_rw    210469 Nov  4 08:16 evolution_x5f_manager_x5f_korrigierte_x5f_fassung.html
+-rwxrwx---. 1 u0_a263 media_rw     13014 Jun 23 11:18 files (1).zip
+-rwxrwx---. 1 u0_a263 media_rw     20230 Jun 28 22:22 files (2).zip
+-rwxrwx---. 1 u0_a263 media_rw      3690 Jun 28 22:35 files (3).zip
+-rwxrwx---. 1 u0_a263 media_rw     15469 Jul  4 14:20 files (4).zip
+-rwxrwx---. 1 u0_a263 media_rw     11252 Jul  4 14:50 files (5).zip
+-rwxrwx---. 1 u0_a263 media_rw     12344 Jun 21 22:48 files.zip
+-rwxrwx---. 1 u0_a263 media_rw      2305 Nov  4 00:39 final_x5f_fix_x5f_gdrive_x5f_discord.sh.txt
+-rwxrwx---. 1 u0_a263 media_rw      4410 Nov  4 00:39 fix_x5f_email_x5f_drafts.sh.txt
+-rwxrwx---. 1 u0_a263 media_rw     14896 Sep  4 19:44 forensische-rekonstruktion.md
+-rw-rw----. 1 u0_a263 media_rw    183901 Nov  5 17:10 fur_x5f_serkan_x5f_erste_x5f_patrouille.html
+-rwxrwx---. 1 u0_a263 media_rw    616603 May 18 12:50 gemin2i.txt
+-rwxrwx---. 1 u0_a263 media_rw      2811 May 29 09:02 gemini-code-1780038140507.html
+-rwxrwx---. 1 u0_a263 media_rw      5704 May 29 09:04 gemini-code-1780038262067.html
+-rwxrwx---. 1 u0_a263 media_rw       651 May 29 09:44 gemini-code-1780040685747.json
+-rwxrwx---. 1 u0_a263 media_rw      3523 May 29 10:02 gemini-code-1780041761747.html
+-rwxrwx---. 1 u0_a263 media_rw      5238 May 30 17:38 gemini-code-1780155531801.html
+-rwxrwx---. 1 u0_a263 media_rw      8483 May 30 17:39 gemini-code-1780155591735.html
+-rwxrwx---. 1 u0_a263 media_rw       580 Jun  8 17:18 gemini-code-1780931891423.js
+-rwxrwx---. 1 u0_a263 media_rw   2330342 Apr 17  2026 gemini_generated_audio_overview_991c8bab.mp3
+-rwxrwx---. 1 u0_a263 media_rw   2330342 May 31 19:09 gemini_generated_audio_overview_a9508576.mp3
+-rwxrwx---. 1 u0_a263 media_rw   2688806 Apr 17  2026 gemini_generated_audio_overview_b1b880e3.mp3
+-rwxrwx---. 1 u0_a263 media_rw      3167 Nov  7 20:23 git_ledger_push.sh
+-rwxrwx---. 1 u0_a263 media_rw       206 May 14  2026 github-recovery-codes.txt
+-rwxrwx---. 1 u0_a263 media_rw    173539 Oct  3 13:20 guided_x5f_links_x5f_board.html
+drwxrws---. 3 u0_a263 media_rw      3452 Oct  7 08:01 hmi_bridge
+-rw-rw----. 1 u0_a263 media_rw       695 Sep  1 09:38 hmi_bridge.zip
+-rwxrwx---. 1 u0_a263 media_rw       663 Oct  7 07:59 hmi_bridge_fix_init.lua
+-rwxrwx---. 1 u0_a263 media_rw      1874 Sep 15 19:06 hmi_bridge_v2 (1).py
+-rwxrwx---. 1 u0_a263 media_rw      1874 Sep 15 19:06 hmi_bridge_v2.py
+-rwxrwx---. 1 u0_a263 media_rw       586 Sep 15 19:07 hmi_chunk_contract.json
+-rwxrwx---. 1 u0_a263 media_rw       281 Nov  3 20:12 https---cdn.fbs.txt
+-rwxrwx---. 1 u0_a263 media_rw      2018 Oct 14 07:40 hunderunde_offline (1).json
+-rwxrwx---. 1 u0_a263 media_rw         2 Oct 13 12:38 hunderunde_offline.json
+-rwxrwx---. 1 u0_a263 media_rw      5624 Aug 11 15:37 ihklw_v2_5_final_Seminar1_Nachvollziehbarkeit.pdf
+-rwxrwx---. 1 u0_a263 media_rw      1454 Oct 21 10:18 index (1).html
+-rw-rw----. 1 u0_a263 media_rw     10423 Nov 12 21:13 index-1.html
+-rw-rw----. 1 u0_a263 media_rw     10423 Nov 12 21:13 index-2.html
+-rw-rw----. 1 u0_a263 media_rw     10423 Nov 12 21:14 index-3.html
+-rw-rw----. 1 u0_a263 media_rw         0 Nov 15 09:29 index-4.html
+-rwxrwx---. 1 u0_a263 media_rw     51262 Jun  9 12:37 index.html
+-rwxrwx---. 1 u0_a263 media_rw      5545 Oct  6 23:26 init (1).lua
+-rwxrwx---. 1 u0_a263 media_rw      2933 Oct  6 23:26 init (2).lua
+-rwxrwx---. 1 u0_a263 media_rw      1755 Oct  6 23:29 init (3).lua
+-rwxrwx---. 1 u0_a263 media_rw       880 Oct  6 22:08 init.lua
+-rwxrwx---. 1 u0_a263 media_rw     11345 Jun 28 22:36 install-exact.sh
+-rwxrwx---. 1 u0_a263 media_rw      1063 Oct 21 10:18 install.sh
+-rwxrwx---. 1 u0_a263 media_rw       498 Sep 14 13:08 install_bashrc_hook.sh
+-rw-rw----. 1 u0_a263 media_rw      1884 Aug 14 09:53 interaction_timestamps.csv
+-rwxrwx---. 1 u0_a263 media_rw    392144 Oct  6 23:36 iterativ_x5f_blaue_x5f_dings_x5f_analyse.html
+-rwxrwx---. 1 u0_a263 media_rw     10020 Nov  4 00:39 jarvis_x5f_minimal.html
+-rwxrwx---. 1 u0_a263 media_rw    211200 Nov  4 00:39 jarvis_x5f_v1_x5f_konigsklasse_x5f_fur (1).html
+-rwxrwx---. 1 u0_a263 media_rw    211200 Nov  4 00:39 jarvis_x5f_v1_x5f_konigsklasse_x5f_fur (2).html
+-rwxrwx---. 1 u0_a263 media_rw    209915 Nov  4 00:39 jarvis_x5f_zemala_x5f_besser_x5f_als (1).html
+-rwxrwx---. 1 u0_a263 media_rw    209915 Nov  4 00:39 jarvis_x5f_zemala_x5f_besser_x5f_als.html
+-rwxrwx---. 1 u0_a263 media_rw    187269 Nov  4 00:39 kanal_x5f_orchestrierung_x5f_erreichen_x5f_ethik (1) (1).html
+-rwxrwx---. 1 u0_a263 media_rw    187269 Nov  3 21:54 kanal_x5f_orchestrierung_x5f_erreichen_x5f_ethik (1).html
+-rwxrwx---. 1 u0_a263 media_rw    187269 Nov  4 00:39 kanal_x5f_orchestrierung_x5f_erreichen_x5f_ethik (2).html
+-rwxrwx---. 1 u0_a263 media_rw    187269 Nov  3 21:54 kanal_x5f_orchestrierung_x5f_erreichen_x5f_ethik.html
+-rwxrwx---. 1 u0_a263 media_rw    176899 Oct  9 15:05 karte_x5f_fur_x5f_mario_x5f_kiel (1).html
+-rwxrwx---. 1 u0_a263 media_rw     11817 Oct  7 01:15 keine_x5f_energie_x5f_zustand_x5f_portale.html
+-rwxrwx---. 1 u0_a263 media_rw     13298 Oct  6 23:28 ledger (1).jsonl
+-rwxrwx---. 1 u0_a263 media_rw     12573 Oct  6 23:29 ledger (2).jsonl
+-rwxrwx---. 1 u0_a263 media_rw      6599 Sep  4 09:45 ledger-reconstruction.md
+-rwxrwx---. 1 u0_a263 media_rw      3346 Oct  3 13:38 ledger.jsonl
+-rwxrwx---. 1 u0_a263 media_rw     10880 Oct  6 23:36 mach_x5f_alles_x5f_maximal.sh.txt
+-rwxrwx---. 1 u0_a263 media_rw      5724 Oct  6 23:40 mach_x5f_alles_x5f_maximal_x5f_KORREKT.sh (1).txt
+-rwxrwx---. 1 u0_a263 media_rw      5724 Oct  6 23:36 mach_x5f_alles_x5f_maximal_x5f_KORREKT.sh.txt
+drwxrws---. 2 u0_a263 media_rw      3452 Jul  4 14:21 marie_on
+-rw-rw----. 1 u0_a263 media_rw     15469 Jul  4 14:21 marie_on.zip
+drwxrws---. 2 u0_a263 media_rw      3452 Jul  4 14:51 marie_on_2
+-rw-rw----. 1 u0_a263 media_rw     11252 Jul  4 14:51 marie_on_2.zip
+-rwxrwx---. 1 u0_a263 media_rw      1949 Aug 21 18:32 master_history_V520_2.jsonl
+-rw-rw----. 1 u0_a263 media_rw       696 Jun  6 14:03 master_index.csv
+-rw-rw----. 1 u0_a263 media_rw     45288 May 31 14:57 master_spezifikation_allee18_v3_260531_145738.pdf
+-rwxrwx---. 1 u0_a263 media_rw    225091 Nov  3 20:12 master_x5f_konsolidierung_x5f_alle_x5f_versionen (1).html
+-rwxrwx---. 1 u0_a263 media_rw    225091 Nov  3 20:12 master_x5f_konsolidierung_x5f_alle_x5f_versionen.html
+-rwxrwx---. 1 u0_a263 media_rw    579750 Oct  7 01:15 maximal_x5f_ausreizen_x5f_batterie_x5f_agenten.html
+-rwxrwx---. 1 u0_a263 media_rw       804 Sep 14 13:10 mcp_a2a_connector (1).json
+-rwxrwx---. 1 u0_a263 media_rw       804 Sep 14 13:09 mcp_a2a_connector.json
+-rwxrwx---. 1 u0_a263 media_rw    370953 Oct  7 01:15 mehr_x5f_saetze_x5f_event_x5f_dings2.html
+-rwxrwx---. 1 u0_a263 media_rw      3895 Oct  4 08:49 minetest_x5f_voxel_x5f_agent.py.txt
+-rwxrwx---. 1 u0_a263 media_rw      4354 Oct  6 23:36 minetest_x5f_voxel_x5f_agent_x5f_v2.py.txt
+-rwxrwx---. 1 u0_a263 media_rw       164 Oct  6 23:26 mod (1).conf
+-rwxrwx---. 1 u0_a263 media_rw       179 Oct  6 23:27 mod (2).conf
+-rwxrwx---. 1 u0_a263 media_rw       181 Oct  6 23:29 mod (3).conf
+-rwxrwx---. 1 u0_a263 media_rw       208 Oct  6 22:07 mod.conf
+-rwxrwx---. 1 u0_a263 media_rw      9022 Oct  7 01:15 nicht_x5f_richtig_x5f_hier_x5f_erarbeiten_x5f_ende.html
+-rwxrwx---. 1 u0_a263 media_rw    185567 Nov  3 20:12 notebooklm_x5f_ubergabe_x5f_burner (3).html
+-rwxrwx---. 1 u0_a263 media_rw      4668 Oct  4 08:49 offline_x5f_plan_x5f_vollgas.sh (1).txt
+-rwxrwx---. 1 u0_a263 media_rw     15689 Oct  7 01:15 offline_x5f_zugeklappt_x5f_steuerung_x5f_fragen.html
+-rw-rw----. 1 u0_a263 media_rw         0 Nov 10 01:37 pasted-text-1.txt
+-rw-rw----. 1 u0_a263 media_rw         0 Nov 10 01:37 pasted-text-2.txt
+-rw-rw----. 1 u0_a263 media_rw         0 Nov 10 01:37 pasted-text.txt
+-rw-rw----. 1 u0_a263 media_rw       700 Jun  6 14:06 patterns.json
+-rwxrwx---. 1 u0_a263 media_rw      6863 Sep  4 20:47 phase_0_clean.sh
+-rwxrwx---. 1 u0_a263 media_rw      1034 May 19 16:59 preview (1).html
+-rwxrwx---. 1 u0_a263 media_rw     27469 May 27 19:21 preview (2).html
+-rwxrwx---. 1 u0_a263 media_rw      3206 Jun  5 22:27 preview (3).html
+-rwxrwx---. 1 u0_a263 media_rw      2592 Jun  5 22:31 preview (4).html
+-rwxrwx---. 1 u0_a263 media_rw      4787 May 19 16:51 preview.html
+-rwxrwx---. 1 u0_a263 media_rw       896 Nov  5 19:59 proposal_angst_decke_sicherheit_p1_zemala_s3_1793905179912.json
+-rwxrwx---. 1 u0_a263 media_rw      4926 Nov  5 20:17 proposal_angst_decke_sicherheit_p1_zemala_s3_1793906276356.json
+-rwxrwx---. 1 u0_a263 media_rw      4256 Nov  6 02:06 proposal_angst_decke_sicherheit_p1_zemala_s3_1793927209040.json
+-rwxrwx---. 1 u0_a263 media_rw      4346 Nov  6 14:39 proposal_angst_decke_sicherheit_p1_zemala_s3_1793972372116.json
+-rwxrwx---. 1 u0_a263 media_rw      1417 Nov  7 15:57 proposal_angst_decke_sicherheit_p1_zemala_s3_1794063471343.json
+-rwxrwx---. 1 u0_a263 media_rw     42036 Nov  7 15:59 proposal_angst_decke_sicherheit_p1_zemala_s3_1794063539285.json
+-rwxrwx---. 1 u0_a263 media_rw     13275 Nov  7 16:18 proposal_angst_decke_sicherheit_p1_zemala_s3_1794064677511.json
+-rwxrwx---. 1 u0_a263 media_rw      1460 Nov  7 16:25 proposal_angst_decke_sicherheit_p1_zemala_s3_1794065133626.json
+-rwxrwx---. 1 u0_a263 media_rw      1460 Nov  7 16:26 proposal_angst_decke_sicherheit_p1_zemala_s3_1794065168585.json
+-rwxrwx---. 1 u0_a263 media_rw      1456 Nov  7 16:39 proposal_angst_decke_sicherheit_p1_zemala_s3_1794065966866.json
+-rwxrwx---. 1 u0_a263 media_rw      2235 Nov  7 19:22 proposal_angst_decke_sicherheit_p1_zemala_s3_1794075713990.json
+-rwxrwx---. 1 u0_a263 media_rw      1202 Nov  7 19:25 proposal_angst_decke_sicherheit_p1_zemala_s3_1794075956230.json
+-rwxrwx---. 1 u0_a263 media_rw      1202 Nov  7 19:30 proposal_angst_decke_sicherheit_p1_zemala_s3_1794076238566.json
+-rwxrwx---. 1 u0_a263 media_rw      1202 Nov  7 19:31 proposal_angst_decke_sicherheit_p1_zemala_s3_1794076273196.json
+-rwxrwx---. 1 u0_a263 media_rw     14102 Nov 10 12:59 proposal_angst_decke_sicherheit_p1_zemala_s3_1794311978306.json
+-rwxrwx---. 1 u0_a263 media_rw     13500 Nov 10 14:39 proposal_angst_decke_sicherheit_p1_zemala_s3_1794317959100.json
+-rwxrwx---. 1 u0_a263 media_rw       899 Nov  5 20:13 proposal_download_automatik_rclone_p3_zemala_s3_1793905983996.json
+-rwxrwx---. 1 u0_a263 media_rw       899 Nov  5 20:19 proposal_download_automatik_rclone_p3_zemala_s3_1793906350298.json
+-rwxrwx---. 1 u0_a263 media_rw       899 Nov  5 20:23 proposal_download_automatik_rclone_p3_zemala_s3_1793906620396.json
+-rwxrwx---. 1 u0_a263 media_rw       899 Nov  5 20:25 proposal_download_automatik_rclone_p3_zemala_s3_1793906721820.json
+-rwxrwx---. 1 u0_a263 media_rw       899 Nov  5 20:26 proposal_download_automatik_rclone_p3_zemala_s3_1793906758905.json
+-rwxrwx---. 1 u0_a263 media_rw       797 Nov  5 19:57 proposal_iterativ_allgemein_p4_zemala_s3_1793905003275.json
+-rwxrwx---. 1 u0_a263 media_rw       876 Nov  5 20:14 proposal_iterativ_allgemein_p4_zemala_s3_1793906074108.json
+-rwxrwx---. 1 u0_a263 media_rw       781 Nov  5 20:24 proposal_iterativ_allgemein_p4_zemala_s3_1793906653243.json
+-rwxrwx---. 1 u0_a263 media_rw       800 Nov  5 20:24 proposal_iterativ_allgemein_p4_zemala_s3_1793906693134.json
+-rwxrwx---. 1 u0_a263 media_rw       811 Nov  6 02:12 proposal_iterativ_allgemein_p4_zemala_s3_1793927500512.json
+-rwxrwx---. 1 u0_a263 media_rw       730 Nov  7 19:45 proposal_iterativ_allgemein_p4_zemala_s3_1794077134759.json
+-rwxrwx---. 1 u0_a263 media_rw      3914 Nov  5 21:11 proposal_payload_logik_text_vs_video_p2_zemala_s3_1793909513980.json
+-rwxrwx---. 1 u0_a263 media_rw       973 Nov  7 19:33 proposal_payload_logik_text_vs_video_p2_zemala_s3_1794076435968.json
+-rwxrwx---. 1 u0_a263 media_rw      3967 Nov  6 06:28 proposals_x5f_runde_x5f_heute.json (1).txt
+-rwxrwx---. 1 u0_a263 media_rw      5878 Sep  3 13:28 quick-audit.sh
+-rwxrwx---. 1 u0_a263 media_rw      3879 Aug 28 15:37 run.py
+-rwxrwx---. 1 u0_a263 media_rw      3187 Nov  7 12:52 run_x5f_live_x5f_sync.sh (1) (1).txt
+-rwxrwx---. 1 u0_a263 media_rw      3187 Nov  6 06:28 run_x5f_live_x5f_sync.sh (1).txt
+-rwxrwx---. 1 u0_a263 media_rw      3187 Nov  7 12:52 run_x5f_live_x5f_sync.sh (2).txt
+-rwxrwx---. 1 u0_a263 media_rw      3187 Nov  6 06:28 run_x5f_live_x5f_sync.sh.txt
+-rwxrwx---. 1 u0_a263 media_rw      3205 Sep  3 13:41 sabotage_test.sh
+-rwxrwx---. 1 u0_a263 media_rw     44906 Nov  4 10:01 self_x5f_extract_x5f_connector_x5f_v2.py (1).txt
+-rwxrwx---. 1 u0_a263 media_rw     25786 Nov  4 08:50 self_x5f_extract_x5f_evolution_x5f_manager.py (1).txt
+-rwxrwx---. 1 u0_a263 media_rw     25786 Nov  4 08:52 self_x5f_extract_x5f_evolution_x5f_manager.py (2).txt
+-rwxrwx---. 1 u0_a263 media_rw     25786 Nov  4 08:45 self_x5f_extract_x5f_evolution_x5f_manager.py.txt
+-rwxrwx---. 1 u0_a263 media_rw    174947 Aug  9 19:26 seminar2-v2-final-verlagsseite.html
+-rw-rw----. 1 u0_a263 media_rw    235707 Nov 15 03:17 sigil_gold.png
+-rw-rw----. 1 u0_a263 media_rw    294152 Nov 15 03:17 sigil_ungeprueft.png
+-rwxrwx---. 1 u0_a263 media_rw     26229 Nov  4 08:50 smart_x5f_install_x5f_no_x5f_download_x5f_needed.sh (1).txt
+-rwxrwx---. 1 u0_a263 media_rw     26229 Nov  4 08:52 smart_x5f_install_x5f_no_x5f_download_x5f_needed.sh (2).txt
+-rwxrwx---. 1 u0_a263 media_rw     26229 Nov  4 08:45 smart_x5f_install_x5f_no_x5f_download_x5f_needed.sh.txt
+-rwxrwx---. 1 u0_a263 media_rw      5609 Nov  8 10:59 soft_breakthrough_v23.sh
+-rwxrwx---. 1 u0_a263 media_rw   2576135 Sep 17 08:29 source_1789626542605.html.txt
+-rwxrwx---. 1 u0_a263 media_rw      2056 Oct  4 08:10 spirale_x5f_7h.py.txt
+-rwxrwx---. 1 u0_a263 media_rw    204139 Oct 13 12:15 stand_der_dinge_eu (1).html
+-rwxrwx---. 1 u0_a263 media_rw    180676 Oct 13 18:56 stand_der_dinge_eu (2).html
+-rwxrwx---. 1 u0_a263 media_rw    182726 Oct 13 11:56 stand_der_dinge_eu.html
+-rwxrwx---. 1 u0_a263 media_rw    169421 Oct 13 11:18 stand_x5f_der_x5f_dinge_x5f_eu.html
+-rwxrwx---. 1 u0_a263 media_rw    168868 Oct 13 11:22 stand_x5f_hunderunde_x5f_minimal_x5f_online.html
+-rwxrwx---. 1 u0_a263 media_rw    185006 Oct 14 00:47 superzelle_x5f_v4_x5f_orientierung.html
+-rwxrwx---. 1 u0_a263 media_rw    195282 Oct 14 00:47 superzelle_x5f_v5_x5f_attraktiv_x5f_greifbar.html
+-rwxrwx---. 1 u0_a263 media_rw    207990 Oct 14 00:30 superzelle_x5f_warm_x5f_story_x5f_version.html
+-rwxrwx---. 1 u0_a263 media_rw    213942 Oct  7 01:15 system_x5f_ui_x5f_offline_x5f_zuklappen.html
+-rwxrwx---. 1 u0_a263 media_rw    394022 Oct  6 23:40 termux_x5f_heredoc_x5f_fix2.html
+-rwxrwx---. 1 u0_a263 media_rw      2381 Nov  4 08:39 termux_x5f_install.sh.txt
+-rwxrwx---. 1 u0_a263 media_rw      2381 Nov  4 08:52 termux_x5f_install_x5f_fixed.sh (1).txt
+-rwxrwx---. 1 u0_a263 media_rw      2381 Nov  4 08:45 termux_x5f_install_x5f_fixed.sh.txt
+-rwxrwx---. 1 u0_a263 media_rw      2024 Aug 27 18:23 test-drift-demo.py
+-rwxrwx---. 1 u0_a263 media_rw      3526 Sep 15 00:41 test_full_cascade.py
+-rwxrwx---. 1 u0_a263 media_rw      1430 Aug 27 12:31 test_idempotency.sh
+-rwxrwx---. 1 u0_a263 media_rw      5096 Sep  4 11:46 three-witness-state-reconstruction.md
+-rwxrwx---. 1 u0_a263 media_rw    208369 Nov  3 18:01 turn_x5f_vorbereitung_x5f_getan_x5f_moglich.html
+-rwxrwx---. 1 u0_a263 media_rw        24 Jun 29 00:59 twilio_2FA_recovery_code.txt
+-rwxrwx---. 1 u0_a263 media_rw     14884 Sep  4 12:34 unabhaengige-erstrekonstruktion.md
+-rwxrwx---. 1 u0_a263 media_rw   6400974 Apr 21  2026 unnamed.png
+-rwxrwx---. 1 u0_a263 media_rw    207397 Aug  7 10:08 vergleichsmatrix-v2-konsolidiert-auditfaehig.html
+-rwxrwx---. 1 u0_a263 media_rw      1668 Aug 27 18:23 verify-seal.py
+-rwxrwx---. 1 u0_a263 media_rw      2949 Nov  7 12:52 verify_chain (1).py
+-rwxrwx---. 1 u0_a263 media_rw      2949 Nov  6 07:13 verify_chain.py
+-rwxrwx---. 1 u0_a263 media_rw      3740 Aug 27 12:31 verify_idempotency.py
+-rwxrwx---. 1 u0_a263 media_rw    188150 Oct  9 16:29 versorgungslotse_x5f_uberarbeitet.html
+-rwxrwx---. 1 u0_a263 media_rw   2640908 Nov  6 08:30 video-6aed8141875baf64e9f19657.mp4
+-rwxrwx---. 1 u0_a263 media_rw   5355240 Nov  6 08:39 video-6aed82ba11decab9771e4a5e.mp4
+-rwxrwx---. 1 u0_a263 media_rw   3706553 Nov  6 08:36 video-6aed82ebae1beb2754bc798f.mp4
+-rwxrwx---. 1 u0_a263 media_rw   1851055 Nov  6 08:58 video-6aed87e9875baf64e9f19d78.mp4
+-rwxrwx---. 1 u0_a263 media_rw   2896692 Nov  6 09:08 video-6aed8aa7875baf64e9f1a217.mp4
+-rwxrwx---. 1 u0_a263 media_rw    685072 Nov  3 21:32 voxel_x5f_welt_x5f_alles_x5f_auf (1) (1).html
+-rwxrwx---. 1 u0_a263 media_rw    685072 Nov  3 20:13 voxel_x5f_welt_x5f_alles_x5f_auf (1).html
+-rwxrwx---. 1 u0_a263 media_rw    685072 Nov  3 21:32 voxel_x5f_welt_x5f_alles_x5f_auf (2).html
+-rwxrwx---. 1 u0_a263 media_rw    685072 Nov  3 21:32 voxel_x5f_welt_x5f_alles_x5f_auf (3).html
+-rwxrwx---. 1 u0_a263 media_rw    685072 Nov  3 21:32 voxel_x5f_welt_x5f_alles_x5f_auf (4).html
+-rwxrwx---. 1 u0_a263 media_rw    685072 Nov  4 00:39 voxel_x5f_welt_x5f_alles_x5f_auf (5) (1).html
+-rwxrwx---. 1 u0_a263 media_rw    685072 Nov  3 21:54 voxel_x5f_welt_x5f_alles_x5f_auf (5).html
+-rwxrwx---. 1 u0_a263 media_rw    685072 Nov  3 20:12 voxel_x5f_welt_x5f_alles_x5f_auf.html
+-rw-rw----. 1 u0_a263 media_rw     54948 Jul 13 21:50 willst du auch mitmachen_260713_215054.txt
+-rwxrwx---. 1 u0_a263 media_rw     15498 Jun 23 11:11 zemala-compliance-audit.html
+drwxrws---. 3 u0_a263 media_rw      3452 Nov 12 21:15 zemala-event-cockpit-mvp
+-rw-rw----. 1 u0_a263 media_rw      5009 Nov 12 21:13 zemala-event-cockpit-mvp.zip
+-rwxrwx---. 1 u0_a263 media_rw    176297 Aug 30 12:47 zemala-hello-vergleich.html
+-rwxrwx---. 1 u0_a263 media_rw    172528 Aug 29 14:58 zemala-impact-spiegel.html
+-rwxrwx---. 1 u0_a263 media_rw     18881 Jun 23 11:33 zemala-index24.html
+-rwxrwx---. 1 u0_a263 media_rw       180 Aug 27 18:26 zemala-ledger-seal (1).json
+-rwxrwx---. 1 u0_a263 media_rw       180 Aug 27 18:23 zemala-ledger-seal.json
+-rwxrwx---. 1 u0_a263 media_rw       187 Aug 27 18:23 zemala-ledger.jsonl.txt
+-rwxrwx---. 1 u0_a263 media_rw     14966 Jun 23 10:54 zemala-monitor.html
+-rwxrwx---. 1 u0_a263 media_rw     59253 Aug 24 08:52 zemala-pilot-sop.pdf
+-rwxrwx---. 1 u0_a263 media_rw      2216 Nov  5 18:33 zemala-stufe2-gleich-2026-11-05T17-33-47-746Z.txt
+-rwxrwx---. 1 u0_a263 media_rw      3610 Nov  5 18:35 zemala-stufe2-gleich-2026-11-05T17-35-38-659Z.txt
+-rwxrwx---. 1 u0_a263 media_rw      2128 Nov  5 18:38 zemala-stufe2-gleich-2026-11-05T17-38-01-900Z.txt
+-rwxrwx---. 1 u0_a263 media_rw      2972 Nov  5 18:39 zemala-stufe2-gleich-2026-11-05T17-39-14-876Z.txt
+-rwxrwx---. 1 u0_a263 media_rw      3066 Nov  5 18:40 zemala-stufe2-gleich-2026-11-05T17-40-31-735Z.txt
+-rwxrwx---. 1 u0_a263 media_rw      3218 Nov  5 18:43 zemala-stufe2-gleich-2026-11-05T17-43-31-659Z.txt
+-rwxrwx---. 1 u0_a263 media_rw      3360 Nov  5 18:44 zemala-stufe2-gleich-2026-11-05T17-44-10-659Z.txt
+-rwxrwx---. 1 u0_a263 media_rw      7946 Nov  5 19:04 zemala-stufe2-gleich-2026-11-05T18-04-23-364Z.txt
+-rwxrwx---. 1 u0_a263 media_rw      4095 Nov  5 19:08 zemala-stufe2-gleich-2026-11-05T18-08-01-306Z.txt
+-rwxrwx---. 1 u0_a263 media_rw      2559 Nov  5 19:09 zemala-stufe2-gleich-2026-11-05T18-09-19-419Z.txt
+-rwxrwx---. 1 u0_a263 media_rw      2671 Nov  5 19:22 zemala-stufe2-gleich-2026-11-05T18-22-41-144Z.txt
+-rwxrwx---. 1 u0_a263 media_rw      2795 Nov  5 19:24 zemala-stufe2-gleich-2026-11-05T18-24-59-452Z.txt
+-rwxrwx---. 1 u0_a263 media_rw      2483 Nov  5 19:26 zemala-stufe2-gleich-2026-11-05T18-26-38-589Z.txt
+-rwxrwx---. 1 u0_a263 media_rw     13345 Nov  4 09:47 zemala-v1-architecture-registry-and-connector.zip.html
+-rwxrwx---. 1 u0_a263 media_rw     13273 Nov  4 08:39 zemala-v1-complete-handover.zip.html
+-rwxrwx---. 1 u0_a263 media_rw     13318 Nov  4 09:41 zemala-v1-connector-v2-corrected-final.zip.html
+-rwxrwx---. 1 u0_a263 media_rw     13310 Nov  4 08:52 zemala-v1-evolution-manager-v1-final.zip (1).html
+-rwxrwx---. 1 u0_a263 media_rw     13308 Nov  4 08:39 zemala-v1-evolution-manager-v1-final.zip.html
+drwxrws---. 3 u0_a263 media_rw      3452 Nov  4 06:35 zemala-v1-local-cloud-twin-bootstrap
+-rw-rw----. 1 u0_a263 media_rw     23601 Nov  4 06:34 zemala-v1-local-cloud-twin-bootstrap.zip
+drwxrws---. 3 u0_a263 media_rw      3452 Nov  4 07:42 zemala-v1-local-cloud-twin-evolution-v1
+-rw-rw----. 1 u0_a263 media_rw     16710 Nov  4 07:41 zemala-v1-local-cloud-twin-evolution-v1.zip
+-rwxrwx---. 1 u0_a263 media_rw     13285 Nov  4 08:50 zemala-v1-smart-handover-final.zip (1).html
+-rwxrwx---. 1 u0_a263 media_rw     13286 Nov  4 08:52 zemala-v1-smart-handover-final.zip (2).html
+-rwxrwx---. 1 u0_a263 media_rw     13284 Nov  4 08:45 zemala-v1-smart-handover-final.zip.html
+-rwxrwx---. 1 u0_a263 media_rw     14274 Aug  8 16:03 zemala-verlag-komplett.zip.html
+-rwxrwx---. 1 u0_a263 media_rw    174084 Aug 30 13:06 zemala-visitor-ledger-live.html
+-rwxrwx---. 1 u0_a263 media_rw     15325 Jun 24 12:14 zemala-youth.html
+-rw-rw----. 1 u0_a263 media_rw     23415 Jun  6 13:48 zemala_architektur_260606_134759.pdf
+-rw-rw----. 1 u0_a263 media_rw      5193 Sep 17 09:58 zemala_audio_logik_samen.jsonl
+-rwxrwx---. 1 u0_a263 media_rw       216 May  5  2026 zemala_audit_2026-05-05 (1).jsonl
+-rwxrwx---. 1 u0_a263 media_rw       216 May  5  2026 zemala_audit_2026-05-05 (2).jsonl
+-rwxrwx---. 1 u0_a263 media_rw       216 May  5  2026 zemala_audit_2026-05-05 (3).jsonl
+-rwxrwx---. 1 u0_a263 media_rw       874 May  5  2026 zemala_audit_2026-05-05 (4).jsonl
+-rwxrwx---. 1 u0_a263 media_rw      1098 May  5  2026 zemala_audit_2026-05-05 (5).jsonl
+-rwxrwx---. 1 u0_a263 media_rw      1322 May  5  2026 zemala_audit_2026-05-05 (6).jsonl
+-rwxrwx---. 1 u0_a263 media_rw      1322 May  5  2026 zemala_audit_2026-05-05 (7).jsonl
+-rwxrwx---. 1 u0_a263 media_rw       216 May  5  2026 zemala_audit_2026-05-05.jsonl
+-rw-rw----. 1 u0_a263 media_rw      4837 May  5  2026 zemala_audit_demo.html
+-rwxrwx---. 1 u0_a263 media_rw        73 Jun  8 17:19 zemala_audit_log.csv
+-rwxrwx---. 1 u0_a263 media_rw     63033 Jul 31 11:48 zemala_audit_zelle.html
+-rwxrwx---. 1 u0_a263 media_rw      7009 Jul 31 11:06 zemala_elevator_pitch (1).html
+-rwxrwx---. 1 u0_a263 media_rw      9440 Jul 31 10:58 zemala_elevator_pitch.html
+-rwxrwx---. 1 u0_a263 media_rw      1533 Oct 13 12:09 zemala_eu_compliant_memory (1).json
+-rwxrwx---. 1 u0_a263 media_rw      9119 Oct 13 12:15 zemala_eu_compliant_memory (2).json
+-rwxrwx---. 1 u0_a263 media_rw      1404 Oct 13 18:56 zemala_eu_compliant_memory (3).json
+-rwxrwx---. 1 u0_a263 media_rw       845 Oct 14 06:23 zemala_eu_compliant_memory (4).json
+-rwxrwx---. 1 u0_a263 media_rw       845 Oct 13 11:56 zemala_eu_compliant_memory.json
+-rwxrwx---. 1 u0_a263 media_rw       612 May  5  2026 zemala_event_log_1777973413594.jsonl.json
+-rwxrwx---. 1 u0_a263 media_rw       918 May  5  2026 zemala_event_log_1777976527815.jsonl.json
+-rwxrwx---. 1 u0_a263 media_rw       918 May  5  2026 zemala_event_log_1777988258268.jsonl.json
+-rwxrwx---. 1 u0_a263 media_rw      1530 May  5  2026 zemala_event_log_1777990054902.jsonl.json
+-rwxrwx---. 1 u0_a263 media_rw      2142 May  5  2026 zemala_event_log_1777995547899.jsonl.json
+-rwxrwx---. 1 u0_a263 media_rw       899 Oct 14 06:22 zemala_export_1791951762937.txt
+-rw-rw----. 1 u0_a263 media_rw      6843 May  5  2026 zemala_final.html
+-rwxrwx---. 1 u0_a263 media_rw      1559 Oct 10 15:03 zemala_gross_klar.txt
+-rwxrwx---. 1 u0_a263 media_rw     38462 Jun 10 16:40 zemala_hygma_paket_radecke.html
+-rwxrwx---. 1 u0_a263 media_rw     46019 Jun  8 16:02 zemala_landingpage.html
+-rwxrwx---. 1 u0_a263 media_rw     50149 Jun  8 16:31 zemala_landingpage_v2.html
+-rwxrwx---. 1 u0_a263 media_rw      3996 Sep 15 00:41 zemala_ledger_watchdog.py
+-rwxrwx---. 1 u0_a263 media_rw     33807 Jun 10 15:44 zemala_nordlicht_paket_dr_urch.html
+-rw-rw----. 1 u0_a263 media_rw     23574 Nov 14 20:31 zemala_orchestrator_systemraum_arbeitszyklus_v0.3.html
+-rw-rw----. 1 u0_a263 media_rw     74348 Nov 14 21:57 zemala_orchestrator_systemraum_ebenen_evidenz_v0.8-1.html
+-rw-rw----. 1 u0_a263 media_rw     74348 Nov 14 21:54 zemala_orchestrator_systemraum_ebenen_evidenz_v0.8.html
+-rw-rw----. 1 u0_a263 media_rw     81011 Nov 15 00:39 zemala_orchestrator_systemraum_ebenen_evidenz_v0.9.html
+drwxrws---. 3 u0_a263 media_rw      3452 Sep 18 08:59 zemala_pflege_prototyp
+drwxrws---. 3 u0_a263 media_rw      3452 Sep 18 09:16 zemala_pflege_prototyp (1)
+-rwxrwx---. 1 u0_a263 media_rw     15854 Sep 18 09:16 zemala_pflege_prototyp (1).zip
+drwxrws---. 3 u0_a263 media_rw      3452 Sep 20 18:09 zemala_pflege_prototyp (2)
+-rwxrwx---. 1 u0_a263 media_rw     34462 Sep 20 18:08 zemala_pflege_prototyp (2).zip
+drwxrws---. 3 u0_a263 media_rw      3452 Sep 27 14:59 zemala_pflege_prototyp (3)
+-rwxrwx---. 1 u0_a263 media_rw     39298 Sep 27 14:59 zemala_pflege_prototyp (3).zip
+-rwxrwx---. 1 u0_a263 media_rw     11482 Sep 18 08:58 zemala_pflege_prototyp.zip
+-rwxrwx---. 1 u0_a263 media_rw     51262 Jun  9 12:37 zemala_ratgeber_ihk (1).pdf
+-rwxrwx---. 1 u0_a263 media_rw     51262 Jun 24 14:14 zemala_ratgeber_ihk.html
+-rwxrwx---. 1 u0_a263 media_rw      2614 Nov  5 19:57 zemala_stufe3_2026-11-05T18-57-54.txt
+-rwxrwx---. 1 u0_a263 media_rw      2960 Nov  5 19:59 zemala_stufe3_2026-11-05T18-59-39.txt
+-rwxrwx---. 1 u0_a263 media_rw      2738 Nov  5 20:13 zemala_stufe3_2026-11-05T19-13-06.txt
+-rwxrwx---. 1 u0_a263 media_rw      2900 Nov  5 20:13 zemala_stufe3_2026-11-05T19-13-56.txt
+-rwxrwx---. 1 u0_a263 media_rw      2622 Nov  5 20:14 zemala_stufe3_2026-11-05T19-14-35.txt
+-rwxrwx---. 1 u0_a263 media_rw     10919 Nov  5 20:17 zemala_stufe3_2026-11-05T19-17-57.txt
+-rwxrwx---. 1 u0_a263 media_rw      2738 Nov  5 20:19 zemala_stufe3_2026-11-05T19-19-11.txt
+-rwxrwx---. 1 u0_a263 media_rw      2738 Nov  5 20:23 zemala_stufe3_2026-11-05T19-23-42.txt
+-rwxrwx---. 1 u0_a263 media_rw      2388 Nov  5 20:24 zemala_stufe3_2026-11-05T19-24-15.txt
+-rwxrwx---. 1 u0_a263 media_rw      2450 Nov  5 20:24 zemala_stufe3_2026-11-05T19-24-55.txt
+-rwxrwx---. 1 u0_a263 media_rw      2738 Nov  5 20:25 zemala_stufe3_2026-11-05T19-25-23.txt
+-rwxrwx---. 1 u0_a263 media_rw      2738 Nov  5 20:25 zemala_stufe3_2026-11-05T19-25-59.txt
+-rwxrwx---. 1 u0_a263 media_rw      9011 Nov  5 21:11 zemala_stufe3_2026-11-05T20-11-55.txt
+-rwxrwx---. 1 u0_a263 media_rw      9896 Nov  6 02:06 zemala_stufe3_2026-11-06T01-06-52.txt
+-rwxrwx---. 1 u0_a263 media_rw      2487 Nov  6 02:12 zemala_stufe3_2026-11-06T01-12-07.txt
+-rwxrwx---. 1 u0_a263 media_rw      9755 Nov  6 14:39 zemala_stufe3_2026-11-06T13-39-34.txt
+-rwxrwx---. 1 u0_a263 media_rw      3986 Nov  7 15:57 zemala_stufe3_2026-11-07T14-57-54.txt
+-rwxrwx---. 1 u0_a263 media_rw     84855 Nov  7 15:59 zemala_stufe3_2026-11-07T14-59-02.txt
+-rwxrwx---. 1 u0_a263 media_rw     27750 Nov  7 16:17 zemala_stufe3_2026-11-07T15-17-59.txt
+-rwxrwx---. 1 u0_a263 media_rw      3840 Nov  7 16:25 zemala_stufe3_2026-11-07T15-25-35.txt
+-rwxrwx---. 1 u0_a263 media_rw      3840 Nov  7 16:26 zemala_stufe3_2026-11-07T15-26-10.txt
+-rwxrwx---. 1 u0_a263 media_rw      3829 Nov  7 16:39 zemala_stufe3_2026-11-07T15-39-29.txt
+-rwxrwx---. 1 u0_a263 media_rw      6047 Nov  7 19:21 zemala_stufe3_2026-11-07T18-21-55.txt
+-rwxrwx---. 1 u0_a263 media_rw      3986 Nov  7 19:25 zemala_stufe3_2026-11-07T18-25-57.txt
+-rwxrwx---. 1 u0_a263 media_rw      3986 Nov  7 19:30 zemala_stufe3_2026-11-07T18-30-40.txt
+-rwxrwx---. 1 u0_a263 media_rw      3986 Nov  7 19:31 zemala_stufe3_2026-11-07T18-31-14.txt
+-rwxrwx---. 1 u0_a263 media_rw      3303 Nov  7 19:33 zemala_stufe3_2026-11-07T18-33-57.txt
+-rwxrwx---. 1 u0_a263 media_rw      2062 Nov  7 19:45 zemala_stufe3_2026-11-07T18-45-36.txt
+-rwxrwx---. 1 u0_a263 media_rw     29268 Nov 10 12:59 zemala_stufe3_2026-11-10T11-59-39.txt
+-rwxrwx---. 1 u0_a263 media_rw     28448 Nov 10 14:39 zemala_stufe3_2026-11-10T13-39-23.txt
+-rwxrwx---. 1 u0_a263 media_rw      8585 Nov 15 02:49 zemala_v23_gate (1).py
+-rwxrwx---. 1 u0_a263 media_rw      8585 Nov 15 16:11 zemala_v23_gate (2).py
+-rwxrwx---. 1 u0_a263 media_rw      8585 Nov  8 10:59 zemala_v23_gate.py
+-rwxrwx---. 1 u0_a263 media_rw   2570829 Sep 16 19:04 zemala_x5f_7xa4_x5f_paket.html
+-rwxrwx---. 1 u0_a263 media_rw    198479 Nov  7 12:52 zemala_x5f_abnahme_x5f_2026_x5f_11 (1).html
+-rwxrwx---. 1 u0_a263 media_rw    198479 Nov  6 06:28 zemala_x5f_abnahme_x5f_2026_x5f_11.html
+-rwxrwx---. 1 u0_a263 media_rw      3595 Oct  6 23:36 zemala_x5f_allein.sh.txt
+-rwxrwx---. 1 u0_a263 media_rw      3317 Oct  6 23:36 zemala_x5f_allein_x5f_autostart.sh (1).txt
+-rwxrwx---. 1 u0_a263 media_rw      3317 Oct  6 23:36 zemala_x5f_allein_x5f_autostart.sh (2).txt
+-rwxrwx---. 1 u0_a263 media_rw      3317 Oct  6 23:36 zemala_x5f_allein_x5f_autostart.sh (3).txt
+-rwxrwx---. 1 u0_a263 media_rw      2447 Nov  4 09:47 zemala_x5f_api_x5f_adapter.py (1).txt
+-rwxrwx---. 1 u0_a263 media_rw      2447 Nov  4 09:41 zemala_x5f_api_x5f_adapter.py.txt
+-rwxrwx---. 1 u0_a263 media_rw   1773111 Oct 19 13:56 zemala_x5f_apple_x5f_partner_x5f_hub.html
+-rwxrwx---. 1 u0_a263 media_rw      3954 Oct  6 23:36 zemala_x5f_auto_x5f_fix.sh.txt
+-rwxrwx---. 1 u0_a263 media_rw    193302 Oct 31 02:09 zemala_x5f_avatar_x5f_welt_x5f_besser.html
+-rwxrwx---. 1 u0_a263 media_rw    709935 Oct 31 02:21 zemala_x5f_begehbare_x5f_welt_x5f_rein.html
+-rwxrwx---. 1 u0_a263 media_rw    229929 Nov  4 13:51 zemala_x5f_capability_x5f_audit_x5f_mit.html
+-rwxrwx---. 1 u0_a263 media_rw      6080 Nov  4 00:39 zemala_x5f_cli.py (1) (1).txt
+-rwxrwx---. 1 u0_a263 media_rw      6080 Nov  3 21:54 zemala_x5f_cli.py (1).txt
+-rwxrwx---. 1 u0_a263 media_rw     11415 Nov  4 09:47 zemala_x5f_connector_x5f_v2.py (1).txt
+-rwxrwx---. 1 u0_a263 media_rw     11415 Nov  4 09:41 zemala_x5f_connector_x5f_v2.py.txt
+-rw-rw----. 1 u0_a263 media_rw    181950 Oct 20 16:54 zemala_x5f_core_x5f_download_x5f_paket.html
+-rwxrwx---. 1 u0_a263 media_rw    191693 Oct 19 03:41 zemala_x5f_core_x5f_echte_x5f_zip.html
+-rwxrwx---. 1 u0_a263 media_rw    177971 Oct 19 02:33 zemala_x5f_core_x5f_mac_x5f_ding.html
+-rwxrwx---. 1 u0_a263 media_rw    212508 Nov  5 10:49 zemala_x5f_das_x5f_wow_x5f_warum.html
+-rwxrwx---. 1 u0_a263 media_rw    209114 Oct 14 09:52 zemala_x5f_dashboard_x5f_state_x5f_100 (1).html
+-rwxrwx---. 1 u0_a263 media_rw    196529 Nov  4 12:01 zemala_x5f_datenblatt_x5f_viraler_x5f_thread.html
+-rwxrwx---. 1 u0_a263 media_rw    183253 Oct 14 17:19 zemala_x5f_datenfluss_x5f_schema_x5f_investor.html
+-rwxrwx---. 1 u0_a263 media_rw    192870 Nov  6 06:28 zemala_x5f_durchbruch_x5f_minetest_x5f_welt.html
+-rwxrwx---. 1 u0_a263 media_rw    175842 Oct 15 18:37 zemala_x5f_echt_x5f_869_x5f_echte.html
+-rwxrwx---. 1 u0_a263 media_rw    207494 Nov  4 08:16 zemala_x5f_evolution_x5f_manager_x5f_final.html
+-rwxrwx---. 1 u0_a263 media_rw    216126 Nov  4 08:16 zemala_x5f_evolution_x5f_manager_x5f_v1 (1).html
+-rwxrwx---. 1 u0_a263 media_rw    216126 Nov  4 08:16 zemala_x5f_evolution_x5f_manager_x5f_v1.html
+-rwxrwx---. 1 u0_a263 media_rw    227344 Nov  4 08:16 zemala_x5f_explorer_x5f_v1_x5f_personal.html
+-rwxrwx---. 1 u0_a263 media_rw    182614 Sep 15 11:07 zemala_x5f_finale_x5f_einseiten_x5f_version (1).html
+-rwxrwx---. 1 u0_a263 media_rw    182614 Sep 15 10:51 zemala_x5f_finale_x5f_einseiten_x5f_version.html
+-rwxrwx---. 1 u0_a263 media_rw    186431 Nov  6 07:13 zemala_x5f_finale_x5f_infografik_x5f_ihk (1) (1).html
+-rwxrwx---. 1 u0_a263 media_rw    186431 Nov  7 12:52 zemala_x5f_finale_x5f_infografik_x5f_ihk (1) (2).html
+-rwxrwx---. 1 u0_a263 media_rw    186431 Nov  6 06:28 zemala_x5f_finale_x5f_infografik_x5f_ihk (1).html
+-rwxrwx---. 1 u0_a263 media_rw    186431 Nov  6 07:13 zemala_x5f_finale_x5f_infografik_x5f_ihk (2).html
+-rwxrwx---. 1 u0_a263 media_rw    186431 Nov  7 12:52 zemala_x5f_finale_x5f_infografik_x5f_ihk (3).html
+-rwxrwx---. 1 u0_a263 media_rw    186431 Nov  6 06:28 zemala_x5f_finale_x5f_infografik_x5f_ihk.html
+-rwxrwx---. 1 u0_a263 media_rw    185635 Sep 15 10:35 zemala_x5f_finale_x5f_seite_x5f_fur.html
+-rwxrwx---. 1 u0_a263 media_rw    206949 Sep 17 08:10 zemala_x5f_gesamtpaket_x5f_erweitert.html
+-rwxrwx---. 1 u0_a263 media_rw    217051 Sep 17 08:28 zemala_x5f_gesamtpaket_x5f_gespiegelt_x5f_erweitert (1).html
+-rwxrwx---. 1 u0_a263 media_rw    203901 Sep 17 08:19 zemala_x5f_gesamtpaket_x5f_gespiegelt_x5f_erweitert.html
+-rwxrwx---. 1 u0_a263 media_rw    168143 Oct 10 15:00 zemala_x5f_gross_x5f_klar (1).html
+-rw-rw----. 1 u0_a263 media_rw    167621 Nov  5 17:55 zemala_x5f_hammer_x5f_offline_x5f_frage (1).html
+-rw-rw----. 1 u0_a263 media_rw    167621 Nov  5 17:32 zemala_x5f_hammer_x5f_offline_x5f_frage.html
+-rwxrwx---. 1 u0_a263 media_rw    190704 Sep 10 10:53 zemala_x5f_high_x5f_impact_x5f_use.html
+-rwxrwx---. 1 u0_a263 media_rw   6017511 Nov  4 12:01 zemala_x5f_integration_x5f_final (1).html
+-rwxrwx---. 1 u0_a263 media_rw   6017511 Nov  4 11:17 zemala_x5f_integration_x5f_final.html
+-rwxrwx---. 1 u0_a263 media_rw    181897 Oct 14 17:10 zemala_x5f_investor_x5f_swisspeers.html
+-rwxrwx---. 1 u0_a263 media_rw    178475 Oct 13 22:36 zemala_x5f_kaffeemaschine_x5f_frontend.html
+-rwxrwx---. 1 u0_a263 media_rw     46075 Oct  1 13:31 zemala_x5f_kompetenzrekonstruktion_x5f_v2.html
+-rwxrwx---. 1 u0_a263 media_rw     37891 Oct  1 13:39 zemala_x5f_kompetenzrekonstruktion_x5f_v3_x5f_auditor.html
+-rwxrwx---. 1 u0_a263 media_rw    176663 Oct 14 17:29 zemala_x5f_konkurrenzanalyse_x5f_detail_x5f_ag.html
+-rwxrwx---. 1 u0_a263 media_rw    200604 Oct 13 11:19 zemala_x5f_lebendig_x5f_nicht_x5f_zahlen (1).html
+-rwxrwx---. 1 u0_a263 media_rw    203041 Oct 13 11:19 zemala_x5f_lebendig_x5f_nicht_x5f_zahlen (2).html
+-rwxrwx---. 1 u0_a263 media_rw    184243 Oct 13 11:20 zemala_x5f_lebendig_x5f_nicht_x5f_zahlen (3).html
+-rwxrwx---. 1 u0_a263 media_rw    171940 Oct 13 11:19 zemala_x5f_lebendig_x5f_nicht_x5f_zahlen.html
+-rwxrwx---. 1 u0_a263 media_rw    172262 Oct 14 09:52 zemala_x5f_live_x5f_offline_x5f_das.html
+-rwxrwx---. 1 u0_a263 media_rw     89399 Oct  6 23:36 zemala_x5f_minetest_x5f_analyse.html
+-rwxrwx---. 1 u0_a263 media_rw    195769 Nov  6 06:28 zemala_x5f_minetest_x5f_welt_x5f_aktiv.html
+-rw-rw----. 1 u0_a263 media_rw    175658 Nov  5 17:23 zemala_x5f_offline_x5f_frage_x5f_antwort (1).html
+-rw-rw----. 1 u0_a263 media_rw    175658 Nov  5 17:25 zemala_x5f_offline_x5f_frage_x5f_antwort (2).html
+-rw-rw----. 1 u0_a263 media_rw    175658 Nov  5 17:21 zemala_x5f_offline_x5f_frage_x5f_antwort.html
+-rwxrwx---. 1 u0_a263 media_rw    186529 Oct 19 04:09 zemala_x5f_premium_x5f_kinnlade_x5f_v2.html
+-rwxrwx---. 1 u0_a263 media_rw    167447 Oct 19 04:09 zemala_x5f_premium_x5f_kinnlade_x5f_v3.html
+-rwxrwx---. 1 u0_a263 media_rw    177916 Nov  7 12:52 zemala_x5f_quartett_x5f_karte.html
+-rwxrwx---. 1 u0_a263 media_rw    192344 Nov  5 09:10 zemala_x5f_rekonstruktion_x5f_entwicklungskarte.html
+-rwxrwx---. 1 u0_a263 media_rw      4479 Nov  6 06:28 zemala_x5f_runde_x5f_heute_x5f_zusammenfassung (1).md
+-rwxrwx---. 1 u0_a263 media_rw      4479 Nov  6 06:28 zemala_x5f_runde_x5f_heute_x5f_zusammenfassung.md
+-rwxrwx---. 1 u0_a263 media_rw    188870 Nov  4 00:39 zemala_x5f_send_x5f_hub_x5f_feierabend.html
+-rwxrwx---. 1 u0_a263 media_rw    187457 Nov  5 18:21 zemala_x5f_stufe_x5f_gleich_x5f_offline (1).html
+-rwxrwx---. 1 u0_a263 media_rw    187457 Nov  5 18:21 zemala_x5f_stufe_x5f_gleich_x5f_offline.html
+-rwxrwx---. 1 u0_a263 media_rw    190907 Nov  6 00:41 zemala_x5f_stufe_x5f_offline_x5f_wie.html
+-rwxrwx---. 1 u0_a263 media_rw    191278 Nov  5 19:56 zemala_x5f_stufe_x5f_satze_x5f_aus.html
+-rwxrwx---. 1 u0_a263 media_rw    187608 Oct 15 15:09 zemala_x5f_test_x5f_kit_x5f_detail.html
+-rwxrwx---. 1 u0_a263 media_rw    174903 Nov  6 06:28 zemala_x5f_test_x5f_welt_x5f_aktiv.html
+-rw-rw----. 1 u0_a263 media_rw    191868 Nov  5 17:20 zemala_x5f_ubergabe_x5f_logik_x5f_offline (1).html
+-rw-rw----. 1 u0_a263 media_rw    191868 Nov  5 17:20 zemala_x5f_ubergabe_x5f_logik_x5f_offline (2).html
+-rwxrwx---. 1 u0_a263 media_rw    191868 Nov  5 12:47 zemala_x5f_ubergabe_x5f_logik_x5f_offline.html
+-rwxrwx---. 1 u0_a263 media_rw    209249 Nov  4 08:16 zemala_x5f_v1_x5f_adapter_x5f_legacy.html
+-rwxrwx---. 1 u0_a263 media_rw    224635 Nov  4 08:16 zemala_x5f_v1_x5f_adapter_x5f_v2.html
+-rwxrwx---. 1 u0_a263 media_rw    213708 Nov  4 08:16 zemala_x5f_v1_x5f_gesamt_x5f_system (1).html
+-rwxrwx---. 1 u0_a263 media_rw    213708 Nov  4 08:16 zemala_x5f_v1_x5f_gesamt_x5f_system.html
+-rwxrwx---. 1 u0_a263 media_rw    214331 Nov  4 08:16 zemala_x5f_v1_x5f_integration_x5f_explorer (1).html
+-rwxrwx---. 1 u0_a263 media_rw    214331 Nov  4 08:16 zemala_x5f_v1_x5f_integration_x5f_explorer.html
+-rwxrwx---. 1 u0_a263 media_rw     13749 Oct  1 13:42 zemala_x5f_v3_x5f_1_x5f_frozen.html
+-rwxrwx---. 1 u0_a263 media_rw     28335 Oct  1 14:37 zemala_x5f_v5_x5f_eu_x5f_benchmark_x5f_fertig (1).html
+-rwxrwx---. 1 u0_a263 media_rw    209093 Nov  5 11:33 zemala_x5f_vorreiter_x5f_profil_x5f_felder (1).html
+-rwxrwx---. 1 u0_a263 media_rw      3087 Nov  6 06:28 zemala_x5f_voxel_x5f_1block_x5f_echt_x5f_messung_x5f_0342.json.txt
+-rwxrwx---. 1 u0_a263 media_rw    189720 Nov  6 06:28 zemala_x5f_voxel_x5f_block_x5f_watcher.html
+-rwxrwx---. 1 u0_a263 media_rw      2417 Nov  6 06:28 zemala_x5f_voxel_x5f_bridge_x5f_ECHT_x5f_0347.json.txt
+-rwxrwx---. 1 u0_a263 media_rw      4341 Nov  6 06:28 zemala_x5f_voxel_x5f_watcher_x5f_ECHT_x5f_GRUEEN_x5f_0345.json (1).txt
+-rwxrwx---. 1 u0_a263 media_rw      4341 Nov  6 06:28 zemala_x5f_voxel_x5f_watcher_x5f_ECHT_x5f_GRUEEN_x5f_0345.json.txt
+-rwxrwx---. 1 u0_a263 media_rw      5000 Nov  6 06:29 zemala_x5f_voxel_x5f_zwilling_x5f_prototyp.json.txt
+-rwxrwx---. 1 u0_a263 media_rw    193734 Oct 14 17:35 zemala_x5f_zeitstempel_x5f_eingang_x5f_schema.html
+-rwxrwx---. 1 u0_a263 media_rw       297 Nov  9 19:27 zemala_zero_drift_metrics (1).csv
+-rwxrwx---. 1 u0_a263 media_rw       297 Nov  9 18:06 zemala_zero_drift_metrics.csv
+-rwxrwx---. 1 u0_a263 media_rw     14657 Oct  7 01:15 zugeklappt_x5f_keine_x5f_antwort_x5f_fix.html
+-rwxrwx---. 1 u0_a263 media_rw   5932263 Nov  4 01:02 zwilling_log.jsonl
+Process Group PGID: 21425
+</untrusted_context>

@@ -1,0 +1,197 @@
+import json
+import os
+import subprocess
+import requests
+
+BASE = os.path.expanduser("~/ifr_system")
+CORE = os.path.expanduser("~/zemala-core")
+INPUT_FILE = os.path.join(BASE, "input", "input.txt")
+
+OLLAMA_URL = "http://127.0.0.1:11434/api/generate"
+MODEL = "marie-v1"
+
+EMITTER = os.path.join(CORE, "scripts", "emit_event.sh")
+VERIFIER = os.path.join(CORE, "scripts", "verify.sh")
+
+ALLOWED_COMMANDS = {
+    "show_status",
+    "cleanup_memory",
+}
+
+def call_marie(user_input):
+    payload = {
+        "model": MODEL,
+        "prompt": (
+            "Return ONLY JSON.\n"
+            'Allowed commands: "show_status", "cleanup_memory".\n'
+            'Format: {"command":"show_status"}\n\n'
+            f"User: {user_input}"
+        ),
+        "stream": False,
+        "format": "json",
+        "options": {
+            "temperature": 0.1,
+            "num_predict": 30,
+        },
+    }
+
+    try:
+        response = requests.post(
+            OLLAMA_URL,
+            json=payload,
+            timeout=90,
+        )
+        response.raise_for_status()
+
+        data = response.json()
+        return data.get("response", "")
+
+    except Exception as exc:
+        print(f"[MARIE] Ollama unavailable: {exc}")
+        return ""
+
+
+def resolve_command(model_response, original_input):
+    try:
+        decision = json.loads(model_response)
+        command = decision.get("command")
+
+        if command in ALLOWED_COMMANDS:
+            return command
+
+    except (json.JSONDecodeError, TypeError, AttributeError):
+        pass
+
+    # Deterministischer Fallback:
+    # Rohinput wird NICHT als ausführbarer Shell-Befehl verwendet.
+    # Er erzeugt lediglich ein zulässiges Ereignis.
+    return "show_status"
+
+
+def emit_event(command):
+    if not os.path.isfile(EMITTER):
+        raise RuntimeError(f"Emitter fehlt: {EMITTER}")
+
+    result = subprocess.run(
+        [
+            "bash",
+            EMITTER,
+            "SYSTEM",
+            command,
+            "termux",
+        ],
+        capture_output=True,
+        text=True,
+    )
+
+    if result.returncode != 0:
+        raise RuntimeError(
+            f"Emitter fehlgeschlagen ({result.returncode}): "
+            f"{result.stderr.strip()}"
+        )
+
+    print(result.stdout.strip())
+    return True
+
+
+def verify_ledger():
+    if not os.path.isfile(VERIFIER):
+        raise RuntimeError(f"Verifier fehlt: {VERIFIER}")
+
+    result = subprocess.run(
+        ["bash", VERIFIER],
+        capture_output=True,
+        text=True,
+    )
+
+    print(result.stdout.strip())
+
+    if result.returncode != 0:
+        print(result.stderr.strip())
+        print("[ZEMALA] VERIFICATION FAILED")
+        return False
+
+    print("[ZEMALA] VERIFICATION PASS")
+    return True
+
+
+def execute(command, original_input):
+    print(f"[ZEMALA] command={command}")
+
+    # 1. Event erzeugen und kanonisch versiegeln.
+    emit_event(command)
+
+    # 2. Reale Verifikationskette verwenden.
+    if not verify_ledger():
+        print("[ZEMALA] Downstream execution BLOCKED.")
+        return False
+
+    # 3. Erst nach erfolgreicher Integritätsprüfung lokale Aktion.
+    if command == "show_status":
+        message = (
+            "MARIE: Herzschlag stabil. "
+            "ZEMALA-Ledger erfolgreich verifiziert."
+        )
+
+    elif command == "cleanup_memory":
+        message = "MARIE: Cleanup-Anforderung verarbeitet."
+
+    else:
+        # Sollte wegen der Whitelist niemals erreichbar sein.
+        return False
+
+    print(f"[ZEMALA] {message}")
+
+    subprocess.run(
+        [
+            "termux-notification",
+            "--id",
+            "marie_vitals",
+            "--title",
+            "MARIE VITALWERTE",
+            "--content",
+            message,
+        ],
+        check=False,
+    )
+
+    subprocess.run(
+        ["termux-clipboard-set", message],
+        check=False,
+    )
+
+    return True
+
+
+def main():
+    if not os.path.isfile(INPUT_FILE):
+        print(f"[ZEMALA] Input fehlt: {INPUT_FILE}")
+        return
+
+    with open(INPUT_FILE, "r", encoding="utf-8") as f:
+        original_input = f.read().strip()
+
+    if not original_input:
+        return
+
+    print(f"[ZEMALA] INPUT: {original_input}")
+
+    model_response = call_marie(original_input)
+
+    print(f"[MARIE] RESPONSE: {model_response}")
+
+    command = resolve_command(
+        model_response,
+        original_input,
+    )
+
+    print(f"[ZEMALA] RESOLVED COMMAND: {command}")
+
+    execute(
+        command,
+        original_input,
+    )
+
+
+if __name__ == "__main__":
+    main()

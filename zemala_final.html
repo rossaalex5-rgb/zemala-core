@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zemala | System-Audit V1.4.4</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { background-color: #ffffff; color: #1a1a1a; font-family: 'Inter', -apple-system, sans-serif; line-height: 1.6; }
+        .hero-section { padding: 100px 20px; max-width: 800px; margin: 0 auto; }
+        .kicker { color: #0b6efd; font-weight: 700; text-transform: uppercase; font-size: 0.9rem; letter-spacing: 1px; margin-bottom: 12px; }
+        h1 { font-size: 3.5rem; font-weight: 800; line-height: 1.1; margin: 0 0 20px 0; letter-spacing: -0.03em; }
+        .lead { font-size: 1.25rem; color: #4a4a4a; margin-bottom: 40px; }
+        .audit-box { background: #f8f9fa; border-left: 5px solid #1a1a1a; padding: 20px; border-radius: 4px; margin-bottom: 40px; }
+        .btn-zemala { padding: 14px 28px; font-weight: 600; border-radius: 8px; transition: all 0.2s; }
+        .btn-zemala:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+        .seal-badge { 
+            display: inline-flex; align-items: center; gap: 8px; padding: 12px 16px; 
+            border-radius: 10px; background: #f8fafc; border: 1px solid #e6eefb;
+            margin-top: 24px; animation: slideIn 0.3s ease-out;
+        }
+        .seal-text { font-weight: 600; color: #0b6efd; font-size: 0.95rem; }
+        .seal-hash { font-family: 'Courier New', monospace; font-size: 0.85rem; color: #6b7280; margin-top: 8px; word-break: break-all; animation: slideIn 0.4s ease-out; }
+        .seal-spinner {
+            width: 18px; height: 18px; border: 3px solid rgba(11,110,253,0.12);
+            border-top-color: #0b6efd; border-radius: 50%; animation: spin 0.9s linear infinite;
+        }
+        @keyframes spin { to { transform: rotate(360deg); } }
+        @keyframes slideIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+</head>
+<body>
+
+<div class="hero-section">
+    <div class="kicker">Zemala Intelligence</div>
+    <h1>KI-Integrität.<br>Nachweisbar lokal.</h1>
+    <p class="lead">Jeder Klick wird in ein deterministisch berechnetes Ereignis übersetzt. Der Audit-Trail ist lokal versiegelt und jederzeit reproduzierbar.</p>
+
+    <div class="audit-box">
+        <strong>Status: Marker 12.1 (Crystallized)</strong><br>
+        <span style="font-family: monospace; font-size: 0.85rem; color: #666;">Validation Source: deterministic_contract_v1</span>
+    </div>
+
+    <div class="d-flex gap-3 flex-wrap" id="cta-area">
+        <button class="btn btn-dark btn-zemala" data-intent="audit" data-action="soft_capture" data-variant="A" onclick="IntentRouter.process(this)">
+            Pilot-Test starten
+        </button>
+        <button class="btn btn-outline-dark btn-zemala" data-intent="audit" data-action="hard_capture" data-variant="B" onclick="IntentRouter.process(this)">
+            Technische Demo
+        </button>
+    </div>
+</div>
+
+<script>
+    function canonicalize(obj) {
+        if (obj === null || typeof obj !== 'object') return obj;
+        if (Array.isArray(obj)) return obj.map(canonicalize);
+        const keys = Object.keys(obj).sort();
+        const out = {};
+        for (const k of keys) { out[k] = canonicalize(obj[k]); }
+        return out;
+    }
+
+    async function sha256Hex(str) {
+        const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(str));
+        return Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, '0')).join('');
+    }
+
+    const IntentRouter = {
+        process: async function(element) {
+            element.disabled = true;
+            element.innerHTML = `<span class="seal-spinner d-inline-block" style="vertical-align: middle; margin-right: 8px;"></span><span>Validating...</span>`;
+
+            const data = {
+                id: `evt_12_${Date.now()}`,
+                intent: element.dataset.intent,
+                action: element.dataset.action,
+                variant: element.dataset.variant,
+                timestamp: new Date().toISOString(),
+                system_anchor: { marker: 12, status: "crystallized", validation_source: "deterministic_contract_v1" }
+            };
+
+            const hash = await sha256Hex(JSON.stringify(canonicalize(data)));
+            const contract = { ...data, event_hash: hash };
+
+            // Speichern für Export & Ledger
+            try {
+                const ledger = JSON.parse(localStorage.getItem('zemalaledger') || '[]');
+                ledger.push(contract);
+                localStorage.setItem('zemalaledger', JSON.stringify(ledger));
+
+                const jsonlLine = JSON.stringify(contract) + "\n";
+                const existingJsonl = localStorage.getItem('zemalaeventjsonl') || "";
+                localStorage.setItem('zemalaeventjsonl', existingJsonl + jsonlLine);
+            } catch(e) {}
+
+            setTimeout(() => {
+                this.updateUI(element, contract);
+            }, 420);
+        },
+
+        updateUI: function(el, contract) {
+            el.innerHTML = "✓ Erfasst";
+            el.classList.replace('btn-dark', 'btn-success');
+            el.classList.replace('btn-outline-dark', 'btn-success');
+
+            const oldSeal = document.getElementById('seal-container');
+            if (oldSeal) oldSeal.remove();
+
+            const sealHTML = `
+                <div id="seal-container" style="width: 100%; display: block;">
+                    <div class="seal-badge">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 2l2.5 4.5L19 8l-3.5 2.5L16 15l-4-2-4 2 1.5-4.5L5 8l4.5-1.5L12 2z" fill="#0b6efd"/></svg>
+                        <span class="seal-text">Integrität lokal bestätigt</span>
+                    </div>
+                    <div class="seal-hash">Hash: <code>${contract.event_hash}</code></div>
+                    <button class="btn btn-sm btn-outline-primary mt-3 w-100" style="font-weight: bold; border-width: 2px;" onclick="exportEventLog()">
+                        AUDIT-LOG EXPORTIEREN (.jsonl)
+                    </button>
+                </div>
+            `;
+            document.getElementById('cta-area').insertAdjacentHTML('afterend', sealHTML);
+        }
+    };
+
+    function exportEventLog() {
+        const jsonl = localStorage.getItem('zemalaeventjsonl') || "";
+        if (!jsonl) { alert("Keine Daten!"); return; }
+        const blob = new Blob([jsonl], { type: 'application/json' });
+        const a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = `zemala_event_log_${Date.now()}.jsonl`;
+        a.click();
+    }
+</script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+  408          post_data = self.rfile.read(content_length)
+  409          payload = json.loads(post_data.decode('utf-8'))
+  410          command = payload.get("cmd")
+  411          response_data = {"status": "ERROR", "payload": ""}
+  412          try:
+  413              if command in ["termux-battery-status", "termux-telephony-deviceid", "termux-wifi-connectioninfo"]:
+  414                  result = subprocess.check_output([command], stderr=subprocess.STDOUT)
+  415                  response_data = {"status": "SUCCESS", "payload": json.loads(result.decode('utf-8'))}
+  416              elif command == "termux-notification":
+  417                  title = payload.get("title", "ZEMALA CORE")
+  418                  content = payload.get("content", "Ledger Update")
+  419                  subprocess.run(["termux-notification", "-t", title, "-c", content])
+  420                  response_data = {"status": "SUCCESS", "payload": "Notification pushed"}
+  421          except Exception as e:
+  422              response_data = {"status": "EXCEPTION", "error": str(e)}
+  423          self.send_response(200)
+  424          self.send_header('Content-Type', 'application/json')
+  425          self.end_headers()
+  426          self.wfile.write(json.dumps(response_data).encode('utf-8'))
+  427  if __name__ == '__main__':
+  428      server = http.server.HTTPServer(('127.0.0.1', PORT), ZemalaBridgeHandler)
+  429      print(f"[ZEMALA-LOOP-378] Local Bridge active on port {PORT}.")
+  430      try:
+  431          server.serve_forever()
+  432      except KeyboardInterrupt:
+  433          print("\n[ZEMALA] Bridge closed.")
+  434  EOF
+  435  python3 -m http.server 8888 --bind 127.0.0.1
+  436  lsof -i -P -n
+  437  history 20
+  438  #!/usr/bin/env bash
+  439  # Hardware-Sensorik-Einkopplung für die SSoT
+  440  STATE_FILE="$HOME/zemala-core/vault/state.json"
+  441  LOG_FILE="$HOME/zemala-core/logs/hardware_api.log"
+  442  echo "[$(date +%T)] Starte Hardware-Scan..." >> "$LOG_FILE"
+  443  # 1. Batterie-Status abgreifen via Termux-API
+  444  if command -v termux-battery-status &> /dev/null; then     BATTERY_DATA=$(termux-battery-status);     BATT_PCT=$(echo "$BATTERY_DATA" | grep -o '"percentage": [0-9]*' | awk '{print $2}');     BATT_TEMP=$(echo "$BATTERY_DATA" | grep -o '"temperature": [0-9.]*' | awk '{print $2}');          echo "Batterie: $BATT_PCT%, Temp: $BATT_TEMP°C" >> "$LOG_FILE";     
+  445      if [ "$BATT_PCT" -le 15 ]; then         termux-notification --title "ZEMALA CORE WARNUNG" --content "Batteriestand kritisch: $BATT_PCT%" --id 99;     fi; else     echo "Fehler: termux-api nicht erreichbar oder Befehl fehlt." >> "$LOG_FILE"; fi
+  446  # Zeigt die letzten 40 Befehle aus der History an und speichert sie in history_check.txt
+  447  history 40 > history_check.txt && cat history_check.txt

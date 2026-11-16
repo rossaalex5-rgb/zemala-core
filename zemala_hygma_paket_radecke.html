@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zemala · HYGMA-Paket · Bernd Radecke</title>
+<style>
+:root {
+  --ihk:      #004B87;
+  --ihk-dark: #00356B;
+  --ihk-lt:   #EBF2F9;
+  --text:     #1A1A1A;
+  --muted:    #555;
+  --border:   #E0E0E0;
+  --bg-gray:  #F5F5F5;
+  --green:    #2E7D4F;
+  --green-bg: #EEF7F2;
+  --red:      #C0392B;
+  --red-bg:   #FDECEA;
+  --amber:    #9A6000;
+  --amber-bg: #FEF7E6;
+  --max-w:    900px;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:#fff;color:var(--text);font-family:'Segoe UI',Arial,sans-serif;font-size:14px;line-height:1.7;padding:2rem 1rem}
+h1{font-size:1.6rem;font-weight:700;color:var(--ihk-dark);margin-bottom:.5rem}
+h2{font-size:1.15rem;font-weight:700;color:var(--ihk-dark);margin-bottom:.8rem;margin-top:1.5rem}
+h3{font-size:.95rem;font-weight:700;color:var(--ihk-dark);margin-bottom:.5rem;margin-top:1rem}
+p{margin-bottom:.8rem;font-size:.9rem}
+ul{padding-left:1.4rem;margin-bottom:.8rem}
+li{margin-bottom:.3rem;font-size:.9rem}
+strong{font-weight:700}
+
+.wrap{max-width:var(--max-w);margin:0 auto}
+
+/* Nav */
+.doc-nav{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:2rem;border-bottom:3px solid var(--ihk);padding-bottom:1rem}
+.doc-nav a{font-size:.75rem;font-weight:700;color:var(--ihk);border:1px solid var(--ihk);padding:4px 12px;text-decoration:none;border-radius:2px;transition:background .15s,color .15s}
+.doc-nav a:hover{background:var(--ihk);color:#fff}
+
+/* Header */
+.pkg-header{background:linear-gradient(135deg,#001f42,#004B87 60%,#006bb3);color:#fff;padding:2rem;margin-bottom:2rem;border-radius:2px}
+.pkg-header .label{font-size:.65rem;letter-spacing:.15em;text-transform:uppercase;opacity:.6;margin-bottom:.3rem}
+.pkg-header h1{color:#fff;font-size:1.5rem;margin-bottom:.8rem}
+.pkg-header .meta{font-size:.8rem;opacity:.8;display:flex;flex-wrap:wrap;gap:1rem}
+.pkg-header .meta span{display:flex;align-items:center;gap:.3rem}
+
+/* Document sections */
+.doc-section{border:1px solid var(--border);margin-bottom:2.5rem;border-radius:2px}
+.doc-section-header{background:var(--ihk);color:#fff;padding:1rem 1.5rem;display:flex;align-items:center;gap:.8rem}
+.doc-section-header .badge-num{background:rgba(255,255,255,.2);font-size:.7rem;font-weight:700;padding:2px 8px;border-radius:2px;letter-spacing:.05em}
+.doc-section-header h2{color:#fff;margin:0;font-size:1rem}
+.doc-section-body{padding:1.5rem}
+
+/* Sys-pos box */
+.sys-pos{background:var(--ihk-lt);border-left:4px solid var(--ihk);padding:.9rem 1.1rem;margin-bottom:1.3rem;font-size:.82rem;color:var(--ihk-dark)}
+.sys-pos strong{color:var(--ihk-dark)}
+
+/* Risk warnings */
+.risk-box{background:var(--red-bg);border-left:4px solid var(--red);padding:.8rem 1rem;margin:1rem 0;font-size:.85rem}
+.risk-box strong{color:var(--red)}
+.warn-box{background:var(--amber-bg);border-left:4px solid var(--amber);padding:.8rem 1rem;margin:1rem 0;font-size:.85rem}
+.warn-box strong{color:var(--amber)}
+.ok-box{background:var(--green-bg);border-left:4px solid var(--green);padding:.8rem 1rem;margin:1rem 0;font-size:.85rem}
+.ok-box strong{color:var(--green)}
+
+/* Email block */
+.email-meta{background:var(--bg-gray);padding:.9rem 1.1rem;font-size:.82rem;margin-bottom:1.2rem;border:1px solid var(--border)}
+.email-meta .row{display:flex;gap:.5rem;margin-bottom:.2rem}
+.email-meta .row .lbl{font-weight:700;color:var(--muted);min-width:70px}
+.email-body{font-size:.9rem;line-height:1.75;white-space:pre-line}
+
+/* Table */
+table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.82rem}
+th{background:var(--bg-gray);color:var(--muted);font-weight:700;font-size:.72rem;text-transform:uppercase;letter-spacing:.07em;padding:.6rem .9rem;border:1px solid var(--border);text-align:left}
+td{padding:.65rem .9rem;border:1px solid var(--border);vertical-align:top}
+tr:nth-child(even) td{background:#FAFAFA}
+
+/* Checklist */
+.check-list{list-style:none;padding:0}
+.check-list li{display:flex;gap:.8rem;padding:.6rem .8rem;border-bottom:1px solid var(--border);font-size:.85rem;align-items:flex-start}
+.check-list li:last-child{border-bottom:none}
+.check-list .cb{flex-shrink:0;width:18px;height:18px;border:2px solid var(--border);border-radius:2px;margin-top:.1rem}
+.pri-1{color:var(--red);font-weight:700;font-size:.72rem;flex-shrink:0;padding-top:.15rem}
+.pri-2{color:var(--amber);font-weight:700;font-size:.72rem;flex-shrink:0;padding-top:.15rem}
+.pri-3{color:var(--green);font-weight:700;font-size:.72rem;flex-shrink:0;padding-top:.15rem}
+
+/* FAQ */
+.faq-item{border:1px solid var(--border);margin-bottom:-1px}
+.faq-q{padding:.85rem 1.1rem;font-weight:700;font-size:.88rem;color:var(--ihk-dark);background:var(--bg-gray)}
+.faq-a{padding:.8rem 1.1rem;font-size:.85rem;color:var(--muted);line-height:1.6}
+
+/* Hash badge */
+.hash-badge{font-family:monospace;font-size:.72rem;color:var(--muted);background:var(--bg-gray);border:1px solid var(--border);padding:.4rem .8rem;margin-top:1.2rem;display:flex;align-items:center;gap:.5rem}
+.hash-badge .lbl{font-weight:700;color:var(--text);font-family:sans-serif;text-transform:uppercase;font-size:.65rem;letter-spacing:.08em}
+
+/* Todo list at bottom of each doc */
+.todo-block{background:#F0F0F0;padding:.9rem 1rem;margin-top:1.3rem;font-size:.82rem}
+.todo-block .todo-title{font-weight:700;font-size:.7rem;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin-bottom:.5rem}
+.todo-block ol{padding-left:1.2rem}
+.todo-block li{margin-bottom:.25rem}
+
+/* Onepager cols */
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin:1rem 0}
+@media(max-width:600px){.two-col{grid-template-columns:1fr}}
+
+/* Footer */
+.pkg-footer{border-top:3px solid var(--ihk);padding:1.5rem 0 0;font-size:.78rem;color:var(--muted);margin-top:2rem}
+.pkg-footer strong{color:var(--text)}
+
+/* Print */
+@media print{
+  .doc-nav{display:none}
+  .doc-section{page-break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<!-- NAV -->
+<div class="doc-nav">
+  <a href="#email">A · E-Mail</a>
+  <a href="#onepager">B · One-Pager</a>
+  <a href="#tldr">C · TL;DR Behörde</a>
+  <a href="#faq">D · FAQ</a>
+  <a href="#checkliste">E · Checkliste</a>
+</div>
+
+<!-- HEADER -->
+<div class="pkg-header">
+  <div class="label">Zemala · Compliance durch Architektur · Vertraulich</div>
+  <h1>HYGMA-Paket — Bernd Radecke</h1>
+  <div class="meta">
+    <span>📅 Erstellt: 10. Juni 2026</span>
+    <span>📍 Standort: Altkaitz 1b, 01217 Dresden</span>
+    <span>⚖️ Rahmen: EU AI Act · DSGVO · HWK</span>
+    <span>🏗️ Zemala Pathfinder v1</span>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════════════ -->
+<!-- A · E-MAIL                                    -->
+<!-- ══════════════════════════════════════════════ -->
+<div class="doc-section" id="email">
+  <div class="doc-section-header">
+    <span class="badge-num">OUTPUT A</span>
+    <h2>E-Mail an Bernd Radecke · Radecke's HYGMA</h2>
+  </div>
+  <div class="doc-section-body">
+
+    <div class="sys-pos">
+      <strong>System-Positionierung:</strong> Bernd Radecke ist Inhaber eines Meisterbetriebs für Reinigung und Desinfektion, gegründet 1991, mit Schwerpunkt auf sozialen Einrichtungen (Pflegeheime, Seniorenheime, öffentliche Institutionen). Im AI-Act-Sinne ist HYGMA <em>Betreiber</em> — das Unternehmen nutzt oder plant zu nutzen, entwickelt aber keine eigenen KI-Systeme. Besondere Relevanz: HYGMA arbeitet direkt in Einrichtungen, die selbst unter strenge Compliance-Anforderungen fallen (Pflegeheime, ASB, Cultus gGmbH). Daten über Reinigungsvorgänge in diesen Einrichtungen berühren sensible Bereiche (Hygieneprotokolle, Personenbezug durch Raumbelegung).
+    </div>
+
+    <div class="email-meta">
+      <div class="row"><span class="lbl">An:</span><span>Bernd Radecke · Radecke's HYGMA &lt;hygma@web.de&gt;</span></div>
+      <div class="row"><span class="lbl">Von:</span><span>Alexander Georg Rossa · Mit Sorgfalt und Liebe e.K. · Allee 18, 25554 Wilster</span></div>
+      <div class="row"><span class="lbl">Betreff:</span><span>HYGMA · Digitale Hygieneprotokolle mit Nachweispflicht — 30-Minuten-Termin + Unterlagen</span></div>
+      <div class="row"><span class="lbl">Anhänge:</span><span>IHK-Ratgeber AI Act (PDF) · Zemala-Compliance-Ratgeber (PDF) · Dieses Paket</span></div>
+    </div>
+
+    <div class="email-body">Sehr geehrter Herr Radecke,
+
+ich wende mich mit einem konkreten Vorschlag an Sie — weil ich glaube, dass Ihr Betrieb für das, was ich Ihnen zeigen möchte, besser aufgestellt ist als die meisten.
+
+Seit 1991 arbeiten Sie vorwiegend in sozialen Einrichtungen — Pflegeheimen, Seniorenheimen, öffentlichen Institutionen. Das ist keine Nebenbeschäftigung: Das ist Ihr Kerngeschäft. Und genau diese Kundengruppe steht vor einer Entwicklung, die ich für Sie in eine Chance umwandeln möchte.
+
+Warum jetzt? Pflegeeinrichtungen, Krankenhäuser und soziale Träger werden zunehmend verpflichtet, die Qualität ihrer Dienstleistungen — einschließlich externer Reinigungsleistungen — lückenlos und nachweisbar zu dokumentieren. Heimaufsichten, Gesundheitsämter und nun auch die Anforderungen des EU AI Acts (insbesondere Art. 12 und Art. 4) verlangen nach auditierbaren Nachweisen. Wer diese Nachweise erbringen kann, hat einen echten Wettbewerbsvorteil.
+
+Was ich Ihnen anbiete:
+→ Ein digitales Hygieneprotokoll-System: lokal, manipulationssicher, SHA-256-versiegelt — als Nachweis gegenüber Ihren institutionellen Kunden.
+→ KI-gestützte Qualitätsprüfung mit Human Oversight: keine automatischen Entscheidungen ohne Ihre Mitarbeitenden.
+→ Vorbereitung auf die AI-Act-Arbeitgeberpflicht (Art. 4): Dokumentation der KI-Kompetenzen Ihres Teams, seit dem 2. Februar 2025 verpflichtend.
+→ Ein Alleinstellungsmerkmal gegenüber Mitbewerbern: „Radecke's HYGMA — Reinigung mit nachweisbarem Standard."
+
+Das System läuft lokal, ohne Cloud-Abhängigkeit, und ist ohne IT-Vorkenntnisse bedienbar. Wir passen es an Ihre bestehenden Abläufe an — kein Neuanfang, sondern eine Erweiterung dessen, was Sie seit über 30 Jahren gut machen.
+
+Als nächsten Schritt schlage ich ein 30-minütiges Gespräch vor — per Video oder in Dresden. Bitte nennen Sie mir zwei Terminmöglichkeiten, oder antworten Sie direkt auf diese E-Mail.
+
+Die beigefügten Unterlagen (IHK-Ratgeber AI Act, Zemala-Compliance-Ratgeber, dieses Paket) geben Ihnen vorab einen vollständigen Überblick.
+
+Mit freundlichen Grüßen,
+Alexander Georg Rossa
+Projektleitung &amp; System-Architektur
+Mit Sorgfalt und Liebe e.K.
+Allee 18 · 25554 Wilster
+[Telefon einfügen]
+
+P.S. Damit ich das Angebot optimal auf Ihre Situation zuschneiden kann, wäre es hilfreich zu wissen:
+1. In welchen Ihrer Einrichtungen wird aktuell bereits digital dokumentiert (z. B. Reinigungspläne, Laufzettel)?
+2. Nutzen Ihre Mitarbeitenden bereits Smartphones oder Tablets auf dem Einsatz?
+3. Gibt es einen festen Ansprechpartner bei Ihren größten Kunden (z. B. ASB, Pflegeheim An der Yenidze, Cultus gGmbH), mit dem eine gemeinsame Pilotplanung möglich wäre?
+4. Haben Sie oder Ihre Mitarbeitenden bereits Berührungspunkte mit dem Begriff „AI Act" oder digitaler Compliance gehabt?</div>
+
+    <div class="hash-badge">
+      <span class="lbl">SHA-256</span>
+      <span>[PLATZHALTER — nach finalem Export ersetzen: <code>sha256sum zemala_hygma_paket_radecke.html</code>]</span>
+    </div>
+
+    <div class="todo-block">
+      <div class="todo-title">Prüf-To-Do · Output A</div>
+      <ol>
+        <li><strong>[Prio 1]</strong> Absendertelefon in E-Mail ergänzen.</li>
+        <li><strong>[Prio 1]</strong> Anhänge physisch anfügen (IHK-PDF, Zemala-Ratgeber-HTML/PDF) vor Versand.</li>
+        <li><strong>[Prio 2]</strong> Versand-Zeitpunkt im Ledger dokumentieren (Datum, Empfänger, Hash).</li>
+        <li><strong>[Prio 2]</strong> Prüfen: Gibt es persönliche Kontakte in das HYGMA-Netzwerk (Dresden-spezifisch) für Warmkontakt?</li>
+      </ol>
+    </div>
+
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════════════ -->
+<!-- B · ONE-PAGER                                 -->
+<!-- ══════════════════════════════════════════════ -->
+<div class="doc-section" id="onepager">
+  <div class="doc-section-header">
+    <span class="badge-num">OUTPUT B</span>
+    <h2>One-Pager Pilotangebot · HYGMA Digitale Hygieneprotokolle</h2>
+  </div>
+  <div class="doc-section-body">
+
+    <div class="sys-pos">
+      <strong>System-Positionierung:</strong> HYGMA ist ein Betreiber-Knoten im Zemala-Kreislauf: Handwerksbetrieb + Dienstleister im Hygiene-/Reinigungssektor für institutionelle Kunden. Vorhandene Fähigkeiten: 35 Jahre Branchenerfahrung, Zertifizierung Desinfektionsschutz (HWK), gewachsenes Vertrauen bei Großkunden in sozialen Einrichtungen. Fehlend (typischerweise): AI-Act-Compliance-Kenntnisse, digitale Dokumentationsinfrastruktur, Nachweisinstrumente für Qualitätssicherung gegenüber Heimaufsichten und Behörden.
+    </div>
+
+    <h2 style="border-bottom:2px solid var(--ihk);padding-bottom:.5rem;color:var(--ihk)">30-Tage-Pilot: Digitales Hygieneprotokoll mit AI-Act-Compliance für Radecke's HYGMA</h2>
+
+    <div class="two-col">
+      <div>
+        <h3>Ziel</h3>
+        <p>Radecke's HYGMA dokumentiert Reinigungsleistungen in sozialen Einrichtungen künftig digital, manipulationssicher und behördlich nachweisbar. Das System dient gleichzeitig als Qualitätsnachweis gegenüber institutionellen Kunden (Pflegeheimen, ASB, Cultus gGmbH) und als Grundlage für die AI-Act-Compliance des Betriebs als Arbeitgeber (Art. 4).</p>
+
+        <h3>Scope des Pilots (MVP)</h3>
+        <ul>
+          <li>Digitale Erfassung von Reinigungsvorgängen: Raum, Zeitpunkt, Mitarbeitende (pseudonymisiert), Checkliste</li>
+          <li>Lokales Logging: Append-Only, SHA-256-versiegelt, nicht manipulierbar</li>
+          <li>Human Oversight: jede Protokolleintragung wird von einer autorisierten Person bestätigt</li>
+          <li>Keine Cloud-Abhängigkeit — alle Daten bleiben im Betrieb bzw. in der jeweiligen Einrichtung</li>
+          <li>Export: PDF-Bericht für Heimaufsicht / Gesundheitsamt auf Knopfdruck</li>
+        </ul>
+
+        <h3>Dauer</h3>
+        <p><strong>30 Tage</strong> ab Installationsdatum, verlängerbar. Beginn nach kurzer Einweisung des Personals (ca. 1 Std.) und Abschluss eines Auftragsverarbeitungsvertrags (AVV) mit der Piloteinrichtung.</p>
+      </div>
+      <div>
+        <h3>Erfolgskriterien</h3>
+        <ul>
+          <li>100 % der protokollierten Reinigungsvorgänge digital erfasst und durch Mitarbeiter bestätigt</li>
+          <li>Vollständiges Audit-Log vorhanden (SHA-256-Hash pro Eintrag)</li>
+          <li>Mindestens ein auswertbarer Bericht für Piloteinrichtung erstellt</li>
+          <li>Personal: mind. 1 KI-Kompetenz-Schulungseinheit absolviert (Art. 4 AI Act)</li>
+          <li>Keine Cloud-Übertragung personenbezogener Daten ohne Einwilligung und AVV</li>
+        </ul>
+
+        <h3>Grober Kostenrahmen</h3>
+        <table>
+          <tr><th>Position</th><th>Hinweis</th></tr>
+          <tr><td>Hardware (Tablet / Gerät)</td><td>Ggf. vorhandene Geräte nutzbar</td></tr>
+          <tr><td>Pilot-Setup & Dokumentation</td><td>[Zemala-Angebot separat]</td></tr>
+          <tr><td>KI-Kompetenz-Schulung Personal</td><td>1 Std., intern oder extern</td></tr>
+          <tr><td>Laufende Kosten Pilot</td><td>Lokal, keine Cloud-Gebühr</td></tr>
+          <tr><td>AVV mit Piloteinrichtung</td><td>Einmaliger Aufwand, Vorlage vorhanden</td></tr>
+        </table>
+      </div>
+    </div>
+
+    <div class="ok-box">
+      <strong>✓ Strategischer Vorteil:</strong> Radecke's HYGMA kann gegenüber institutionellen Kunden als erster Reinigungsdienstleister in Dresden ein behördlich auditierbares Hygieneprotokoll vorweisen — das schafft Vertrauen, reduziert Haftungsrisiken und stärkt die Verhandlungsposition bei Ausschreibungen.
+    </div>
+
+    <div class="risk-box">
+      <strong>⚠ Kritisches Risiko 1: Personenbezogene Daten von Bewohnern in Protokollen</strong><br>
+      Reinigungsprotokolle in Pflegeeinrichtungen können indirekt Rückschlüsse auf Bewohner ermöglichen (Zimmernummern, Zeitpunkte). Alle personenbezogenen Referenzen sind zu pseudonymisieren. Eine Datenschutz-Folgenabschätzung (DSFA) ist vor Pilotstart erforderlich.
+    </div>
+    <div class="risk-box">
+      <strong>⚠ Kritisches Risiko 2: Automatische Qualitätsbewertung ohne Human Oversight</strong><br>
+      KI-gestützte Qualitätsbewertungen (z. B. "Reinigung unzureichend") dürfen nur als Hinweis an Personal ausgegeben werden. Keine automatischen arbeitsrechtlich relevanten Auswertungen ohne menschliche Bestätigung.
+    </div>
+    <div class="warn-box">
+      <strong>⚠ Risiko 3: AI-Act-Arbeitgeberpflicht noch nicht erfüllt (Art. 4)</strong><br>
+      Seit dem 2. Februar 2025 sind Arbeitgeber verpflichtet sicherzustellen, dass alle Mitarbeitenden, die KI-Systeme nutzen, über ausreichende KI-Kompetenz verfügen. Diese Schulung muss dokumentiert werden — auch wenn es sich „nur" um eine Tablet-Anwendung handelt.
+    </div>
+
+    <h3>Startbedingungen</h3>
+    <ul>
+      <li>Auswahl einer Piloteinrichtung (z. B. ASB Seniorenheim oder Pflegeheim An der Yenidze)</li>
+      <li>Abschluss eines AVV mit der Piloteinrichtung</li>
+      <li>Mindestens ein Kick-off-Gespräch (30 min) mit Radecke und Piloteinrichtung</li>
+      <li>Schulung des eingesetzten Personals (ca. 1 Std.)</li>
+      <li>Klärung: Welches Gerät wird für die Protokollierung genutzt?</li>
+    </ul>
+
+    <div class="hash-badge">
+      <span class="lbl">SHA-256</span>
+      <span>[PLATZHALTER — <code>sha256sum</code> nach Finalisierung eintragen]</span>
+    </div>
+
+    <div class="todo-block">
+      <div class="todo-title">Prüf-To-Do · Output B</div>
+      <ol>
+        <li><strong>[Prio 1]</strong> Piloteinrichtung mit Radecke gemeinsam auswählen — ASB oder Pflegeheim An der Yenidze bevorzugt (bestehende Kundenbeziehung).</li>
+        <li><strong>[Prio 1]</strong> DSFA-Erfordernis klären: Werden in Protokollen Zimmernummern oder Zeitpunkte erfasst, die Rückschlüsse auf Bewohner ermöglichen?</li>
+        <li><strong>[Prio 2]</strong> Kostenrahmen-Tabelle mit echten Zahlen füllen, sobald Scope und Hardware geklärt.</li>
+      </ol>
+    </div>
+
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════════════ -->
+<!-- C · TL;DR BEHÖRDE                             -->
+<!-- ══════════════════════════════════════════════ -->
+<div class="doc-section" id="tldr">
+  <div class="doc-section-header">
+    <span class="badge-num">OUTPUT C</span>
+    <h2>TL;DR für IHK / Aufsichtsbehörde</h2>
+  </div>
+  <div class="doc-section-body">
+
+    <div class="sys-pos">
+      <strong>System-Positionierung:</strong> Dieses Dokument richtet sich an Behörden, Marktüberwachungsstellen, Heimaufsichten oder die IHK Dresden. Es dokumentiert den technischen und regulatorischen Status eines KI-Pilotprojekts im Reinigungsdienstleistungssektor und dient als erster Nachweis-Snapshot im Sinne von Art. 11–15 EU AI Act sowie als Basis für Ausschreibungsnachweise gegenüber institutionellen Auftraggebern.
+    </div>
+
+    <h2>Technischer Snapshot · Pilotprojekt HYGMA Digitale Hygieneprotokolle</h2>
+
+    <table>
+      <tr><th>Merkmal</th><th>Ausprägung</th></tr>
+      <tr><td><strong>Betreiber (AI Act Art. 3 Nr. 4)</strong></td><td>Bernd Radecke · Radecke's HYGMA · Altkaitz 1b, 01217 Dresden</td></tr>
+      <tr><td><strong>Technischer Partner / Systemarchitektur</strong></td><td>Alexander Georg Rossa · Mit Sorgfalt und Liebe e.K. · Allee 18, 25554 Wilster</td></tr>
+      <tr><td><strong>Branche</strong></td><td>Gebäudereinigung / Desinfektion / Hygieneservices — Meisterbetrieb (HWK), gegründet 1991, Schwerpunkt soziale Einrichtungen</td></tr>
+      <tr><td><strong>Regulatorischer Rahmen</strong></td><td>EU AI Act (in Kraft seit 01.08.2024) · DSGVO · HWK-Compliance · Regulatory Sandbox Art. 62 AI Act</td></tr>
+      <tr><td><strong>KI-Risikoklasse (vorläufig)</strong></td><td>Begrenztes Risiko (Protokollierungssystem, keine autonomen Entscheidungen). Pilotbetrieb unter behördlicher Begleitung angestrebt.</td></tr>
+      <tr><td><strong>Use Case</strong></td><td>Digitale, manipulationssichere Dokumentation von Reinigungsvorgängen und Hygienemaßnahmen in sozialen Einrichtungen (Pflegeheime, Seniorenheime, öffentliche Einrichtungen)</td></tr>
+      <tr><td><strong>Human Oversight</strong></td><td>Pflicht: jede Protokolleintragung erfordert menschliche Bestätigung durch autorisierten Mitarbeitenden. Kein automatisches Reporting ohne Freigabe.</td></tr>
+      <tr><td><strong>Datenhaltung</strong></td><td>Local-First. Kein Cloud-Upload ohne explizite Einwilligung und AVV mit der jeweiligen Einrichtung.</td></tr>
+      <tr><td><strong>Protokollierung</strong></td><td>Append-Only Ledger. SHA-256-Hash je Eintrag. Retention: mind. 6 Monate (Art. 12 AI Act).</td></tr>
+      <tr><td><strong>Datenschutz</strong></td><td>Pseudonymisierte Erfassung (keine Klarnamen im Ledger). DSFA vor Inbetriebnahme erforderlich (DSK Blacklist Nr. 11 prüfen).</td></tr>
+      <tr><td><strong>KI-Kompetenz (Art. 4)</strong></td><td>Schulung aller eingesetzten Mitarbeitenden vor Pilotstart geplant. Dokumentation der Schulung (Datum, Teilnehmer) gemäß AI-Act-Anforderung.</td></tr>
+    </table>
+
+    <h3>Compliance-Risiken (priorisiert)</h3>
+
+    <div class="warn-box">
+      <strong>RISIKO 1 · Mittel · Risikoklassifizierung zu bestätigen:</strong> Abhängig von Art der automatisierten Qualitätsbewertung kann das System als KI mit begrenztem oder höherem Risiko eingestuft werden. IHK-Einstufungstest wird vor Pilotstart durchgeführt.
+    </div>
+    <div class="warn-box">
+      <strong>RISIKO 2 · Mittel · Datenschutz in Piloteinrichtungen:</strong> Reinigungsprotokolle in Pflegeeinrichtungen können personenbezogene Daten der Bewohner berühren. AVV mit jeder Einrichtung vor Pilotstart erforderlich. DSFA-Pflicht prüfen.
+    </div>
+    <div class="warn-box">
+      <strong>RISIKO 3 · Mittel · KI-Kompetenzpflicht (Art. 4 AI Act):</strong> Seit 02.02.2025 sind Schulungen für alle KI-nutzenden Mitarbeitenden verpflichtend und müssen dokumentiert werden. Gilt auch für Tablet-basierte Dokumentationssysteme.
+    </div>
+    <div class="ok-box">
+      <strong>VORTEIL · Sozialer Sektor profitiert direkt:</strong> Digitale Hygieneprotokolle mit Audit-Trail stärken die Nachweisfähigkeit der betreuten Einrichtungen gegenüber Heimaufsichten und Gesundheitsämtern — ein messbarer gesellschaftlicher Nutzen.
+    </div>
+
+    <h3>Nachweisverfahren (Hash-Badge)</h3>
+    <p>Alle Pilot-Dokumente werden mit SHA-256 gehasht und im Append-Only Ledger erfasst. Prüfung durch Behörde:</p>
+    <div class="hash-badge" style="font-size:.8rem">
+      <span class="lbl">Prüfbefehl</span>
+      <code>sha256sum [dateiname]</code>&nbsp;→ Vergleich mit Ledger-Eintrag
+    </div>
+
+    <h3>Kontaktperson</h3>
+    <p>
+      <strong>Alexander Georg Rossa</strong> · Mit Sorgfalt und Liebe e.K.<br>
+      Allee 18 · 25554 Wilster · Schleswig-Holstein<br>
+      [E-Mail einfügen] · [Telefon einfügen]<br>
+      <em>Regulatorischer Status: Regulatory Sandbox nach Art. 62 EU AI Act</em>
+    </p>
+
+    <div class="hash-badge">
+      <span class="lbl">SHA-256</span>
+      <span>[PLATZHALTER — <code>sha256sum</code> nach Finalisierung eintragen]</span>
+    </div>
+
+    <div class="todo-block">
+      <div class="todo-title">Prüf-To-Do · Output C</div>
+      <ol>
+        <li><strong>[Prio 1]</strong> Risikoklassifizierung formal abschließen — IHK-Einstufungstest Dresden nutzen oder KI-Einstufungstest der IHK (Link im Zemala-Ratgeber).</li>
+        <li><strong>[Prio 1]</strong> DSFA-Pflicht prüfen: Werden Daten aus Pflegeeinrichtungen verarbeitet, die unter DSK Blacklist Nr. 11 fallen?</li>
+        <li><strong>[Prio 2]</strong> Kontaktdaten Rossa vervollständigen und Ledger-Eintrag anlegen.</li>
+      </ol>
+    </div>
+
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════════════ -->
+<!-- D · FAQ                                       -->
+<!-- ══════════════════════════════════════════════ -->
+<div class="doc-section" id="faq">
+  <div class="doc-section-header">
+    <span class="badge-num">OUTPUT D</span>
+    <h2>FAQ · 6 häufige Fragen aus dem Handwerk und Dienstleistungssektor</h2>
+  </div>
+  <div class="doc-section-body">
+
+    <div class="sys-pos">
+      <strong>System-Positionierung:</strong> Diese FAQ sind primär für Bernd Radecke und sein Personal formuliert — praxisnah, ohne Jargon-Überforderung, mit konkretem Bezug auf den Reinigungsalltag in sozialen Einrichtungen. Jede Antwort ist in ≤ 80 Wörtern gehalten.
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q">1. Gilt der AI Act überhaupt für einen Reinigungsbetrieb?</div>
+      <div class="faq-a">Ja — sobald digitale Systeme eingesetzt werden, die Aufgaben automatisieren oder unterstützen. Das beginnt bereits bei Software, die Reinigungstouren plant, Checklisten ausfüllt oder Qualität bewertet. Wichtiger noch: Als Arbeitgeber, dessen Mitarbeitende solche Systeme nutzen, gilt seit dem 2. Februar 2025 die AI-Act-Kompetenzpflicht (Art. 4). Diese betrifft <strong>jeden Betrieb</strong>, der KI-Tools im Einsatz hat — unabhängig von Branche oder Größe.</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q">2. Welche Daten werden in den Hygieneprotokollen erfasst, und gehören die uns?</div>
+      <div class="faq-a">Erfasst werden: Raum-ID (keine Klarnamen), Datum/Uhrzeit, Tätigkeitsart und eine pseudonymisierte Mitarbeiter-ID. <strong>Alle Daten liegen lokal</strong> — auf Ihrem Gerät, in Ihrer Einrichtung. Kein Cloud-Upload. Sie und Ihre Kunden (die Einrichtungen) sind die Dateneigentümer. Das System überträgt keine Daten an Dritte ohne Ihre ausdrückliche Freigabe.</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q">3. Was bringt das meinen Kunden in Pflegeheimen konkret?</div>
+      <div class="faq-a">Pflegeheime und Senioreneinrichtungen werden regelmäßig von Heimaufsichten und Gesundheitsämtern kontrolliert. Mit digitalen Hygieneprotokollen können sie auf Knopfdruck <strong>lückenlose Nachweise</strong> für alle durchgeführten Reinigungen vorlegen — rückwirkend, manipulationssicher, prüfbar. Das entlastet Ihre Kunden bei Kontrollen und macht Radecke's HYGMA zum verlässlicheren Partner gegenüber der Konkurrenz.</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q">4. Müssen meine Mitarbeitenden jetzt alle eine KI-Schulung machen?</div>
+      <div class="faq-a">Art. 4 AI Act verlangt, dass Arbeitgeber <strong>nach besten Kräften</strong> sicherstellen, dass Personal, das KI-Systeme nutzt, über ausreichende KI-Kompetenz verfügt. Das bedeutet keine aufwendige Zertifizierung — eine dokumentierte Einweisung (Wann, Wer, Was wurde erklärt) reicht in den meisten Fällen aus. Wichtig ist die Dokumentation: Sie schützt Sie bei Haftungsfragen. Wir unterstützen Sie dabei mit einer vorgefertigten Schulungsvorlage.</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q">5. Trifft das System selbständig Entscheidungen über meine Mitarbeitenden?</div>
+      <div class="faq-a"><strong>Nein — das ist ausgeschlossen.</strong> Das System protokolliert Vorgänge und kann Hinweise geben (z. B. „Raum X wurde länger nicht gereinigt"). Jede Konsequenz — ob eine Reinigung neu eingeplant oder eine arbeitsrechtliche Maßnahme ergriffen wird — erfordert eine menschliche Entscheidung. Automatisierte Leistungsbewertungen, die arbeitsrechtliche Wirkung entfalten, sind technisch ausgeschlossen (DSGVO Art. 22).</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q">6. Was passiert, wenn das Tablet kaputtgeht oder kein WLAN da ist?</div>
+      <div class="faq-a">Das System ist für Offline-Betrieb ausgelegt — alle Daten werden lokal gepuffert, keine Abhängigkeit von Cloud oder Internet. Geht ein Gerät verloren oder kaputt, sind die Daten im Backup gesichert. Bestehende Papierlaufzettel bleiben unverändert aktiv — das digitale System ergänzt, ersetzt aber nie Ihre bewährten Abläufe. Wir planen den Pilot so, dass kein Single Point of Failure entsteht.</div>
+    </div>
+
+    <div class="hash-badge">
+      <span class="lbl">SHA-256</span>
+      <span>[PLATZHALTER — <code>sha256sum</code> nach Finalisierung eintragen]</span>
+    </div>
+
+    <div class="todo-block">
+      <div class="todo-title">Prüf-To-Do · Output D</div>
+      <ol>
+        <li><strong>[Prio 2]</strong> FAQ mit Radecke im Onboarding-Gespräch durchgehen — ggf. weitere spezifische Fragen aus dem Betriebsalltag aufnehmen.</li>
+        <li><strong>[Prio 2]</strong> Antwort zu Frage 5 mit finalem Pilotvertrag abgleichen (Haftungsabgrenzung bei automatisierten Hinweisen).</li>
+        <li><strong>[Prio 3]</strong> FAQ auf Wunsch als separate Kurzversion (1 Seite) für Mitarbeitende aufbereiten.</li>
+      </ol>
+    </div>
+
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════════════ -->
+<!-- E · CHECKLISTE ARBEITGEBERPFLICHTEN           -->
+<!-- ══════════════════════════════════════════════ -->
+<div class="doc-section" id="checkliste">
+  <div class="doc-section-header">
+    <span class="badge-num">OUTPUT E</span>
+    <h2>Checkliste Arbeitgeberpflichten &amp; AI-Act-Compliance für Radecke's HYGMA</h2>
+  </div>
+  <div class="doc-section-body">
+
+    <div class="sys-pos">
+      <strong>System-Positionierung:</strong> Diese Checkliste ist das operative Kernstück für die Betreiberrolle von Bernd Radecke. Sie verbindet AI-Act-Pflichten (Art. 4, 12, 26) mit DSGVO-Anforderungen (Art. 6, 30, 35) und handwerksspezifischen Compliance-Anforderungen in einem handlungsorientierten Format. Jeder Punkt ist einem Verantwortlichen zuzuweisen.
+    </div>
+
+    <h3>Muster-Schulungsnachweis (Kurzform) · Art. 4 AI Act</h3>
+    <div class="warn-box" style="font-size:.85rem;font-style:italic">
+      <strong>Schulungsnachweis KI-Kompetenzvermittlung · Radecke's HYGMA</strong><br><br>
+      Hiermit bestätige ich, [Name des Mitarbeitenden], dass ich am [Datum] an einer Einweisung zum Thema KI-gestützte Hygieneprotokollierung teilgenommen habe.<br><br>
+      Inhalte der Einweisung: (1) Was ist das digitale Hygieneprotokoll-System und wie funktioniert es? (2) Welche Daten werden erfasst und wie werden sie geschützt? (3) Was darf das System entscheiden — und was nicht? (4) Was ist zu tun, wenn das System eine Fehlermeldung ausgibt?<br><br>
+      Datum: ___________ &nbsp;&nbsp; Unterschrift Mitarbeitende/r: ___________________________________<br>
+      Unterschrift Arbeitgeber (Radecke): ___________________________________<br>
+      Einweisende/r (Name): ___________________________________
+    </div>
+
+    <h3>Operative Checkliste</h3>
+    <ul class="check-list">
+      <li><div class="cb"></div><span class="pri-1">P1</span><div><strong>KI-Inventar erstellen:</strong> Alle digitalen Systeme im Betrieb erfassen — auch Smartphone-Apps, ChatGPT-Nutzung durch Büropersonal, Tourenplanungs-Software. Welche Fähigkeiten, welcher Zweck?</div></li>
+      <li><div class="cb"></div><span class="pri-1">P1</span><div><strong>Risikoklasse bestimmen:</strong> Digitale Hygieneprotokollierung in Pflegeeinrichtungen → begrenztes Risiko (vorläufig). IHK-Einstufungstest nutzen (Link im Zemala-Ratgeber). Bei automatisierten Qualitätsbewertungen: höheres Risiko möglich.</div></li>
+      <li><div class="cb"></div><span class="pri-1">P1</span><div><strong>KI-Kompetenz-Schulung Personal (Art. 4 AI Act):</strong> Mind. 1 Schulungseinheit je Mitarbeitenden, der das System nutzt. Datum, Teilnehmer, Inhalt dokumentieren. Vorlage oben verwenden.</div></li>
+      <li><div class="cb"></div><span class="pri-1">P1</span><div><strong>Piloteinrichtung auswählen &amp; AVV abschließen:</strong> DSGVO-konformer Auftragsverarbeitungsvertrag mit der Einrichtung (z. B. ASB Seniorenheim) vor Pilotstart unterschreiben. Vorlage wird von Zemala bereitgestellt.</div></li>
+      <li><div class="cb"></div><span class="pri-1">P1</span><div><strong>Datenschutz-Folgenabschätzung (DSFA) prüfen:</strong> Werden in Protokollen Daten verarbeitet, die Rückschlüsse auf Bewohner ermöglichen (Zimmernummern, Zeitpunkte)? → DSK Blacklist Nr. 11 prüfen. Ggf. DSFA vor Inbetriebnahme.</div></li>
+      <li><div class="cb"></div><span class="pri-2">P2</span><div><strong>Verarbeitungsverzeichnis aktualisieren (Art. 30 DSGVO):</strong> Neuen Verarbeitungsprozess eintragen: Zweck, Rechtsgrundlage, Datenkategorien, Speicherfrist, Empfänger.</div></li>
+      <li><div class="cb"></div><span class="pri-2">P2</span><div><strong>Lokales Protokollierungssystem einrichten:</strong> Append-Only Ledger. SHA-256 je Eintrag. Retention 6 Monate (Art. 12 AI Act). Zugriffsprotokoll führen. Backup-Konzept definieren.</div></li>
+      <li><div class="cb"></div><span class="pri-2">P2</span><div><strong>Human-Oversight-Prozess definieren:</strong> Wer bestätigt Einträge? Wer darf Berichte exportieren? Wer ist Ansprechpartner bei technischen Störungen? Schriftlich festhalten.</div></li>
+      <li><div class="cb"></div><span class="pri-2">P2</span><div><strong>Zweckbindung sicherstellen:</strong> System nur für Hygienedokumentation — nicht für Leistungsbewertung, Verhaltensüberwachung oder andere Zwecke. Schriftlich im Betriebskonzept festhalten.</div></li>
+      <li><div class="cb"></div><span class="pri-2">P2</span><div><strong>Informationspflicht gegenüber Mitarbeitenden (DSGVO Art. 13/14):</strong> Mitarbeitende schriftlich informieren, welche Daten über sie erfasst werden und wie diese genutzt werden. Betriebsrat (falls vorhanden) einbeziehen.</div></li>
+      <li><div class="cb"></div><span class="pri-3">P3</span><div><strong>Kunden-Information (optional, aber empfohlen):</strong> Institutionelle Kunden darüber informieren, dass Hygieneprotokolle künftig digital geführt werden. Freiwilligen Nachweis-Export anbieten.</div></li>
+      <li><div class="cb"></div><span class="pri-3">P3</span><div><strong>Regelmäßige Auffrischung planen:</strong> Schulungen jährlich auffrischen. System nach Pilotphase evaluieren. KI-Inventar aktuell halten.</div></li>
+    </ul>
+
+    <h3>Protokollfelder je Ledger-Eintrag</h3>
+    <table>
+      <tr><th>Feld</th><th>Inhalt</th><th>Pflicht?</th></tr>
+      <tr><td>Timestamp</td><td>ISO 8601 (YYYY-MM-DDTHH:MM:SS)</td><td>✅ Ja</td></tr>
+      <tr><td>Ereignistyp</td><td>z. B. CLEANING_DONE, DISINFECTION_DONE, CHECKLIST_CONFIRMED, EXPORT_CREATED</td><td>✅ Ja</td></tr>
+      <tr><td>Bestätigt durch</td><td>Mitarbeiter-ID (pseudonymisiert)</td><td>✅ Ja</td></tr>
+      <tr><td>SHA-256 Hash</td><td>Hash des vorherigen Eintrags (Kettenintegrität)</td><td>✅ Ja</td></tr>
+      <tr><td>Raum-Referenz</td><td>Raum-ID aus Einrichtungsplan (kein Klarname)</td><td>✅ Ja</td></tr>
+      <tr><td>Tätigkeitsart</td><td>z. B. GRUNDREINIGUNG, UNTERHALTSREINIGUNG, DESINFEKTION</td><td>✅ Ja</td></tr>
+      <tr><td>Bemerkung</td><td>Freitext, optional</td><td>🔲 Optional</td></tr>
+    </table>
+
+    <h3>Retentionsfristen (Übersicht)</h3>
+    <table>
+      <tr><th>Datenkategorie</th><th>Frist</th><th>Rechtsgrundlage</th></tr>
+      <tr><td>KI-Systemprotokolle (Ledger)</td><td>Min. 6 Monate</td><td>Art. 12 AI Act</td></tr>
+      <tr><td>Schulungsnachweise (Art. 4)</td><td>Mind. 3 Jahre (Haftungsvorsorge)</td><td>Art. 4 AI Act, arbeitsrechtlich</td></tr>
+      <tr><td>AVV mit Einrichtungen</td><td>Laufzeit des Vertrags + 3 Jahre</td><td>DSGVO Art. 28, §§ 195 ff. BGB</td></tr>
+      <tr><td>Mitarbeiter-Informationsschreiben</td><td>Laufzeit des Arbeitsverhältnisses</td><td>DSGVO Art. 13/14</td></tr>
+      <tr><td>DSFA (falls erforderlich)</td><td>Laufend aktualisieren</td><td>DSGVO Art. 35</td></tr>
+    </table>
+
+    <div class="hash-badge">
+      <span class="lbl">SHA-256</span>
+      <span>[PLATZHALTER — <code>sha256sum zemala_hygma_paket_radecke.html</code> nach Finalisierung eintragen]</span>
+    </div>
+
+    <div class="todo-block">
+      <div class="todo-title">Prüf-To-Do · Output E</div>
+      <ol>
+        <li><strong>[Prio 1]</strong> Schulungsnachweis-Vorlage durch Arbeitsrechtsanwalt oder Datenschutzbeauftragten prüfen lassen vor Einsatz.</li>
+        <li><strong>[Prio 1]</strong> AVV-Vorlage mit Piloteinrichtung vor Pilotstart unterschreiben — Ledger-Eintrag anlegen.</li>
+        <li><strong>[Prio 2]</strong> Schulungstermin für eingesetztes Personal festlegen und im Kalender verankern.</li>
+        <li><strong>[Prio 2]</strong> Betriebsrat-Einbeziehung klären (falls Mitarbeiter-Daten erfasst werden).</li>
+      </ol>
+    </div>
+
+  </div>
+</div>
+
+
+<!-- FOOTER -->
+<div class="pkg-footer">
+  <strong>Zemala · Mit Sorgfalt und Liebe e.K.</strong> · Allee 18 · 25554 Wilster · Schleswig-Holstein<br>
+  Dieses Dokument ist eine vorbereitende Handlungsempfehlung und ersetzt keine Rechtsberatung. Für verbindliche rechtliche Einschätzungen empfehlen wir die Hinzuziehung eines Fachanwalts für IT-Recht oder Datenschutzrecht.<br><br>
+  <span style="font-family:monospace;font-size:.75rem">ZEMALA SYSTEM INTEGRITY // HYGIENESTUFE 100 // HYGMA-Paket v1.0 // 2026-06-10 // Radecke's HYGMA · Dresden</span>
+</div>
+
+</div><!-- /wrap -->
+</body>
+</html>

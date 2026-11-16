@@ -1,0 +1,4 @@
+CARE_STATIC INIT
+- System läuft lokal
+- Struktur aktiv
+- Erste Exekution erfolgt

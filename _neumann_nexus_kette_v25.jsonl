@@ -1,0 +1,3 @@
+{"status": "genesis_block_v25_tesseract", "takt": 3.47, "timestamp": 1785954752.4713192}
+{"takt": 3.47, "takt_nummer": 1, "akku_prozent": 76.0, "akku_temperatur": 35.8, "marie_signal": "Aktiv", "payload": "Tesseract Nexus V25. Marie: Aktiv | Akku: 76.0% (35.8\u00b0C)", "sha256": "487fa712e60bd9d090d7a69f13ca11716de58b084f7b61c504e9757396b7a575", "timestamp": 1785954753.3255959}
+{"takt": 3.47, "takt_nummer": 2, "akku_prozent": 76.0, "akku_temperatur": 35.8, "marie_signal": "Aktiv", "payload": "Tesseract Nexus V25. Marie: Aktiv | Akku: 76.0% (35.8\u00b0C)", "sha256": "e5f04ba8ec71249d86ac68d7e21b42142f29f3bb86c802e143e61986d0eb587a", "timestamp": 1785954762.6224647}

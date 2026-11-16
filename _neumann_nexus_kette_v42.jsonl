@@ -1,0 +1,2 @@
+{"status": "genesis_block_v42_omni_singularity", "takt": 3.47, "timestamp": 1785956165.6194484}
+{"takt": 3.47, "takt_nummer": 1, "akku_prozent": 68.0, "akku_temperatur": 35.0, "marie_signal": "Aktiv", "payload": "Omni-Singularity V42. Marie: Aktiv | Akku: 68.0% (35.0\u00b0C)", "sha256": "5fa33f5f096b85aa711d13030c36aff1c921df4d75007cb33ff998dcbda61136", "timestamp": 1785956166.4743483}

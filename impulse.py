@@ -1,0 +1,1 @@
+import requests, json; URL = 'https://discord.com/api/webhooks/1463078267996078080/XYFDPhYv7LpNrZylNXA4bswdnGTuTbcZqe_OEywjUrjPiIkCFRY-z0dEnQO0R34mXR_P'; payload = {'content': 'Zemala V50 Impuls Verbindung steht'}; r = requests.post(URL, json=payload); print('ERFOLG' if r.status_code == 204 else f'Fehler {r.status_code}')

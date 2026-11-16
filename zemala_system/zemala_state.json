@@ -1,0 +1,9 @@
+{
+  "system": {
+    "hurst_exponent": 0.98,
+    "status": "initializing"
+  },
+  "meta": {
+    "marker": 0
+  }
+}

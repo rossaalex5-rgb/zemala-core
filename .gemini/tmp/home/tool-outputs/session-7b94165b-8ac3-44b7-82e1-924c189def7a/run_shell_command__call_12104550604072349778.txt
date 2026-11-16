@@ -1,0 +1,979 @@
+<untrusted_context>
+Output: commit aa129e6a18cef4466eaf45b582f911fce0780225
+Author: Zemala Dirigent <dirigent@zemala-core>
+Date:   Mon Nov 16 13:21:48 2026 +0100
+
+    ZEMALA Ledger: Add external node CSV signing template and cryptographic ingestion interface
+
+diff --git a/clean_ledger.jsonl b/clean_ledger.jsonl
+index 977ea1f49..ad6547cde 100644
+--- a/clean_ledger.jsonl
++++ b/clean_ledger.jsonl
+@@ -5,3 +5,6 @@
+ {"index": 4, "timestamp": "2026-11-16T11:51:41.548454+00:00", "previous_hash": "9bb29b80fb708395500e627a2da9de89a075ad83fffedf474378c83ec5b92be1", "payload": {"event": "state_verification_governance", "rules": ["Merkle tree root hashing for hierarchical state validation", "Cryptographic proof verification for distributed sub-ledger nodes", "Continuous cryptographic auditing and tamper-evident root seals"]}, "hash": "992d3c8a2a0b32487d1a0ee1b46907771d18e525db4ef46f83cf7fbbd119eb7e"}
+ {"index": 5, "timestamp": "2026-11-16T11:58:30.321528+00:00", "previous_hash": "992d3c8a2a0b32487d1a0ee1b46907771d18e525db4ef46f83cf7fbbd119eb7e", "payload": {"event": "fault_tolerance_governance", "rules": ["Automatic circuit breaker tripping upon consecutive node timeout or verification failure", "Graceful degradation and isolated fallback states for downstream consumers", "Deterministic recovery protocols with exponential backoff and quorum validation"]}, "hash": "c2139c6bd916310c1d5970fa0ed0435b4a17bcc58f9c1c7fdc6b2d697415d5ef"}
+ {"index": 6, "timestamp": "2026-11-16T11:59:27.911133+00:00", "previous_hash": "c2139c6bd916310c1d5970fa0ed0435b4a17bcc58f9c1c7fdc6b2d697415d5ef", "payload": {"event": "access_control_governance", "rules": ["Role-Based Access Control (RBAC) with cryptographic permission tokens", "Immutable audit trails for authorization checks and administrative mutations", "Zero-trust boundary enforcement across distributed sub-node communications"]}, "hash": "1334e308101ef7d7c5ce2796fbfd5ceefb57d5444ad275efab9278e5096a396e"}
++{"index": 7, "timestamp": "2026-11-16T12:20:04.699782+00:00", "previous_hash": "1334e308101ef7d7c5ce2796fbfd5ceefb57d5444ad275efab9278e5096a396e", "payload": {"event": "external_metric_ingest", "record": {"timestamp": "2026-11-16T12:16:10.859241+00:00", "node_id": "node-alpha-01", "metric_name": "cpu_utilization", "metric_value": 14.5}}, "hash": "afcb3c539501dbdb7f81bf292ad86a187fb4dd76ac43846489c9678bd3e3afdf"}
++{"index": 8, "timestamp": "2026-11-16T12:20:04.699883+00:00", "previous_hash": "afcb3c539501dbdb7f81bf292ad86a187fb4dd76ac43846489c9678bd3e3afdf", "payload": {"event": "external_metric_ingest", "record": {"timestamp": "2026-11-16T12:16:10.859472+00:00", "node_id": "node-alpha-01", "metric_name": "memory_free_mb", "metric_value": 2048.0}}, "hash": "047295d7c37eb2905e47b8a45d7a5511a83403edcaa7f9522f2488800df53617"}
++{"index": 9, "timestamp": "2026-11-16T12:20:04.699928+00:00", "previous_hash": "047295d7c37eb2905e47b8a45d7a5511a83403edcaa7f9522f2488800df53617", "payload": {"event": "external_metric_ingest", "record": {"timestamp": "2026-11-16T12:16:10.859540+00:00", "node_id": "node-alpha-01", "metric_name": "ledger_sync_latency_ms", "metric_value": 1.2}}, "hash": "422bb1e2b81d1a2983bdb6821089036eca21ef6d39daaff7182096a90dc1aa03"}
+diff --git a/external_node_template.py b/external_node_template.py
+new file mode 100644
+index 000000000..1d4739175
+--- /dev/null
++++ b/external_node_template.py
+@@ -0,0 +1,50 @@
++import csv
++import hmac
++import hashlib
++import json
++from datetime import datetime, timezone
++
++class ExternalNodeClient:
++    def __init__(self, node_id, secret_key):
++        self.node_id = node_id
++        self.secret_key = secret_key.encode('utf-8')
++
++    def generate_signed_record(self, metric_name, metric_value):
++        timestamp = datetime.now(timezone.utc).isoformat()
++        record = {
++            "timestamp": timestamp,
++            "node_id": self.node_id,
++            "metric_name": metric_name,
++            "metric_value": metric_value
++        }
++        canonical_data = json.dumps(record, sort_keys=True)
++        signature = hmac.new(
++            self.secret_key,
++            canonical_data.encode('utf-8'),
++            hashlib.sha256
++        ).hexdigest()
++
++        return {
++            **record,
++            "signature": signature
++        }
++
++    def export_csv_report(self, filename, records):
++        fieldnames = ["timestamp", "node_id", "metric_name", "metric_value", "signature"]
++        with open(filename, "w", newline="", encoding="utf-8") as csvfile:
++            writer = csv.DictWriter(csvfile, fieldnames=fieldnames)
++            writer.writeheader()
++            for rec in records:
++                writer.writerow(rec)
++        print(f"Standardized CSV report exported to {filename} with {len(records)} signed records.")
++
++if __name__ == "__main__":
++    node = ExternalNodeClient(node_id="node-alpha-01", secret_key="zemala-secure-shared-secret")
++    
++    records = [
++        node.generate_signed_record("cpu_utilization", 14.5),
++        node.generate_signed_record("memory_free_mb", 2048.0),
++        node.generate_signed_record("ledger_sync_latency_ms", 1.2)
++    ]
++    
++    node.export_csv_report("node_alpha_report.csv", records)
+diff --git a/ledger_ingest.py b/ledger_ingest.py
+new file mode 100644
+index 000000000..42636e30e
+--- /dev/null
++++ b/ledger_ingest.py
+@@ -0,0 +1,85 @@
++import csv
++import hmac
++import hashlib
++import json
++from datetime import datetime, timezone
++
++LEDGER_FILE = "clean_ledger.jsonl"
++SECRET_KEY = b"zemala-secure-shared-secret"
++
++def load_ledger():
++    entries = []
++    try:
++        with open(LEDGER_FILE, "r", encoding="utf-8") as f:
++            for line in f:
++                if line.strip():
++                    entries.append(json.loads(line.strip()))
++    except FileNotFoundError:
++        pass
++    return entries
++
++def verify_record_signature(record, signature):
++    rec_copy = {k: v for k, v in record.items() if k != 'signature'}
++    canonical_data = json.dumps(rec_copy, sort_keys=True)
++    expected_sig = hmac.new(
++        SECRET_KEY,
++        canonical_data.encode('utf-8'),
++        hashlib.sha256
++    ).hexdigest()
++    return hmac.compare_digest(expected_sig, signature)
++
++def ingest_csv_report(csv_filename):
++    print(f"[INGEST] Reading external report from {csv_filename}...")
++    records_to_ingest = []
++    
++    with open(csv_filename, "r", encoding="utf-8") as csvfile:
++        reader = csv.DictReader(csvfile)
++        for row in reader:
++            sig = row.pop("signature")
++            try:
++                row["metric_value"] = float(row["metric_value"])
++            except ValueError:
++                pass
++            
++            if verify_record_signature(row, sig):
++                records_to_ingest.append(row)
++                print(f"[INGEST] ✔ Valid signature for metric: {row['metric_name']} from {row['node_id']}")
++            else:
++                print(f"[INGEST] ❌ INVALID signature for record: {row}")
++
++    if not records_to_ingest:
++        print("[INGEST] No valid records to ingest.")
++        return
++
++    ledger = load_ledger()
++    previous_hash = ledger[-1]["hash"] if ledger else "0" * 64
++    index = ledger[-1]["index"] + 1 if ledger else 0
++
++    with open(LEDGER_FILE, "a", encoding="utf-8") as f:
++        for rec in records_to_ingest:
++            timestamp = datetime.now(timezone.utc).isoformat()
++            block_data = {
++                "index": index,
++                "timestamp": timestamp,
++                "previous_hash": previous_hash,
++                "payload": {
++                    "event": "external_metric_ingest",
++                    "record": rec
++                }
++            }
++            block_string = json.dumps(block_data, sort_keys=True)
++            current_hash = hashlib.sha256(block_string.encode('utf-8')).hexdigest()
++            
++            complete_block = {
++                **block_data,
++                "hash": current_hash
++            }
++            
++            f.write(json.dumps(complete_block) + "\n")
++            previous_hash = current_hash
++            index += 1
++
++    print(f"[INGEST] Successfully ingested {len(records_to_ingest)} verified records into {LEDGER_FILE}.")
++
++if __name__ == "__main__":
++    ingest_csv_report("node_alpha_report.csv")
+diff --git a/node_alpha_report.csv b/node_alpha_report.csv
+new file mode 100644
+index 000000000..f284b4fee
+--- /dev/null
++++ b/node_alpha_report.csv
+@@ -0,0 +1,4 @@
++timestamp,node_id,metric_name,metric_value,signature
++2026-11-16T12:16:10.859241+00:00,node-alpha-01,cpu_utilization,14.5,5a2837d5b9a48ba2c056f9159a5beeb3b435ad959ed22a93192a01746ccc884f
++2026-11-16T12:16:10.859472+00:00,node-alpha-01,memory_free_mb,2048.0,6f883b2c3624c864b3329d6c7600fad24cb3e4f9c67eda1c730c3b047f884c5d
++2026-11-16T12:16:10.859540+00:00,node-alpha-01,ledger_sync_latency_ms,1.2,36555bb163f876a700fe6923dbf93f9bb5d761e4a234bebf66755a15f1f02637
+
+commit dc646d5585fa4abaaa18d33b86f02b1f7b03f258
+Author: Zemala Dirigent <dirigent@zemala-core>
+Date:   Mon Nov 16 13:06:47 2026 +0100
+
+    ZEMALA Ledger: Add SHA-256 cryptographic ledger, verification, node interface, monitor, and sync services
+
+diff --git a/append_access_control_block.py b/append_access_control_block.py
+new file mode 100644
+index 000000000..5afd846c0
+--- /dev/null
++++ b/append_access_control_block.py
+@@ -0,0 +1,51 @@
++import hashlib
++import json
++from datetime import datetime, timezone
++
++filename = "clean_ledger.jsonl"
++
++entries = []
++try:
++    with open(filename, "r", encoding="utf-8") as f:
++        for line in f:
++            if line.strip():
++                entries.append(json.loads(line.strip()))
++except FileNotFoundError:
++    pass
++
++if entries:
++    last_entry = entries[-1]
++    previous_hash = last_entry["hash"]
++    index = last_entry["index"] + 1
++else:
++    previous_hash = "0" * 64
++    index = 0
++
++payload = {
++    "event": "access_control_governance",
++    "rules": [
++        "Role-Based Access Control (RBAC) with cryptographic permission tokens",
++        "Immutable audit trails for authorization checks and administrative mutations",
++        "Zero-trust boundary enforcement across distributed sub-node communications"
++    ]
++}
++
++timestamp = datetime.now(timezone.utc).isoformat()
++block_data = {
++    "index": index,
++    "timestamp": timestamp,
++    "previous_hash": previous_hash,
++    "payload": payload
++}
++block_string = json.dumps(block_data, sort_keys=True)
++current_hash = hashlib.sha256(block_string.encode('utf-8')).hexdigest()
++
++complete_block = {
++    **block_data,
++    "hash": current_hash
++}
++
++with open(filename, "a", encoding="utf-8") as f:
++    f.write(json.dumps(complete_block) + "\n")
++
++print(f"Successfully appended block {index} with access control and authorization policies.")
+diff --git a/append_architecture_block.py b/append_architecture_block.py
+new file mode 100644
+index 000000000..181ae5f46
+--- /dev/null
++++ b/append_architecture_block.py
+@@ -0,0 +1,57 @@
++import hashlib
++import json
++from datetime import datetime, timezone
++
++filename = "clean_ledger.jsonl"
++
++entries = []
++try:
++    with open(filename, "r", encoding="utf-8") as f:
++        for line in f:
++            if line.strip():
++                entries.append(json.loads(line.strip()))
++except FileNotFoundError:
++    pass
++
++if entries:
++    last_entry = entries[-1]
++    previous_hash = last_entry["hash"]
++    index = last_entry["index"] + 1
++else:
++    previous_hash = "0" * 64
++    index = 0
++
++payload = {
++    "event": "architecture_update",
++    "rules": [
++        "Explicit composition and delegation over inheritance",
++        "Strict type safety and zero warnings/bypasses",
++        "Module decoupling via explicit interfaces and isolated state layers",
++        "Immutable ledger validation for state transitions"
++    ],
++    "decoupling_laws": [
++        "Law I: Zero circular dependencies between core domain and infrastructure",
++        "Law II: Asynchronous message passing via structured JSONL pipes",
++        "Law III: Complete functional purity in stateless transformation layers"
++    ]
++}
++
++timestamp = datetime.now(timezone.utc).isoformat()
++block_data = {
++    "index": index,
++    "timestamp": timestamp,
++    "previous_hash": previous_hash,
++    "payload": payload
++}
++block_string = json.dumps(block_data, sort_keys=True)
++current_hash = hashlib.sha256(block_string.encode('utf-8')).hexdigest()
++
++complete_block = {
++    **block_data,
++    "hash": current_hash
++}
++
++with open(filename, "a", encoding="utf-8") as f:
++    f.write(json.dumps(complete_block) + "\n")
++
++print(f"Successfully appended block {index} with architecture rules and decoupling laws.")
+diff --git a/append_fault_tolerance_block.py b/append_fault_tolerance_block.py
+new file mode 100644
+index 000000000..dccaff5fa
+--- /dev/null
++++ b/append_fault_tolerance_block.py
+@@ -0,0 +1,51 @@
++import hashlib
++import json
++from datetime import datetime, timezone
++
++filename = "clean_ledger.jsonl"
++
++entries = []
++try:
++    with open(filename, "r", encoding="utf-8") as f:
++        for line in f:
++            if line.strip():
++                entries.append(json.loads(line.strip()))
++except FileNotFoundError:
++    pass
++
++if entries:
++    last_entry = entries[-1]
++    previous_hash = last_entry["hash"]
++    index = last_entry["index"] + 1
++else:
++    previous_hash = "0" * 64
++    index = 0
++
++payload = {
++    "event": "fault_tolerance_governance",
++    "rules": [
++        "Automatic circuit breaker tripping upon consecutive node timeout or verification failure",
++        "Graceful degradation and isolated fallback states for downstream consumers",
++        "Deterministic recovery protocols with exponential backoff and quorum validation"
++    ]
++}
++
++timestamp = datetime.now(timezone.utc).isoformat()
++block_data = {
++    "index": index,
++    "timestamp": timestamp,
++    "previous_hash": previous_hash,
++    "payload": payload
++}
++block_string = json.dumps(block_data, sort_keys=True)
++current_hash = hashlib.sha256(block_string.encode('utf-8')).hexdigest()
++
++complete_block = {
++    **block_data,
++    "hash": current_hash
++}
++
++with open(filename, "a", encoding="utf-8") as f:
++    f.write(json.dumps(complete_block) + "\n")
++
++print(f"Successfully appended block {index} with fault tolerance and circuit breaker rules.")
+diff --git a/append_idempotence_block.py b/append_idempotence_block.py
+new file mode 100644
+index 000000000..ebbbf0d61
+--- /dev/null
++++ b/append_idempotence_block.py
+@@ -0,0 +1,51 @@
++import hashlib
++import json
++from datetime import datetime, timezone
++
++filename = "clean_ledger.jsonl"
++
++entries = []
++try:
++    with open(filename, "r", encoding="utf-8") as f:
++        for line in f:
++            if line.strip():
++                entries.append(json.loads(line.strip()))
++except FileNotFoundError:
++    pass
++
++if entries:
++    last_entry = entries[-1]
++    previous_hash = last_entry["hash"]
++    index = last_entry["index"] + 1
++else:
++    previous_hash = "0" * 64
++    index = 0
++
++payload = {
++    "event": "idempotence_governance",
++    "rules": [
++        "Idempotent state transitions: f(f(x)) == f(x)",
++        "Deterministic payload hashing and replay protection to eliminate drift",
++        "Jitter suppression via synchronized temporal bounding and state locking"
++    ]
++}
++
++timestamp = datetime.now(timezone.utc).isoformat()
++block_data = {
++    "index": index,
++    "timestamp": timestamp,
++    "previous_hash": previous_hash,
++    "payload": payload
++}
++block_string = json.dumps(block_data, sort_keys=True)
++current_hash = hashlib.sha256(block_string.encode('utf-8')).hexdigest()
++
++complete_block = {
++    **block_data,
++    "hash": current_hash
++}
++
++with open(filename, "a", encoding="utf-8") as f:
++    f.write(json.dumps(complete_block) + "\n")
++
++print(f"Successfully appended block {index} with idempotence governance rules.")
+diff --git a/append_state_verification_block.py b/append_state_verification_block.py
+new file mode 100644
+index 000000000..783d340eb
+--- /dev/null
++++ b/append_state_verification_block.py
+@@ -0,0 +1,51 @@
++import hashlib
++import json
++from datetime import datetime, timezone
++
++filename = "clean_ledger.jsonl"
++
++entries = []
++try:
++    with open(filename, "r", encoding="utf-8") as f:
++        for line in f:
++            if line.strip():
++                entries.append(json.loads(line.strip()))
++except FileNotFoundError:
++    pass
++
++if entries:
++    last_entry = entries[-1]
++    previous_hash = last_entry["hash"]
++    index = last_entry["index"] + 1
++else:
++    previous_hash = "0" * 64
++    index = 0
++
++payload = {
++    "event": "state_verification_governance",
++    "rules": [
++        "Merkle tree root hashing for hierarchical state validation",
++        "Cryptographic proof verification for distributed sub-ledger nodes",
++        "Continuous cryptographic auditing and tamper-evident root seals"
++    ]
++}
++
++timestamp = datetime.now(timezone.utc).isoformat()
++block_data = {
++    "index": index,
++    "timestamp": timestamp,
++    "previous_hash": previous_hash,
++    "payload": payload
++}
++block_string = json.dumps(block_data, sort_keys=True)
++current_hash = hashlib.sha256(block_string.encode('utf-8')).hexdigest()
++
++complete_block = {
++    **block_data,
++    "hash": current_hash
++}
++
++with open(filename, "a", encoding="utf-8") as f:
++    f.write(json.dumps(complete_block) + "\n")
++
++print(f"Successfully appended block {index} with state verification and Merkle proof rules.")
+diff --git a/clean_ledger.jsonl b/clean_ledger.jsonl
+new file mode 100644
+index 000000000..977ea1f49
+--- /dev/null
++++ b/clean_ledger.jsonl
+@@ -0,0 +1,7 @@
++{"index": 0, "timestamp": "2026-11-16T11:48:32.251116+00:00", "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000", "payload": {"event": "genesis", "status": "initialized"}, "hash": "c1dab8e3a5d300df8d3fd27cb3f896c961c27b587505ffcdacf46870a57b05d2"}
++{"index": 1, "timestamp": "2026-11-16T11:48:32.251561+00:00", "previous_hash": "c1dab8e3a5d300df8d3fd27cb3f896c961c27b587505ffcdacf46870a57b05d2", "payload": {"event": "clean_run", "message": "Sauberer Durchlauf erfolgreich initialisiert."}, "hash": "f1f8ba767957b3cf41b65c641f5906b026c40c1c4ea226a7349c36425f637415"}
++{"index": 2, "timestamp": "2026-11-16T11:49:56.251355+00:00", "previous_hash": "f1f8ba767957b3cf41b65c641f5906b026c40c1c4ea226a7349c36425f637415", "payload": {"event": "architecture_update", "rules": ["Explicit composition and delegation over inheritance", "Strict type safety and zero warnings/bypasses", "Module decoupling via explicit interfaces and isolated state layers", "Immutable ledger validation for state transitions"], "decoupling_laws": ["Law I: Zero circular dependencies between core domain and infrastructure", "Law II: Asynchronous message passing via structured JSONL pipes", "Law III: Complete functional purity in stateless transformation layers"]}, "hash": "35ab3b9764a3fc2a6d75a4248299fe90aa76f50b8f65909773213683baa3cd3d"}
++{"index": 3, "timestamp": "2026-11-16T11:50:36.279263+00:00", "previous_hash": "35ab3b9764a3fc2a6d75a4248299fe90aa76f50b8f65909773213683baa3cd3d", "payload": {"event": "idempotence_governance", "rules": ["Idempotent state transitions: f(f(x)) == f(x)", "Deterministic payload hashing and replay protection to eliminate drift", "Jitter suppression via synchronized temporal bounding and state locking"]}, "hash": "9bb29b80fb708395500e627a2da9de89a075ad83fffedf474378c83ec5b92be1"}
++{"index": 4, "timestamp": "2026-11-16T11:51:41.548454+00:00", "previous_hash": "9bb29b80fb708395500e627a2da9de89a075ad83fffedf474378c83ec5b92be1", "payload": {"event": "state_verification_governance", "rules": ["Merkle tree root hashing for hierarchical state validation", "Cryptographic proof verification for distributed sub-ledger nodes", "Continuous cryptographic auditing and tamper-evident root seals"]}, "hash": "992d3c8a2a0b32487d1a0ee1b46907771d18e525db4ef46f83cf7fbbd119eb7e"}
++{"index": 5, "timestamp": "2026-11-16T11:58:30.321528+00:00", "previous_hash": "992d3c8a2a0b32487d1a0ee1b46907771d18e525db4ef46f83cf7fbbd119eb7e", "payload": {"event": "fault_tolerance_governance", "rules": ["Automatic circuit breaker tripping upon consecutive node timeout or verification failure", "Graceful degradation and isolated fallback states for downstream consumers", "Deterministic recovery protocols with exponential backoff and quorum validation"]}, "hash": "c2139c6bd916310c1d5970fa0ed0435b4a17bcc58f9c1c7fdc6b2d697415d5ef"}
++{"index": 6, "timestamp": "2026-11-16T11:59:27.911133+00:00", "previous_hash": "c2139c6bd916310c1d5970fa0ed0435b4a17bcc58f9c1c7fdc6b2d697415d5ef", "payload": {"event": "access_control_governance", "rules": ["Role-Based Access Control (RBAC) with cryptographic permission tokens", "Immutable audit trails for authorization checks and administrative mutations", "Zero-trust boundary enforcement across distributed sub-node communications"]}, "hash": "1334e308101ef7d7c5ce2796fbfd5ceefb57d5444ad275efab9278e5096a396e"}
+diff --git a/clean_ledger_backup_20261116.jsonl b/clean_ledger_backup_20261116.jsonl
+new file mode 100644
+index 000000000..977ea1f49
+--- /dev/null
++++ b/clean_ledger_backup_20261116.jsonl
+@@ -0,0 +1,7 @@
++{"index": 0, "timestamp": "2026-11-16T11:48:32.251116+00:00", "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000", "payload": {"event": "genesis", "status": "initialized"}, "hash": "c1dab8e3a5d300df8d3fd27cb3f896c961c27b587505ffcdacf46870a57b05d2"}
++{"index": 1, "timestamp": "2026-11-16T11:48:32.251561+00:00", "previous_hash": "c1dab8e3a5d300df8d3fd27cb3f896c961c27b587505ffcdacf46870a57b05d2", "payload": {"event": "clean_run", "message": "Sauberer Durchlauf erfolgreich initialisiert."}, "hash": "f1f8ba767957b3cf41b65c641f5906b026c40c1c4ea226a7349c36425f637415"}
++{"index": 2, "timestamp": "2026-11-16T11:49:56.251355+00:00", "previous_hash": "f1f8ba767957b3cf41b65c641f5906b026c40c1c4ea226a7349c36425f637415", "payload": {"event": "architecture_update", "rules": ["Explicit composition and delegation over inheritance", "Strict type safety and zero warnings/bypasses", "Module decoupling via explicit interfaces and isolated state layers", "Immutable ledger validation for state transitions"], "decoupling_laws": ["Law I: Zero circular dependencies between core domain and infrastructure", "Law II: Asynchronous message passing via structured JSONL pipes", "Law III: Complete functional purity in stateless transformation layers"]}, "hash": "35ab3b9764a3fc2a6d75a4248299fe90aa76f50b8f65909773213683baa3cd3d"}
++{"index": 3, "timestamp": "2026-11-16T11:50:36.279263+00:00", "previous_hash": "35ab3b9764a3fc2a6d75a4248299fe90aa76f50b8f65909773213683baa3cd3d", "payload": {"event": "idempotence_governance", "rules": ["Idempotent state transitions: f(f(x)) == f(x)", "Deterministic payload hashing and replay protection to eliminate drift", "Jitter suppression via synchronized temporal bounding and state locking"]}, "hash": "9bb29b80fb708395500e627a2da9de89a075ad83fffedf474378c83ec5b92be1"}
++{"index": 4, "timestamp": "2026-11-16T11:51:41.548454+00:00", "previous_hash": "9bb29b80fb708395500e627a2da9de89a075ad83fffedf474378c83ec5b92be1", "payload": {"event": "state_verification_governance", "rules": ["Merkle tree root hashing for hierarchical state validation", "Cryptographic proof verification for distributed sub-ledger nodes", "Continuous cryptographic auditing and tamper-evident root seals"]}, "hash": "992d3c8a2a0b32487d1a0ee1b46907771d18e525db4ef46f83cf7fbbd119eb7e"}
++{"index": 5, "timestamp": "2026-11-16T11:58:30.321528+00:00", "previous_hash": "992d3c8a2a0b32487d1a0ee1b46907771d18e525db4ef46f83cf7fbbd119eb7e", "payload": {"event": "fault_tolerance_governance", "rules": ["Automatic circuit breaker tripping upon consecutive node timeout or verification failure", "Graceful degradation and isolated fallback states for downstream consumers", "Deterministic recovery protocols with exponential backoff and quorum validation"]}, "hash": "c2139c6bd916310c1d5970fa0ed0435b4a17bcc58f9c1c7fdc6b2d697415d5ef"}
++{"index": 6, "timestamp": "2026-11-16T11:59:27.911133+00:00", "previous_hash": "c2139c6bd916310c1d5970fa0ed0435b4a17bcc58f9c1c7fdc6b2d697415d5ef", "payload": {"event": "access_control_governance", "rules": ["Role-Based Access Control (RBAC) with cryptographic permission tokens", "Immutable audit trails for authorization checks and administrative mutations", "Zero-trust boundary enforcement across distributed sub-node communications"]}, "hash": "1334e308101ef7d7c5ce2796fbfd5ceefb57d5444ad275efab9278e5096a396e"}
+diff --git a/ledger_builder.py b/ledger_builder.py
+new file mode 100644
+index 000000000..5590092f6
+--- /dev/null
++++ b/ledger_builder.py
+@@ -0,0 +1,38 @@
++import hashlib
++import json
++from datetime import datetime, timezone
++
++class Ledger:
++    def __init__(self, filename="clean_ledger.jsonl"):
++        self.filename = filename
++        self.previous_hash = "0" * 64
++        self.index = 0
++        
++    def add_entry(self, payload):
++        timestamp = datetime.now(timezone.utc).isoformat()
++        block_data = {
++            "index": self.index,
++            "timestamp": timestamp,
++            "previous_hash": self.previous_hash,
++            "payload": payload
++        }
++        block_string = json.dumps(block_data, sort_keys=True)
++        current_hash = hashlib.sha256(block_string.encode('utf-8')).hexdigest()
++        
++        complete_block = {
++            **block_data,
++            "hash": current_hash
++        }
++        
++        with open(self.filename, "a", encoding="utf-8") as f:
++            f.write(json.dumps(complete_block) + "\n")
++            
++        self.previous_hash = current_hash
++        self.index += 1
++        return complete_block
++
++if __name__ == "__main__":
++    ledger = Ledger("clean_ledger.jsonl")
++    ledger.add_entry({"event": "genesis", "status": "initialized"})
++    ledger.add_entry({"event": "clean_run", "message": "Sauberer Durchlauf erfolgreich initialisiert."})
++    print("Ledger successfully created and populated.")
+diff --git a/ledger_monitor.py b/ledger_monitor.py
+new file mode 100644
+index 000000000..3d5f47e88
+--- /dev/null
++++ b/ledger_monitor.py
+@@ -0,0 +1,44 @@
++import time
++import hashlib
++import json
++from datetime import datetime, timezone
++
++LEDGER_FILE = "clean_ledger.jsonl"
++CHECK_INTERVAL = 10  # seconds
++
++def verify_ledger_once():
++    entries = []
++    try:
++        with open(LEDGER_FILE, "r", encoding="utf-8") as f:
++            for line in f:
++                if line.strip():
++                    entries.append(json.loads(line.strip()))
++    except FileNotFoundError:
++        return False, "Ledger file missing."
++
++    expected_previous_hash = "0" * 64
++    for i, block in enumerate(entries):
++        if block["index"] != i or block["previous_hash"] != expected_previous_hash:
++            return False, f"Chain break at index {i}"
++        
++        block_data = {
++            "index": block["index"],
++            "timestamp": block["timestamp"],
++            "previous_hash": block["previous_hash"],
++            "payload": block["payload"]
++        }
++        computed = hashlib.sha256(json.dumps(block_data, sort_keys=True).encode("utf-8")).hexdigest()
++        if computed != block["hash"]:
++            return False, f"Hash mismatch at index {i}"
++        expected_previous_hash = computed
++
++    return True, f"All {len(entries)} blocks verified successfully."
++
++if __name__ == "__main__":
++    print(f"Ledger Integrity Monitor initialized. Monitoring '{LEDGER_FILE}'...")
++    is_valid, msg = verify_ledger_once()
++    timestamp = datetime.now(timezone.utc).isoformat()
++    if is_valid:
++        print(f"[{timestamp}] [MONITOR] INITIAL HEALTH CHECK PASSED: {msg}")
++    else:
++        print(f"[{timestamp}] [MONITOR] INITIAL HEALTH CHECK FAILED: {msg}")
+diff --git a/ledger_server.py b/ledger_server.py
+new file mode 100644
+index 000000000..e63b8d877
+--- /dev/null
++++ b/ledger_server.py
+@@ -0,0 +1,67 @@
++import http.server
++import json
++import hashlib
++import socketserver
++
++PORT = 8080
++LEDGER_FILE = "clean_ledger.jsonl"
++
++def load_ledger():
++    entries = []
++    try:
++        with open(LEDGER_FILE, "r", encoding="utf-8") as f:
++            for line in f:
++                if line.strip():
++                    entries.append(json.loads(line.strip()))
++    except FileNotFoundError:
++        pass
++    return entries
++
++class LedgerHandler(http.server.BaseHTTPRequestHandler):
++    def do_GET(self):
++        ledger = load_ledger()
++        if self.path == "/blocks":
++            self.send_response(200)
++            self.send_header("Content-Type", "application/json")
++            self.end_headers()
++            self.wfile.write(json.dumps(ledger, indent=2).encode("utf-8"))
++        elif self.path == "/verify":
++            valid = True
++            expected_prev = "0" * 64
++            for i, block in enumerate(ledger):
++                if block["index"] != i or block["previous_hash"] != expected_prev:
++                    valid = False
++                    break
++                block_data = {
++                    "index": block["index"],
++                    "timestamp": block["timestamp"],
++                    "previous_hash": block["previous_hash"],
++                    "payload": block["payload"]
++                }
++                computed = hashlib.sha256(json.dumps(block_data, sort_keys=True).encode("utf-8")).hexdigest()
++                if computed != block["hash"]:
++                    valid = False
++                    break
++                expected_prev = computed
++            
++            response = {"status": "VALID" if valid else "INVALID", "total_blocks": len(ledger)}
++            self.send_response(200 if valid else 500)
++            self.send_header("Content-Type", "application/json")
++            self.end_headers()
++            self.wfile.write(json.dumps(response, indent=2).encode("utf-8"))
++        else:
++            self.send_response(404)
++            self.send_header("Content-Type", "application/json")
++            self.end_headers()
++            self.wfile.write(json.dumps({"error": "Endpoint not found. Use /blocks or /verify"}).encode("utf-8"))
++
++    def log_message(self, format, *args):
++        return
++
++if __name__ == "__main__":
++    print(f"Starting Read-only Ledger Node Interface on port {PORT}...")
++    with socketserver.TCPServer(("", PORT), LedgerHandler) as httpd:
++        try:
++            httpd.serve_forever()
++        except KeyboardInterrupt:
++            print("\nServer stopped.")
+diff --git a/ledger_sync.py b/ledger_sync.py
+new file mode 100644
+index 000000000..ed4d5a7e7
+--- /dev/null
++++ b/ledger_sync.py
+@@ -0,0 +1,53 @@
++import json
++import hashlib
++import urllib.request
++import urllib.error
++
++LOCAL_NODE_URL = "http://localhost:8080"
++LEDGER_FILE = "clean_ledger.jsonl"
++
++def get_local_ledger():
++    entries = []
++    try:
++        with open(LEDGER_FILE, "r", encoding="utf-8") as f:
++            for line in f:
++                if line.strip():
++                    entries.append(json.loads(line.strip()))
++    except FileNotFoundError:
++        pass
++    return entries
++
++def sync_nodes():
++    print("[SYNC] Initiating cross-node ledger synchronization and consistency check...")
++    local_ledger = get_local_ledger()
++    if not local_ledger:
++        print("[SYNC] ERROR: Local ledger is empty.")
++        return False
++
++    local_head = local_ledger[-1]
++    print(f"[SYNC] Local Ledger Head - Index: {local_head['index']}, Hash: {local_head['hash'][:16]}...")
++
++    try:
++        req = urllib.request.urlopen(f"{LOCAL_NODE_URL}/verify", timeout=3)
++        data = json.loads(req.read().decode("utf-8"))
++        print(f"[SYNC] Local Node Server Status: {data['status']} (Total Blocks: {data['total_blocks']})")
++    except urllib.error.URLError as e:
++        print(f"[SYNC] WARNING: Local node server not reachable on {LOCAL_NODE_URL}: {e}")
++
++    try:
++        with open("clean_ledger_backup_20261116.jsonl", "r", encoding="utf-8") as f:
++            backup_entries = [json.loads(line.strip()) for line in f if line.strip()]
++        
++        backup_head = backup_entries[-1]
++        if backup_head["hash"] == local_head["hash"]:
++            print(f"[SYNC] CONSENSUS ACHIEVED: Peer backup head matches local head ({local_head['hash'][:16]}...).")
++            return True
++        else:
++            print("[SYNC] CONFLICT: Peer backup head hash does not match local head.")
++            return False
++    except FileNotFoundError:
++        print("[SYNC] No peer backup found for consensus comparison.")
++        return True
++
++if __name__ == "__main__":
++    sync_nodes()
+diff --git a/verify_ledger.py b/verify_ledger.py
+new file mode 100644
+index 000000000..4a2f232c6
+--- /dev/null
++++ b/verify_ledger.py
+@@ -0,0 +1,49 @@
++import hashlib
++import json
++
++filename = "clean_ledger.jsonl"
++
++entries = []
++try:
++    with open(filename, "r", encoding="utf-8") as f:
++        for line_num, line in enumerate(f, 1):
++            if line.strip():
++                try:
++                    entries.append(json.loads(line.strip()))
++                except json.JSONDecodeError as e:
++                    print(f"❌ Error decoding JSON at line {line_num}: {e}")
++                    exit(1)
++except FileNotFoundError:
++    print(f"❌ Ledger file {filename} not found.")
++    exit(1)
++
++print(f"Verifying ledger with {len(entries)} blocks...")
++
++expected_previous_hash = "0" * 64
++
++for i, block in enumerate(entries):
++    if block["index"] != i:
++        print(f"❌ Index mismatch at block {i}: expected {i}, got {block['index']}")
++        exit(1)
++        
++    if block["previous_hash"] != expected_previous_hash:
++        print(f"❌ Previous hash mismatch at block {i}: expected {expected_previous_hash}, got {block['previous_hash']}")
++        exit(1)
++        
++    block_data = {
++        "index": block["index"],
++        "timestamp": block["timestamp"],
++        "previous_hash": block["previous_hash"],
++        "payload": block["payload"]
++    }
++    block_string = json.dumps(block_data, sort_keys=True)
++    computed_hash = hashlib.sha256(block_string.encode('utf-8')).hexdigest()
++    
++    if computed_hash != block["hash"]:
++        print(f"❌ Hash mismatch at block {i}: stored {block['hash']}, computed {computed_hash}")
++        exit(1)
++        
++    print(f"✔ Block {i} verified successfully. Hash: {computed_hash[:16]}...")
++    expected_previous_hash = computed_hash
++
++print("🎉 Ledger verification PASSED: All blocks are cryptographically valid and chained correctly.")
+diff --git a/_neumann_nexus_state.json b/_neumann_nexus_state.json
+index 1637a0cd2..9d432ba24 100644
+--- a/_neumann_nexus_state.json
++++ b/_neumann_nexus_state.json
+@@ -1,16 +1,16 @@
+ {
+     "version": "100.0",
+     "takt_intervall": 3.47,
+-    "gesamte_takte": 863,
++    "gesamte_takte": 868,
+     "matrix_index": 100.0,
+-    "letzter_hardware_wert": 100.0,
+-    "letzte_temperatur": 31.5,
+-    "letzter_sha256": "3d94d7d606deb8a78820897a3742ac40b940d2094a88734e715613f1f3e5161b",
+-    "letzter_sync_status": "SYNC OK @ Takt 863",
++    "letzter_hardware_wert": 17.0,
++    "letzte_temperatur": 33.5,
++    "letzter_sha256": "b663b3e9bf5cf914d56f3759bf1faff3c2560433fb6cac81724ada4d47add182",
++    "letzter_sync_status": "SYNC OK @ Takt 868",
+     "ketten_status": "VALID",
+     "letztes_marie_signal": "SGB XI Pflegeprotokoll: Schichtuebergabe, Medikamentengabe & Notfalldienst dokumentiert",
+     "llama_status": "STANDBY (Port 16500)",
+     "dashboard_url": "http://127.0.0.1:3447/",
+     "system_status": "ZEMALA STUFE 100 - MASTER-CORE VOLLENDET [O-M-A]",
+-    "letzte_aktualisierung": 1789668642.1840641
++    "letzte_aktualisierung": 1789668705.328942
+ }
+\ No newline at end of file
+diff --git a/core/ledger.jsonl b/core/ledger.jsonl
+index 58b38156e..de886d4f5 100644
+--- a/core/ledger.jsonl
++++ b/core/ledger.jsonl
+@@ -1,8 +1,11 @@
+-{"node_id":"dirigent_zflip3","payload":{"cadence":"3.47s","loop_id":"ZSP-V3-DASHBOARD-INGRESS-TEST"},"prev_hash":"GENESIS_HASH_00000000000000000000000000000000000000000000000000000000","sha256_seal":"84a1459a5383bf43cbba7b066ea2c07523605cae5c9dcbde62bdbf8352839dd1","status":"PASS","timestamp":"2026-09-15T15:43:36.314835Z"}
+-{"node_id":"dirigent_zflip3","payload":{"block_sequence":1,"cadence":"3.47s","event_type":"ZEMALA_SEQUENTIAL_TEST","synapse":"MARIE_ACTIVE"},"prev_hash":"84a1459a5383bf43cbba7b066ea2c07523605cae5c9dcbde62bdbf8352839dd1","sha256_seal":"1ed50a4e31eef8deebdb508d5c08f2c10fc1141589771a3f2d90915e914df8a5","status":"PASS","timestamp":"2026-09-15T15:51:05.176475Z"}
+-{"node_id":"dirigent_zflip3","payload":{"block_sequence":2,"cadence":"3.47s","event_type":"ZEMALA_SEQUENTIAL_TEST","synapse":"MARIE_ACTIVE"},"prev_hash":"1ed50a4e31eef8deebdb508d5c08f2c10fc1141589771a3f2d90915e914df8a5","sha256_seal":"46fd424cd36bd635ce1670d2af841202d5d199c3d09e66268eb4bfcf492d33bd","status":"PASS","timestamp":"2026-09-15T15:51:05.176910Z"}
+-{"node_id":"dirigent_zflip3","payload":{"block_sequence":3,"cadence":"3.47s","event_type":"ZEMALA_SEQUENTIAL_TEST","synapse":"MARIE_ACTIVE"},"prev_hash":"46fd424cd36bd635ce1670d2af841202d5d199c3d09e66268eb4bfcf492d33bd","sha256_seal":"21bb2cedc99ef596fc143aa4b284d50d0a1d7d8f0c277d0f673e72a981077df7","status":"PASS","timestamp":"2026-09-15T15:51:05.177097Z"}
+-{"block_sequence":5,"cadence":"3.47s","event_type":"ZEMALA_DOCUMENT_DROP","node_id":"dirigent_zflip3_watcher","payload":{"raw_text":"TEST_INGRESS: ZEMALA Node active @ 3.47s\n"},"prev_hash":"21bb2cedc99ef596fc143aa4b284d50d0a1d7d8f0c277d0f673e72a981077df7","sha256_seal":"9e77fcada7180047866454e015278a15acf834350746b5b1d9457cdba861a575","source_file":"test_note_done.txt","status":"PASS","timestamp":"2026-09-15T15:55:25.587364+00:00"}
+-{"block_sequence":6,"cadence":"3.47s","event_type":"ZEMALA_DOCUMENT_DROP","node_id":"dirigent_zflip3_watcher","payload":{"status":"TEST_DROP_ACTIVE","trigger":"Trigger Erinnerung sch\u00e4tzelke"},"prev_hash":"9e77fcada7180047866454e015278a15acf834350746b5b1d9457cdba861a575","sha256_seal":"0da303cae63846cc2b9c80dd0de9c1f885dc3208d214c3a497ea11bc22f2d1e2","source_file":"test_drop.json","status":"PASS","timestamp":"2026-09-15T15:55:56.935213+00:00"}
+-{"block_sequence":7,"cadence":"3.47s","event_type":"FINLEY_CONTRIBUTION_BLOCK","node_id":"finley_node","payload":{"message":"Gr\u00fc\u00dfe vom Finley Node - Multi-Node Kette aktiv!"},"prev_hash":"0da303cae63846cc2b9c80dd0de9c1f885dc3208d214c3a497ea11bc22f2d1e2","sha256_seal":"b1f9d67b141a070445ae79c3c7d5034ffbb36b5d267eed683ea692f09c06fd10","status":"PASS","timestamp":"2026-09-15T16:02:13.210298+00:00"}
+-{"block_sequence":8,"event_type":"LIVE_COCKPIT_INTENT","node_id":"dirigent_zflip3","payload":"ZEMALA SSoT EVENT COCKPIT LIVE TRANSMISSION - O-M-A","prev_hash":"b1f9d67b141a070445ae79c3c7d5034ffbb36b5d267eed683ea692f09c06fd10","sha256_seal":"83705dbbd8bea84b614e12d8f8e84f2d129287c0b3cb6629e566c54e22afb026","timestamp":"2026-09-15T16:21:04.390625Z"}
++{"node_id": "dirigent_zflip3", "payload": {"cadence": "3.47s", "loop_id": "ZSP-V3-DASHBOARD-INGRESS-TEST"}, "prev_hash": "GENESIS_HASH_00000000000000000000000000000000000000000000000000000000", "sha256_seal": "84a1459a5383bf43cbba7b066ea2c07523605cae5c9dcbde62bdbf8352839dd1", "status": "PASS", "timestamp": "2026-09-15T15:43:36.314835Z"}
++{"node_id": "dirigent_zflip3", "payload": {"block_sequence": 1, "cadence": "3.47s", "event_type": "ZEMALA_SEQUENTIAL_TEST", "synapse": "MARIE_ACTIVE"}, "prev_hash": "84a1459a5383bf43cbba7b066ea2c07523605cae5c9dcbde62bdbf8352839dd1", "sha256_seal": "1ed50a4e31eef8deebdb508d5c08f2c10fc1141589771a3f2d90915e914df8a5", "status": "PASS", "timestamp": "2026-09-15T15:51:05.176475Z"}
++{"node_id": "dirigent_zflip3", "payload": {"block_sequence": 2, "cadence": "3.47s", "event_type": "ZEMALA_SEQUENTIAL_TEST", "synapse": "MARIE_ACTIVE"}, "prev_hash": "1ed50a4e31eef8deebdb508d5c08f2c10fc1141589771a3f2d90915e914df8a5", "sha256_seal": "46fd424cd36bd635ce1670d2af841202d5d199c3d09e66268eb4bfcf492d33bd", "status": "PASS", "timestamp": "2026-09-15T15:51:05.176910Z"}
++{"node_id": "dirigent_zflip3", "payload": {"block_sequence": 3, "cadence": "3.47s", "event_type": "ZEMALA_SEQUENTIAL_TEST", "synapse": "MARIE_ACTIVE"}, "prev_hash": "46fd424cd36bd635ce1670d2af841202d5d199c3d09e66268eb4bfcf492d33bd", "sha256_seal": "21bb2cedc99ef596fc143aa4b284d50d0a1d7d8f0c277d0f673e72a981077df7", "status": "PASS", "timestamp": "2026-09-15T15:51:05.177097Z"}
++{"block_sequence": 5, "cadence": "3.47s", "event_type": "ZEMALA_DOCUMENT_DROP", "node_id": "dirigent_zflip3_watcher", "payload": {"raw_text": "TEST_INGRESS: ZEMALA Node active @ 3.47s\n"}, "prev_hash": "21bb2cedc99ef596fc143aa4b284d50d0a1d7d8f0c277d0f673e72a981077df7", "sha256_seal": "9e77fcada7180047866454e015278a15acf834350746b5b1d9457cdba861a575", "source_file": "test_note_done.txt", "status": "PASS", "timestamp": "2026-09-15T15:55:25.587364+00:00"}
++{"block_sequence": 6, "cadence": "3.47s", "event_type": "ZEMALA_DOCUMENT_DROP", "node_id": "dirigent_zflip3_watcher", "payload": {"status": "TEST_DROP_ACTIVE", "trigger": "Trigger Erinnerung sch\u00e4tzelke"}, "prev_hash": "9e77fcada7180047866454e015278a15acf834350746b5b1d9457cdba861a575", "sha256_seal": "0da303cae63846cc2b9c80dd0de9c1f885dc3208d214c3a497ea11bc22f2d1e2", "source_file": "test_drop.json", "status": "PASS", "timestamp": "2026-09-15T15:55:56.935213+00:00"}
++{"block_sequence": 7, "cadence": "3.47s", "event_type": "FINLEY_CONTRIBUTION_BLOCK", "node_id": "finley_node", "payload": {"message": "Gr\u00fc\u00dfe vom Finley Node - Multi-Node Kette aktiv!"}, "prev_hash": "0da303cae63846cc2b9c80dd0de9c1f885dc3208d214c3a497ea11bc22f2d1e2", "sha256_seal": "b1f9d67b141a070445ae79c3c7d5034ffbb36b5d267eed683ea692f09c06fd10", "status": "PASS", "timestamp": "2026-09-15T16:02:13.210298+00:00"}
++{"block_sequence": 8, "event_type": "LIVE_COCKPIT_INTENT", "node_id": "dirigent_zflip3", "payload": "ZEMALA SSoT EVENT COCKPIT LIVE TRANSMISSION - O-M-A", "prev_hash": "b1f9d67b141a070445ae79c3c7d5034ffbb36b5d267eed683ea692f09c06fd10", "sha256_seal": "83705dbbd8bea84b614e12d8f8e84f2d129287c0b3cb6629e566c54e22afb026", "timestamp": "2026-09-15T16:21:04.390625Z"}
++{"block_sequence": 9, "entropy_salt": "\u0627\u0644_ZEMALA_ANOMALY_GNOSIS_3.47s", "event_type": "ANOMALY_ALCHEMRY_SALT", "node_id": "dirigent_zflip3", "payload": "Converting system friction and glitches into crystalline fuel - O-M-A", "prev_hash": "83705dbbd8bea84b614e12d8f8e84f2d129287c0b3cb6629e566c54e22afb026", "sha256_seal": "0e4d338a68d530a7ceddc8307408aa7012c637dadc3983281db5b31b1a37b3db", "timestamp": "2026-09-15T16:34:23.752965Z"}
++{"node_id": "dirigent_zflip3", "payload": {"cadence": "3.47s", "loop_id": "ZSP-V3-DASHBOARD-INGRESS-TEST"}, "prev_hash": "0e4d338a68d530a7ceddc8307408aa7012c637dadc3983281db5b31b1a37b3db", "sha256_seal": "fe5e60c77936fdec07c00d9568cd820473e2d1384fe1f5079d038046c6aa1ca7", "status": "PASS", "timestamp": "2026-09-17T15:14:05.988771Z"}
++{"node_id": "dirigent_zflip3", "payload": {"cadence": "3.47s", "loop_id": "ZSP-V3-DASHBOARD-INGRESS-TEST"}, "prev_hash": "fe5e60c77936fdec07c00d9568cd820473e2d1384fe1f5079d038046c6aa1ca7", "sha256_seal": "cba18a0ba8aebdf8c02928473e6768d46e11db41fa521ff8ec8abffdf7510170", "status": "PASS", "timestamp": "2026-09-17T17:26:31.978262Z"}
+diff --git a/zemala_ledger_watchdog.py b/zemala_ledger_watchdog.py
+index 44fb395f2..845f424f3 100755
+--- a/zemala_ledger_watchdog.py
++++ b/zemala_ledger_watchdog.py
+@@ -1,27 +1,122 @@
+ #!/usr/bin/env python3
+-# ============================================================
+-# ZEMALA LEDGER WATCHDOG - Z FLIP 3 / TERMUX
+-# Cadence: 3.47s | Mode: LEVEL_100_COHERENCE
+-# ============================================================
++"""
++ZEMALA LEDGER WATCHDOG DAEMON (Variante B - Asynchroner Sidecar)
++Stufe 100 Systemhygiene | 0-Latenz Edge-Architektur
++Sicherung des unbestechlichen Append-Only Event-Streams.
++"""
+ 
++import os
++import sys
+ import time
+ import json
+-import os
+-from datetime import datetime
++import hashlib
++import signal
++
++TAKT_CADENCE = 3.47
++LEDGER_PATH = os.environ.get("ZEMALA_LEDGER_PATH", "./ledger.jsonl")
++STATE_PATH = os.environ.get("ZEMALA_STATE_PATH", "./state_snapshot.json")
++LOG_PATH = os.environ.get("ZEMALA_WATCHDOG_LOG", "./watchdog_daemon.log")
++
++running = True
+ 
+-LEDGER_FILE = "ledger.jsonl"
+-CADENCE = 3.47
++def signal_handler(sig, frame):
++    global running
++    running = False
++    log_event("SYSTEM", "DAEMON_SHUTDOWN", {"reason": f"Signal {sig} received"})
++    sys.exit(0)
+ 
+-print(f"👁️ [WATCHDOG] Starte Ledger-Überwachung (Takt: {CADENCE}s)...")
++signal.signal(signal.SIGINT, signal_handler)
++signal.signal(signal.SIGTERM, signal_handler)
+ 
+-if not os.path.exists(LEDGER_FILE):
+-    with open(LEDGER_FILE, "w") as f:
+-        f.write(json.dumps({"timestamp": datetime.utcnow().isoformat() + "Z", "event": "LEDGER_INIT"}) + "\n")
++def log_event(level, event_type, details):
++    timestamp = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
++    entry = {
++        "timestamp": timestamp,
++        "level": level,
++        "event_type": event_type,
++        "details": details,
++        "cadence": f"{TAKT_CADENCE}s"
++    }
++    with open(LOG_PATH, "a", encoding="utf-8") as f:
++        f.write(json.dumps(entry) + "\n")
+ 
+-while True:
++def canonicalize_and_hash(payload):
++    canonical_json = json.dumps(payload, sort_keys=True, separators=(',', ':'))
++    return hashlib.sha256(canonical_json.encode('utf-8')).hexdigest()
++
++def process_ledger_line(line_num, line_str):
++    line_str = line_str.strip()
++    if not line_str:
++        return
+     try:
+-        # Hier läuft der asynchrone Takt-Scan
+-        time.sleep(CADENCE)
+-    except KeyboardInterrupt:
+-        print("🛑 [WATCHDOG] Gestoppt.")
+-        break
++        data = json.loads(line_str)
++        payload_hash = canonicalize_and_hash(data.get("payload", data))
++        
++        # Verify schema/integrity
++        status = "PASS" if data.get("status") in ["PASS", "COMMITTED", "SUCCESS", "ALLOWED"] else "OBSERVED"
++        
++        # Dispatch side-effects asynchronously
++        side_effect = {
++            "line": line_num,
++            "hash": payload_hash,
++            "status": status,
++            "action": data.get("action", data.get("event", "LEDGER_APPEND")),
++            "sender": data.get("sender", "SYSTEM_HOT_PATH")
++        }
++        
++        log_event("INFO", "SIDE_EFFECT_DISPATCHED", side_effect)
++        
++        # Update State Snapshot without locking hot path
++        update_state_snapshot(side_effect)
++        
++    except json.JSONDecodeError as e:
++        log_event("WARN", "REJECT_BY_DEFAULT", {"line": line_num, "error": str(e), "raw": line_str[:50]})
++
++def update_state_snapshot(effect):
++    snapshot = {
++        "version": "v1.0.1400",
++        "last_updated": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
++        "last_processed_line": effect["line"],
++        "last_hash": effect["hash"],
++        "last_action": effect["action"],
++        "hardware_status": "SNAPDRAGON_888_FROZEN",
++        "cadence": "3.47s"
++    }
++    with open(STATE_PATH, "w", encoding="utf-8") as f:
++        json.dump(snapshot, f, indent=2)
++
++def run_watchdog():
++    log_event("SYSTEM", "DAEMON_IGNITION", {"status": "ACTIVE", "cadence": f"{TAKT_CADENCE}s"})
++    
++    # Ensure ledger file exists
++    if not os.path.exists(LEDGER_PATH):
++        with open(LEDGER_PATH, "w", encoding="utf-8") as f:
++            genesis = {
++                "timestamp": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
++                "event": "GENESIS_LOCK",
++                "status": "PASS",
++                "payload": {"genesis": "ZEMALA_DAEMON_INITIALIZED"}
++            }
++            f.write(json.dumps(genesis) + "\n")
++
++    current_pos = 0
++    line_num = 0
++
++    while running:
++        try:
++            with open(LEDGER_PATH, "r", encoding="utf-8") as f:
++                f.seek(current_pos)
++                lines = f.readlines()
++                current_pos = f.tell()
++
++                for line in lines:
++                    line_num += 1
++                    process_ledger_line(line_num, line)
++
++        except Exception as e:
++            log_event("ERROR", "WATCHDOG_READ_ERROR", {"error": str(e)})
++
++        time.sleep(TAKT_CADENCE)
++
++if __name__ == "__main__":
++    run_watchdog()
+Process Group PGID: 18361
+</untrusted_context>

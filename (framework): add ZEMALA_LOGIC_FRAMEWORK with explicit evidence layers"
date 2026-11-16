@@ -1,0 +1,85 @@
+[1mdiff --git a/LOGIC_FRAMEWORK.md b/LOGIC_FRAMEWORK.md[m
+[1mnew file mode 100644[m
+[1mindex 00000000..d9f635b5[m
+[1m--- /dev/null[m
+[1m+++ b/LOGIC_FRAMEWORK.md[m
+[36m@@ -0,0 +1,79 @@[m
+[32m+[m[32m# ZEMALA – Logikrahmen für die Persistierung[m
+[32m+[m
+[32m+[m[32m## PURPOSE[m
+[32m+[m[32mZEMALA untersucht, wie Menschen und KI in realen Arbeits-, Lern- und Entscheidungssituationen gemeinsam handlungsfähig bleiben können.[m
+[32m+[m
+[32m+[m[32m## CORE QUESTION[m
+[32m+[m[32mWie kann ein Teilnehmer – Mensch oder KI – in einem realen Prozess seinen aktuellen Zustand erkennen, relevante Informationen einordnen, handeln, die Wirkung prüfen und den daraus entstandenen neuen Zustand nachvollziehbar weiterführen?[m
+[32m+[m
+[32m+[m[32m## BASIC LOOP[m
+[32m+[m[32m- WELT / SIGNAL[m
+[32m+[m[32m- INPUT[m
+[32m+[m[32m- ZUSTAND REKONSTRUIEREN[m
+[32m+[m[32m- KONTEXT BESTIMMEN[m
+[32m+[m[32m- RELEVANZ BESTIMMEN[m
+[32m+[m[32m- HANDLUNG / ENTSCHEIDUNG[m
+[32m+[m[32m- WIRKUNG[m
+[32m+[m[32m- PRÜFUNG[m
+[32m+[m[32m- EVIDENZ[m
+[32m+[m[32m- NEUER ZUSTAND[m
+[32m+[m[32m- NÄCHSTER ZYKLUS[m
+[32m+[m
+[32m+[m[32m## HUMAN ↔ AI ↔ WORLD[m
+[32m+[m[32mMensch und KI werden nicht nur als Werkzeug und Benutzer betrachtet, sondern als Teilnehmer eines gemeinsamen Arbeitsprozesses.[m
+[32m+[m
+[32m+[m[32mFür KI bedeutet das insbesondere:[m
+[32m+[m[32m- **INPUT:** Vorhandenen Kontext erfassen, eigenen Informationsstand bestimmen.[m
+[32m+[m[32m- Aufgabe bearbeiten, Ergebnis erzeugen.[m
+[32m+[m[32m- Ergebnis mit Realität / Referenz / Evidenz abgleichen.[m
+[32m+[m[32m- Bei Abweichung korrigieren, zurückhalten oder weitergeben.[m
+[32m+[m[32m- Zustand aktualisieren.[m
+[32m+[m
+[32m+[m[32m*(Hinweis: Die Bezeichnung „KI als Teilnehmer“ ist ein ZEMALA-Arbeitsmodell und keine Behauptung, dass KI dadurch rechtlich oder sozial einer menschlichen Person gleichgestellt wird.)*[m
+[32m+[m
+[32m+[m[32m## EXTERNE REFERENZRAHMEN[m
+[32m+[m[32mZEMALA soll Kompetenz und verantwortliches Handeln nicht ausschließlich an einem selbst erzeugten Maßstab messen. Stattdessen gilt:[m
+[32m+[m
+[32m+[m[32m`EXTERNER REFERENZRAHMEN → KONKRETE HANDLUNG → BEOBACHTBARE EVIDENZ → ZUSTAND → NACHWEIS`[m
+[32m+[m
+[32m+[m[32m### BIBB / AEVO[m
+[32m+[m[32mDer BIBB-Rahmenplan zur AEVO dient als erster externer Kompetenzrahmen. ZEMALA übernimmt nicht die Aussage „ZEMALA ist AEVO“, sondern untersucht: Kann eine in einem externen Kompetenzrahmen beschriebene Fähigkeit aus realen Handlungen, Ergebnissen und Evidenzen rekonstruiert werden?[m
+[32m+[m
+[32m+[m[32m### AFAR[m
+[32m+[m[32mDie Afar-Beispiele dienen als kultur- und praxisbezogene Illustration dafür, dass Beobachtung → Handlung → Wirkung → Anpassung → Weitergabe von Wissen als menschliche Praxis auch ohne digitale Systeme existieren kann. Sie sind keine formale Norm und kein wissenschaftlicher Beweis, sondern dienen der Rekonstruktion und Abstraktion von Handlungsmustern auf neue Kontexte.[m
+[32m+[m
+[32m+[m[32m### AI LITERACY[m
+[32m+[m[32mDer EU AI Act bildet einen externen regulatorischen Kontext für AI Literacy. ZEMALA entwickelt daraus keine eigene gesetzliche Definition, sondern untersucht eine operative Form des verantwortungsvollen KI-Einsatzes:[m
+[32m+[m
+[32m+[m[32m> *„Ich kann erkennen, was die KI gerade tut, welche Informationen ihr vorliegen, wo Unsicherheit oder Drift entsteht, welche Handlung daraus folgen könnte, welche Prüfung erforderlich ist und wann menschliche Verantwortung wieder unmittelbar gefragt ist.“*[m
+[32m+[m
+[32m+[m[32mDiese Formulierung ist ein ZEMALA-Arbeitsmodell und keine wörtliche Definition des EU AI Act.[m
+[32m+[m
+[32m+[m[32m## EVIDENCE[m
+[32m+[m[32mZEMALA unterscheidet mindestens:[m
+[32m+[m[32m- **SOURCE EVIDENCE:** Woher stammt eine Aussage / Regel / Information?[m
+[32m+[m[32m- **EXECUTION EVIDENCE:** Was wurde tatsächlich ausgeführt?[m
+[32m+[m[32m- **CAUSAL EVIDENCE:** Welche nachweisbare Wirkung bzw. Nicht-Wirkung entstand?[m
+[32m+[m
+[32m+[m[32m### Status-Kategorien:[m
+[32m+[m[32m- BELEGT[m
+[32m+[m[32m- TEILWEISE BELEGT[m
+[32m+[m[32m- WAHRSCHEINLICH[m
+[32m+[m[32m- WIDERSPRÜCHLICH[m
+[32m+[m[32m- NICHT NACHWEISBAR[m
+[32m+[m
+[32m+[m[32m## ZENTRALES PRINZIP & TRANSFER[m
+[32m+[m[32m- **REKONSTRUKTION VOR INTERPRETATION:** Eine Aussage wird nicht deshalb Teil des Systemzustands, weil eine KI sie erzeugt hat. Sie wird erst durch Zuordnung, Prüfung und Evidenz zu einem belastbaren Bestandteil des nächsten Zustands.[m
+[32m+[m[32m- **ZIEL:** Eine überprüfbare Arbeitsweise bereitstellen, mit der Menschen und technische Systeme Zustände nachvollziehbar erkennen, verändern, prüfen und weiterführen können. Die Entscheidungshoheit über reale Handlungen bleibt beim verantwortlichen Menschen bzw. der jeweils zuständigen Organisation.[m
+[32m+[m
+[32m+[m[32m## STATUS DES DOKUMENTS[m
+[32m+[m[32mDieses Dokument beschreibt den aktuellen konzeptionellen Arbeitsstand von ZEMALA. Es unterscheidet ausdrücklich zwischen extern belegten Referenzrahmen, beobachtbaren Evidenzen und eigenen konzeptionellen Modellierungen.[m
+[32m+[m
+[32m+[m[32mDas Dokument stellt keine staatliche Zertifizierung, keine rechtliche Anerkennung und keinen Nachweis einer formalen Qualifikation dar.[m
+[32m+[m
+[32m+[m[32m## EVIDENZEBENEN AUF GITHUB[m
+[32m+[m[32m- **BIBB-Rahmenplan / AEVO:** Externer, dokumentierter Kompetenzrahmen.[m
+[32m+[m[32m- **EU AI Act / AI Literacy:** Externer regulatorischer Kontext.[m
+[32m+[m[32m- **Afar:** Reales menschliches Beispiel bzw. Beobachtungs- und Transfermaterial.[m
+[32m+[m[32m- **„KI als Teilnehmer im Wirtschaftskreislauf“:** Konzeptionelle Arbeitshypothese bzw. Modellierung.[m
+[32m+[m[32m- **ZEMALA:** Die Methode, diese verschiedenen Dinge in reale Zustände, Handlungen und Evidenzen zu überführen.[m

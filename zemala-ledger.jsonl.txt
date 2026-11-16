@@ -1,0 +1,2 @@
+{"event_id": "ZEM-001", "timestamp": "2026-08-27T16:00:00Z", "payload": {"action": "init"}}
+{"event_id": "ZEM-002", "timestamp": "2026-08-27T16:01:00Z", "payload": {"action": "vibrate"}}

@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-11-16T19:45:33.251317+00:00",
+  "sovereign_compliant": true,
+  "checks": {
+    "ledger_integrity": {
+      "passed": true,
+      "message": "Ledger valid (12 blocks)."
+    },
+    "node_service": {
+      "passed": false,
+      "message": "Node service unreachable: <urlopen error [Errno 111] Connection refused>"
+    },
+    "cloud_isolation": {
+      "passed": true,
+      "message": "Cloud isolation verified (No external API keys in environment)."
+    }
+  }
+}

@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zemala Audit-Zelle — Elevator Pitch</title>
+<style>
+:root{
+  --ihk:       #004B87;
+  --ihk-dark:  #00356B;
+  --ihk-lt:    #EBF2F9;
+  --text:      #1A1A1A;
+  --muted:     #555555;
+  --light:     #777777;
+  --bg:        #FFFFFF;
+  --bg-gray:   #F5F5F5;
+  --border:    #E0E0E0;
+  --green:     #2E7D4F;
+  --green-bg:  #EEF7F2;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{
+  background:var(--bg-gray);
+  display:flex;align-items:center;justify-content:center;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,Roboto,Helvetica,Arial,sans-serif;
+  color:var(--text);
+}
+
+.deck{
+  position:relative;
+  width:min(94vw,760px);
+  aspect-ratio:16/9.5;
+  background:var(--bg);
+  border:1px solid var(--border);
+  border-top:4px solid var(--ihk);
+  box-shadow:0 10px 40px -12px rgba(0,75,135,.25);
+}
+
+.slides{position:relative;width:100%;height:100%}
+.slide{
+  position:absolute;inset:0;
+  display:flex;flex-direction:column;justify-content:center;
+  padding:clamp(1.6rem,5vw,3.2rem) clamp(1.6rem,5vw,3.2rem) 3.6rem;
+  opacity:0;
+  transition:opacity .35s ease;
+  pointer-events:none;
+}
+.slide.active{opacity:1;pointer-events:auto}
+
+.eyebrow{
+  font-size:.72rem;font-weight:700;letter-spacing:.1em;
+  color:var(--ihk);text-transform:uppercase;margin-bottom:.9rem;
+}
+h1{
+  font-weight:700;color:var(--ihk-dark);
+  font-size:clamp(1.35rem,3.8vw,2.15rem);
+  line-height:1.28;max-width:12em;
+}
+.sub{margin-top:.9rem;font-size:.92rem;color:var(--muted);max-width:30em;line-height:1.6}
+
+.taglist{margin-top:1.3rem;display:flex;flex-direction:column;gap:.5rem}
+.tagline{font-size:.85rem;color:var(--text);display:flex;align-items:baseline;gap:.5rem}
+.tagline::before{content:'—';color:var(--ihk);font-weight:700}
+
+/* Evidenzkette */
+.chain{margin-top:1.6rem;display:flex;align-items:center;gap:.4rem;flex-wrap:wrap}
+.chain-node{
+  font-size:.72rem;font-weight:700;letter-spacing:.02em;
+  color:var(--ihk-dark);border:1px solid var(--border);
+  padding:.5rem .8rem;background:var(--ihk-lt);
+}
+.chain-arrow{color:var(--ihk);font-size:.85rem}
+.hash-sample{margin-top:.7rem;font-family:monospace;font-size:.72rem;color:var(--light)}
+
+.pass-badge{
+  display:inline-flex;align-items:center;gap:6px;
+  margin-top:1.2rem;padding:5px 12px;
+  background:var(--green-bg);color:var(--green);
+  font-size:.75rem;font-weight:700;letter-spacing:.06em;
+}
+.pass-badge::before{content:'●';font-size:.6rem}
+
+.cta-box{
+  margin-top:1.4rem;padding:.9rem 1.1rem;border:1px solid var(--border);
+  border-left:3px solid var(--ihk);display:inline-flex;flex-direction:column;gap:.2rem;
+  background:var(--bg-gray);
+}
+.cta-label{font-size:.68rem;font-weight:700;letter-spacing:.08em;color:var(--muted);text-transform:uppercase}
+.cta-value{font-size:1rem;font-weight:700;color:var(--ihk)}
+
+/* Footer-Leiste mit Steuerung */
+.deck-footer{
+  position:absolute;left:0;right:0;bottom:0;height:3.2rem;
+  border-top:1px solid var(--border);
+  display:flex;align-items:center;justify-content:space-between;
+  padding:0 1rem;background:var(--bg);
+}
+.nav-btn{
+  display:flex;align-items:center;gap:.4rem;
+  border:1px solid var(--border);background:var(--bg);
+  color:var(--ihk);font-weight:700;font-size:.8rem;
+  padding:.5rem 1rem;cursor:pointer;font-family:inherit;
+}
+.nav-btn:hover{background:var(--ihk-lt)}
+.nav-btn:disabled{opacity:.35;cursor:default;background:var(--bg)}
+.dots{display:flex;gap:.4rem}
+.dot{
+  width:9px;height:9px;border-radius:50%;
+  border:1px solid var(--ihk);background:transparent;
+  cursor:pointer;padding:0;
+}
+.dot.on{background:var(--ihk)}
+.slide-index{font-size:.72rem;color:var(--muted);min-width:3.5em;text-align:center}
+</style>
+</head>
+<body>
+
+<div class="deck" id="deck">
+  <div class="slides">
+
+    <section class="slide active" data-i="0">
+      <div class="eyebrow">Zemala · Audit-Zelle</div>
+      <h1>Können Sie beweisen, wie Ihre KI zu einem Ergebnis kam?</h1>
+      <p class="sub">Bei den meisten Unternehmen: nein.</p>
+    </section>
+
+    <section class="slide" data-i="1">
+      <div class="eyebrow">Das Problem</div>
+      <h1>Cloud-Logs sind flüchtig. Modelle verändern sich leise.</h1>
+      <div class="taglist">
+        <div class="tagline">Kein Nachweis, was wirklich passiert ist</div>
+        <div class="tagline">Kein Prüfpfad im Schadensfall</div>
+        <div class="tagline">Keine Kontrolle über den Systemzustand</div>
+      </div>
+    </section>
+
+    <section class="slide" data-i="2">
+      <div class="eyebrow">Die Lösung</div>
+      <h1>Eine lokale Zelle, die jeden Vorgang versiegelt.</h1>
+      <div class="chain">
+        <div class="chain-node">EVENT</div>
+        <span class="chain-arrow">→</span>
+        <div class="chain-node">HASH</div>
+        <span class="chain-arrow">→</span>
+        <div class="chain-node">LEDGER</div>
+        <span class="chain-arrow">→</span>
+        <div class="chain-node">AUDIT</div>
+      </div>
+      <div class="hash-sample">a91f7c2e… → manipulationsnachweisbar, lokal, jederzeit prüfbar</div>
+      <div class="pass-badge">PASS</div>
+    </section>
+
+    <section class="slide" data-i="3">
+      <div class="eyebrow">Der erste Schritt</div>
+      <h1>30 Tage. Ein Prozess. Ein Auditbericht.</h1>
+      <p class="sub">Kein Großprojekt, kein Beratungsaufwand — ein klein gehaltener, ehrlich getesteter Pilot.</p>
+      <div class="cta-box">
+        <div class="cta-label">Kontakt</div>
+        <div class="cta-value">rossa-alex@web.de</div>
+      </div>
+    </section>
+
+  </div>
+
+  <div class="deck-footer">
+    <button class="nav-btn" id="prevBtn" onclick="go(-1)">← Zurück</button>
+    <div class="dots" id="dots"></div>
+    <div class="slide-index" id="idx">1 / 4</div>
+    <button class="nav-btn" id="nextBtn" onclick="go(1)">Weiter →</button>
+  </div>
+</div>
+
+<script>
+const slides=[...document.querySelectorAll('.slide')];
+const dotsEl=document.getElementById('dots');
+const idxLabel=document.getElementById('idx');
+const prevBtn=document.getElementById('prevBtn');
+const nextBtn=document.getElementById('nextBtn');
+let current=0;
+
+slides.forEach((s,i)=>{
+  const dot=document.createElement('button');
+  dot.className='dot'+(i===0?' on':'');
+  dot.setAttribute('aria-label','Folie '+(i+1));
+  dot.onclick=()=>show(i);
+  dotsEl.appendChild(dot);
+});
+const dots=[...dotsEl.querySelectorAll('.dot')];
+
+function show(i){
+  current=Math.max(0,Math.min(slides.length-1,i));
+  slides.forEach((s,n)=>s.classList.toggle('active',n===current));
+  dots.forEach((d,n)=>d.classList.toggle('on',n===current));
+  idxLabel.textContent=(current+1)+' / '+slides.length;
+  prevBtn.disabled=current===0;
+  nextBtn.disabled=current===slides.length-1;
+}
+function go(dir){show(current+dir)}
+
+document.addEventListener('keydown',(e)=>{
+  if(e.key==='ArrowRight')go(1);
+  if(e.key==='ArrowLeft')go(-1);
+});
+
+show(0);
+</script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+{
+  "meta_tool_blueprint": {
+    "nodes": [
+      {
+        "uuid": "node-1",
+        "status": "01_active",
+        "priority": 1,
+        "dependencies": []
+      },
+      {
+        "uuid": "node-2",
+        "status": "02_pending",
+        "priority": 2,
+        "dependencies": ["node-1"]
+      }
+    ],
+    "resources": {
+      "node-1": ["cpu", "memory"],
+      "node-2": []
+    },
+    "simulation_scenarios": [
+      {
+        "name": "test_scenario",
+        "actions": ["integrity_check_warning", "subnode_generation", "resource_reallocation"]
+      }
+    ],
+    "audit_log": [],
+    "system_status": "[RUNNING]"
+  }
+}

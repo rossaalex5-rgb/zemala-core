@@ -1,0 +1,2 @@
+{"status": "genesis_block_v73_delta_core", "takt": 3.47, "timestamp": 1786205170.829944}
+{"takt": 3.47, "takt_nummer": 1, "matrix_index": 100.0, "akku_prozent": 67.0, "akku_temperatur": 33.2, "marie_signal": "Aktiv", "llama_status": "STANDBY (Port 16500)", "payload": "Zemala Delta Core V73. Index: 100.0% | Llama: STANDBY (Port 16500) | Marie: Aktiv | Akku: 67.0% (33.2\u00b0C)", "sha256": "eb980cdf91ace6105b8ef8266d72673cb23ca664821c687e14b2705135a63d4f", "timestamp": 1786205171.695696}

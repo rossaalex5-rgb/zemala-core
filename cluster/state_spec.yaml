@@ -1,0 +1,79 @@
+states:
+  - Blueprint
+  - Runtime_Init
+  - Active
+  - Processing
+  - Synced
+  - Error
+
+transitions:
+  - from: Blueprint
+    to: Runtime_Init
+    allowed_by: ["Integration"]
+    conditions: []
+
+  - from: Runtime_Init
+    to: Active
+    allowed_by: ["Fortführung"]
+    conditions: []
+
+  - from: Active
+    to: Processing
+    allowed_by: ["Integration", "Fortführung"]
+    conditions: []
+
+  - from: Processing
+    to: Synced
+    allowed_by: ["Fortführung"]
+    conditions:
+      - "all_module_checks_pass == true"
+      - "no_open_events == true"
+
+  - from: Synced
+    to: Active
+    allowed_by: ["Rekursion"]
+    conditions: []
+
+  - from: Active
+    to: Error
+    allowed_by: ["Integration", "Fortführung", "Rekursion"]
+    conditions: []
+
+  - from: Error
+    to: Active
+    allowed_by: ["Rekursion"]
+    conditions:
+      - "manual_review == true"
+      - "root_cause_documented == true"
+
+ifr_rules:
+  Integration:
+    darf:
+      - "Blueprint -> Runtime_Init"
+      - "Active -> Processing"
+      - "Active -> Error"
+    nicht_darf:
+      - "Synced -> Active"
+      - "Error -> Active"
+
+  Fortführung:
+    darf:
+      - "Runtime_Init -> Active"
+      - "Active -> Processing"
+      - "Processing -> Synced"
+    nicht_darf:
+      - "Blueprint -> Runtime_Init"
+
+  Rekursion:
+    darf:
+      - "Synced -> Active"
+      - "Active -> Error"
+      - "Error -> Active (only with conditions)"
+
+metadata_template:
+  - cluster: "<Cluster-Titel>"
+  - module: "Modul 0X – <Kurzname>"
+  - state: "<Blueprint|Runtime_Init|Active|Processing|Synced|Error>"
+  - source: "<samsung_notes|termux|manual|import>"
+  - author: "<Name>"
+  - trace_id: "evt-YYYYMMDD-HHMM-XXXX"

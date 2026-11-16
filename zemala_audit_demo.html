@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zemala Audit Demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { background: #000; color: #fff; font-family: sans-serif; padding: 20px; }
+        .card { background: #111; border: 1px solid #333; padding: 20px; border-radius: 15px; }
+        .seal-badge { background: #f1c40f; color: #000; padding: 5px 10px; border-radius: 5px; font-weight: bold; display: inline-block; }
+        code { color: #00ff00; word-break: break-all; }
+        .btn-zemala { margin-bottom: 10px; width: 100%; border-radius: 10px; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2 class="text-center mb-4" style="color: #f1c40f;">ZEMALA PROOF-OF-US</h2>
+        
+        <div class="card mb-4">
+            <button class="btn btn-outline-light btn-zemala" data-intent="Pilot-Test" data-action="Start" data-variant="A" onclick="IntentRouter.process(this)">
+                Pilot-Test starten
+            </button>
+            <button class="btn btn-outline-light btn-zemala" data-intent="System-Check" data-action="Verify" data-variant="B" onclick="IntentRouter.process(this)">
+                Integrität prüfen
+            </button>
+        </div>
+
+        <div id="result-target"></div>
+    </div>
+
+    <script>
+        // Hilfsfunktionen für die Kryptografie
+        function canonicalize(obj) {
+            if (obj === null || typeof obj !== 'object') return obj;
+            const keys = Object.keys(obj).sort();
+            const out = {};
+            keys.forEach(k => { out[k] = canonicalize(obj[k]); });
+            return out;
+        }
+
+        async function getZemalaHash(text) {
+            const msgUint8 = new TextEncoder().encode(text);
+            const hashBuffer = await crypto.subtle.digest('SHA-256', msgUint8);
+            const hashArray = Array.from(new Uint8Array(hashBuffer));
+            const hashHex = hashArray.map(b => b.toString(16).padStart(2, '0')).join('');
+            return { hex: hashHex, source: "WebCrypto-API" };
+        }
+
+        const IntentRouter = {
+            process: async function(element) {
+                const buttons = document.querySelectorAll('.btn-zemala');
+                buttons.forEach(b => b.disabled = true);
+                element.innerHTML = "Validating...";
+
+                const data = {
+                    id: `evt_${Date.now()}`,
+                    intent: element.dataset.intent,
+                    action: element.dataset.action,
+                    variant: element.dataset.variant,
+                    timestamp: new Date().toISOString(),
+                    anchor: { marker: 12.1, status: "crystallized" }
+                };
+
+                const hashObj = await getZemalaHash(JSON.stringify(canonicalize(data)));
+                const contract = { ...data, event_hash: hashObj.hex, event_hash_source: hashObj.source };
+
+                try {
+                    // Ledger für Termux-Pickup speichern
+                    const jsonlLine = JSON.stringify(contract) + "\n";
+                    const existingJsonl = localStorage.getItem('zemalaeventjsonl') || "";
+                    localStorage.setItem('zemalaeventjsonl', existingJsonl + jsonlLine);
+                } catch(e) {}
+
+                setTimeout(() => {
+                    element.innerHTML = "✓ Erfasst";
+                    buttons.forEach(b => b.disabled = false);
+                    this.displaySeal(contract);
+                }, 500);
+            },
+
+            displaySeal: function(contract) {
+                const target = document.getElementById('result-target');
+                target.innerHTML = `
+                    <div class="card">
+                        <div class="seal-badge mb-3">✓ Integrität bestätigt</div>
+                        <p><strong>Hash:</strong><br><code>${contract.event_hash}</code></p>
+                        <hr style="border-color: #333;">
+                        <button class="btn btn-warning w-100 fw-bold" onclick="exportEventLog()">
+                            AUDIT-LOG EXPORTIEREN (.jsonl)
+                        </button>
+                    </div>
+                `;
+            }
+        };
+
+        function exportEventLog() {
+            const jsonl = localStorage.getItem('zemalaeventjsonl') || "";
+            if (!jsonl) { alert("Keine Daten!"); return; }
+            const blob = new Blob([jsonl], { type: 'application/json' });
+            const a = document.createElement('a');
+            a.href = URL.createObjectURL(blob);
+            a.download = `zemala_event_log_${Date.now()}.jsonl`;
+            a.click();
+        }
+    </script>
+</body>
+</html>

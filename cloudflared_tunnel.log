@@ -1,0 +1,52 @@
+2026-11-16T13:28:21Z INF Thank you for trying Cloudflare Tunnel. Doing so, without a Cloudflare account, is a quick way to experiment and try it out. However, be aware that these account-less Tunnels have no uptime guarantee, are subject to the Cloudflare Online Services Terms of Use (https://www.cloudflare.com/website-terms/), and Cloudflare reserves the right to investigate your use of Tunnels for violations of such terms. If you intend to use Tunnels in production you should use a pre-created named tunnel by following: https://developers.cloudflare.com/cloudflare-one/connections/connect-apps
+2026-11-16T13:28:21Z INF Requesting new quick Tunnel on trycloudflare.com...
+2026-11-16T13:28:26Z INF +--------------------------------------------------------------------------------------------+
+2026-11-16T13:28:26Z INF |  Your quick Tunnel has been created! Visit it at (it may take some time to be reachable):  |
+2026-11-16T13:28:26Z INF |  https://stand-concerts-pipeline-destination.trycloudflare.com                             |
+2026-11-16T13:28:26Z INF +--------------------------------------------------------------------------------------------+
+2026-11-16T13:28:26Z INF Cannot determine default configuration path. No file [config.yml config.yaml] in [~/.cloudflared ~/.cloudflare-warp ~/cloudflare-warp /etc/cloudflared /usr/local/etc/cloudflared]
+2026-11-16T13:28:26Z INF Version 2026.6.1 (Checksum 9170a9ab6599ab83fec189aacac24d201953047202907d183f7feb6b637d9584)
+2026-11-16T13:28:26Z INF GOOS: android, GOVersion: go1.26.4, GoArch: arm64
+2026-11-16T13:28:26Z INF Settings: map[ha-connections:1 protocol:quic url:http://127.0.0.1:5000]
+2026-11-16T13:28:26Z INF Autoupdate frequency is set autoupdateFreq=86400000
+2026-11-16T13:28:26Z INF Generated Connector ID: 9c8c61f4-eb86-4f3e-8d0c-51c155c52054
+2026-11-16T13:28:26Z INF Initial protocol quic
+2026-11-16T13:28:26Z INF ICMP proxy will use 192.168.178.24 as source for IPv4
+2026-11-16T13:28:26Z INF ICMP proxy will use :: as source for IPv6
+2026-11-16T13:28:26Z WRN The user running cloudflared process has a GID (group ID) that is not within ping_group_range. You might need to add that user to a group within that range, or instead update the range to encompass a group the user is already in by modifying /proc/sys/net/ipv4/ping_group_range. Otherwise cloudflared will not be able to ping this network error="open /proc/sys/net/ipv4/ping_group_range: permission denied"
+2026-11-16T13:28:26Z INF ICMP proxy will use 192.168.178.24 as source for IPv4
+2026-11-16T13:28:26Z INF ICMP proxy will use :: as source for IPv6
+2026-11-16T13:28:26Z INF Starting metrics server on 127.0.0.1:20241/metrics
+2026-11-16T13:28:26Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.23
+2026-11-16T13:28:27Z INF Registered tunnel connection connIndex=0 connection=a7b0e5da-5834-4760-874e-162fc1398d25 event=0 ip=198.41.200.23 location=ams17 protocol=quic
+2026-11-16T13:28:32Z INF +-------------------------------------------------------------------------------------+
+2026-11-16T13:28:32Z INF |                               CONNECTIVITY PRE-CHECKS                               |
+2026-11-16T13:28:32Z INF +-------------------------------------------------------------------------------------+
+2026-11-16T13:28:32Z INF |  COMPONENT         TARGET                     STATUS  DETAILS                       |
+2026-11-16T13:28:32Z INF |  DNS Resolution    region1.v2.argotunnel.com  PASS    DNS Resolved successfully     |
+2026-11-16T13:28:32Z INF |  DNS Resolution    region2.v2.argotunnel.com  PASS    DNS Resolved successfully     |
+2026-11-16T13:28:32Z INF |  UDP Connectivity  region1.v2.argotunnel.com  PASS    QUIC connection successful    |
+2026-11-16T13:28:32Z INF |  UDP Connectivity  region2.v2.argotunnel.com  PASS    QUIC connection successful    |
+2026-11-16T13:28:32Z INF |  TCP Connectivity  region1.v2.argotunnel.com  PASS    HTTP/2 connection successful  |
+2026-11-16T13:28:32Z INF |  TCP Connectivity  region2.v2.argotunnel.com  PASS    HTTP/2 connection successful  |
+2026-11-16T13:28:32Z INF |  Cloudflare API    api.cloudflare.com:443     PASS    API is reachable              |
+2026-11-16T13:28:32Z INF |                                                                                     |
+2026-11-16T13:28:32Z INF |  SUMMARY: Environment is healthy. cloudflared will use 'quic' as primary protocol.  |
+2026-11-16T13:28:32Z INF +-------------------------------------------------------------------------------------+
+2026-11-16T13:28:32Z INF precheck component="DNS Resolution" details="DNS Resolved successfully" run_id=af3afd00-669f-4566-ac7c-9ba5f5a617eb status=pass target=region1.v2.argotunnel.com
+2026-11-16T13:28:32Z INF precheck component="DNS Resolution" details="DNS Resolved successfully" run_id=af3afd00-669f-4566-ac7c-9ba5f5a617eb status=pass target=region2.v2.argotunnel.com
+2026-11-16T13:28:32Z INF precheck component="UDP Connectivity" details="QUIC connection successful" run_id=af3afd00-669f-4566-ac7c-9ba5f5a617eb status=pass target=region1.v2.argotunnel.com
+2026-11-16T13:28:32Z INF precheck component="UDP Connectivity" details="QUIC connection successful" run_id=af3afd00-669f-4566-ac7c-9ba5f5a617eb status=pass target=region2.v2.argotunnel.com
+2026-11-16T13:28:32Z INF precheck component="TCP Connectivity" details="HTTP/2 connection successful" run_id=af3afd00-669f-4566-ac7c-9ba5f5a617eb status=pass target=region1.v2.argotunnel.com
+2026-11-16T13:28:32Z INF precheck component="TCP Connectivity" details="HTTP/2 connection successful" run_id=af3afd00-669f-4566-ac7c-9ba5f5a617eb status=pass target=region2.v2.argotunnel.com
+2026-11-16T13:28:32Z INF precheck component="Cloudflare API" details="API is reachable" run_id=af3afd00-669f-4566-ac7c-9ba5f5a617eb status=pass target=api.cloudflare.com:443
+2026-11-16T13:28:32Z INF precheck complete hard_fail=false run_id=af3afd00-669f-4566-ac7c-9ba5f5a617eb suggested_protocol=quic
+2026-11-16T13:28:21Z INF Initiating graceful shutdown due to signal terminated ...
+2026-11-16T13:28:21Z ERR failed to run the datagram handler error="Application error 0x0 (remote)" connIndex=0 event=0 ip=198.41.192.57
+2026-11-16T13:28:21Z ERR failed to serve tunnel connection error="accept stream listener encountered a failure while serving" connIndex=0 event=0 ip=198.41.192.57
+2026-11-16T13:28:21Z ERR Serve tunnel error error="accept stream listener encountered a failure while serving" connIndex=0 event=0 ip=198.41.192.57
+2026-11-16T13:28:21Z INF Retrying connection in up to 1s connIndex=0 event=0 ip=198.41.192.57
+2026-11-16T13:28:21Z ERR Connection terminated connIndex=0
+2026-11-16T13:28:21Z ERR no more connections active and exiting
+2026-11-16T13:28:21Z INF Tunnel server stopped
+2026-11-16T13:28:21Z INF Metrics server stopped

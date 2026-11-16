@@ -1,0 +1,33 @@
+{
+  "version": "marie-v1",
+  "mode": "ready",
+  "intent": "none",
+  "last_sync": "2026-06-28T22:00:00.000Z",
+  "rules": [
+    "Absicht vor Wortlaut",
+    "Lokal zuerst",
+    "Ehrlichkeit always"
+  ],
+  "checkpoint": "CP-2026-06-27-01",
+  "active_channels": {
+    "telegram": true,
+    "websocket": true,
+    "clipboard": true,
+    "http_webhook": true
+  },
+  "echo_config": {
+    "echo1_mode": "operational_impulse",
+    "echo2_mode": "intimate_disclosure",
+    "echo2_include_json": true,
+    "echo2_include_buttons": true
+  },
+  "processing_state": {
+    "last_input": null,
+    "noise_filter": "active",
+    "current_mode": "defending"
+  },
+  "system_status": "RUNNING",
+  "current_mode": "defending",
+  "last_action": "resource_reallocation",
+  "timestamp": "2026-06-29 01:57:35"
+}

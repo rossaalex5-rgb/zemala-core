@@ -1,0 +1,3 @@
+#!/data/data/com.termux/files/usr/bin/bash
+python3 ~/z-nova/zeig.py 2>/dev/null
+echo -e "\033[90mModell: $(grep -o 'zemala-waechter.*' ~/z-nova/app.py) | $(wc -l < ~/z-nova/_chronik.jsonl) Einträge | HMI 9876 | Ollama 11999 – LIVE\033[0m"

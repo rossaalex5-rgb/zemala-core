@@ -1,0 +1,1 @@
+export GEMINI_API_KEY="printf 'export GEMINI_API_KEY="%s"\n' "$(termux-clipboard-get)" > ~/.ifr_env && chmod 600 ~/.ifr_env && source ~/.ifr_env"

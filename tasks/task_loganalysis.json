@@ -1,0 +1,13 @@
+{
+  "task_id": "log001",
+  "tasktype": "loganalysis",
+  "input": {
+    "log_entries": [
+      "2026-02-28 12:00 ERROR: Verbindung fehlgeschlagen",
+      "2026-02-28 12:01 INFO: Verbindung wiederhergestellt"
+    ]
+  },
+  "allowed_actions": ["analyze"],
+  "outputformat": "json",
+  "allow_escalation": true
+}

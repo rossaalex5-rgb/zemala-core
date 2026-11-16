@@ -1,0 +1,49 @@
+========== ZEMALA LAUFZEIT ==========
+Thu Nov  5 09:09:35 CET 2026
+
+--- Prozesse ---
+u0_a380   9897 18843  0  1970 pts/3    00:01:16 python3 /data/data/com.termux/files/usr/bin/python3 /data/data/com.termux/files/home/zemala/zwilling_macht_alles_nach_prioritaet.py
+u0_a380  12838 20152  1  1970 pts/5    00:00:00 tee /data/data/com.termux/files/usr/bin/tee /data/data/com.termux/files/home/zemala_laufzeit.txt
+
+--- Ports ---
+keine der Ports belegt / ss nicht verfügbar
+
+--- Beobachtungsdateien ---
+DATEI: /data/data/com.termux/files/home/zemala-core/observations.jsonl
+   869 476884 /data/data/com.termux/files/home/zemala-core/observations.jsonl
+Letzte Änderung: 2026-10-14 08:37:05.344076413 +0200
+DATEI: /data/data/com.termux/files/home/zemala-core/observations_chats.jsonl
+   6 2345 /data/data/com.termux/files/home/zemala-core/observations_chats.jsonl
+Letzte Änderung: 2026-10-14 09:06:50.361268799 +0200
+DATEI: /data/data/com.termux/files/home/zemala/zwilling_log.jsonl
+  114881 12923268 /data/data/com.termux/files/home/zemala/zwilling_log.jsonl
+Letzte Änderung: 2026-11-05 09:09:35.487449234 +0100
+DATEI: /data/data/com.termux/files/home/zemala-core/server.log
+0 0 /data/data/com.termux/files/home/zemala-core/server.log
+Letzte Änderung: 2026-10-12 18:43:29.875061857 +0200
+DATEI: /data/data/com.termux/files/home/zemala-core/watchdog.log
+0 0 /data/data/com.termux/files/home/zemala-core/watchdog.log
+Letzte Änderung: 2026-10-12 18:43:29.875061857 +0200
+DATEI: /data/data/com.termux/files/home/bridge.log
+  8 405 /data/data/com.termux/files/home/bridge.log
+Letzte Änderung: 2026-10-13 22:11:07.204563003 +0200
+
+--- Ereignistypen im Haupt-Observations-Ledger ---
+Gültige Ereignisse: 1
+Ungültige Zeilen: 868
+     1 unknown
+
+--- Letzte relevante Logmeldungen (Tokens geschwärzt) ---
+DATEI: /data/data/com.termux/files/home/zemala-core/server.log
+DATEI: /data/data/com.termux/files/home/zemala-core/watchdog.log
+DATEI: /data/data/com.termux/files/home/bridge.log
+nohup: ignoring input
+ * Serving Flask app 'bridge'
+ * Debug mode: off
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8765
+[33mPress CTRL+C to quit[0m
+127.0.0.1 - - [13/Oct/2026 22:10:54] "POST /observe HTTP/1.1" 200 -
+127.0.0.1 - - [13/Oct/2026 22:11:07] "POST /observe HTTP/1.1" 200 -
+
+========== ENDE ==========

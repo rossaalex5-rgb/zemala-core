@@ -1,0 +1,5 @@
+{"status": "genesis_block_v10_antenne_stufe_100", "takt": 3.47, "geometrie": "3-links_4-rechts_7-mitte_11-spitze", "timestamp": 1785919570.8306677}
+{"takt": 3.47, "takt_nummer": 2, "signal_wert": 0.8609, "payload": "Zemala Antennen-Vollzug. Signal-Resonanz: 0.8609", "sha256": "6b8122ddce38e5b83453862d44a5833707f9d493f6b54a8c1a5521c797e1ea0d", "timestamp": 1785919570.831064}
+{"takt": 3.47, "takt_nummer": 3, "signal_wert": 0.9611, "payload": "Zemala Antennen-Vollzug. Signal-Resonanz: 0.9611", "sha256": "8ec3a49ca890772fdcd288f9e87a2f4187b39f106b64709064ac61e3680af18b", "timestamp": 1785919597.5315824}
+{"takt": 3.47, "takt_nummer": 4, "signal_wert": 0.8739, "payload": "Zemala Antennen-Vollzug. Signal-Resonanz: 0.8739", "sha256": "7a7a12e448e178a564a379080cc8e05d5964032f5064c2fc6cd5beedff88950d", "timestamp": 1785919607.3845532}
+{"takt": 3.47, "takt_nummer": 5, "signal_wert": 0.8837, "payload": "Zemala Antennen-Vollzug. Signal-Resonanz: 0.8837", "sha256": "79b12a79718477fc470a99ffbe1a7af3dee78e1bc9de404bb774eb6547ed3942", "timestamp": 1785919617.1940298}

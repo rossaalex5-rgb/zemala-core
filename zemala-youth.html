@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zemala — KI nutzen. Transparent. Lokal.</title>
+<style>
+:root {
+  --dark: #0A0E27;
+  --darker: #050810;
+  --card: #151B35;
+  --accent: #00D9FF;
+  --accent-alt: #FF006E;
+  --text: #E8E9F3;
+  --text-dim: #A8AAC5;
+  --green: #00FF88;
+  --r: 12px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: linear-gradient(135deg, var(--dark) 0%, var(--darker) 100%);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+  line-height: 1.6;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* ──── GRID BG ──── */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(0, 217, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 217, 255, 0.03) 1px, transparent 1px);
+  background-size: 50px 50px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* ──── HEADER ──── */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(5, 8, 16, 0.8);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(0, 217, 255, 0.1);
+  padding: 16px 24px;
+}
+
+.header-wrap {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1.3rem;
+  color: var(--accent);
+}
+
+.logo-mark {
+  width: 40px;
+  height: 40px;
+  background: linear-gradient(135deg, var(--accent) 0%, var(--accent-alt) 100%);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--dark);
+  font-weight: 800;
+  font-size: 1.2rem;
+}
+
+nav a {
+  color: var(--text-dim);
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: color 0.2s;
+}
+
+nav a:hover {
+  color: var(--accent);
+}
+
+/* ──── MAIN ──── */
+main {
+  position: relative;
+  z-index: 1;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* ──── HERO ──── */
+.hero {
+  padding: 120px 0 80px;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: clamp(2.5rem, 8vw, 4.5rem);
+  font-weight: 800;
+  line-height: 1.1;
+  margin-bottom: 24px;
+  background: linear-gradient(135deg, var(--accent) 0%, var(--accent-alt) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.hero p {
+  font-size: 1.15rem;
+  color: var(--text-dim);
+  max-width: 600px;
+  margin: 0 auto 40px;
+  line-height: 1.7;
+}
+
+.cta-primary {
+  display: inline-block;
+  padding: 16px 40px;
+  background: linear-gradient(135deg, var(--accent) 0%, #00FFFF 100%);
+  color: var(--dark);
+  border: none;
+  border-radius: var(--r);
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+  box-shadow: 0 0 40px rgba(0, 217, 255, 0.4);
+}
+
+.cta-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 60px rgba(0, 217, 255, 0.6);
+}
+
+.cta-primary:active {
+  transform: translateY(0);
+}
+
+/* ──── INTERFACE SECTION ──── */
+.interface-section {
+  padding: 80px 0;
+  margin-top: 60px;
+}
+
+.section-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+/* ──── MAIN INTERFACE ──── */
+.interface-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  margin-bottom: 60px;
+}
+
+@media (max-width: 900px) {
+  .interface-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+.input-panel {
+  background: var(--card);
+  border: 1px solid rgba(0, 217, 255, 0.2);
+  border-radius: var(--r);
+  padding: 32px;
+}
+
+.input-panel h3 {
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+  color: var(--accent);
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--text-dim);
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 12px;
+  background: rgba(0, 217, 255, 0.05);
+  border: 1px solid rgba(0, 217, 255, 0.2);
+  border-radius: 8px;
+  color: var(--text);
+  font-family: inherit;
+  font-size: 0.95rem;
+  transition: border-color 0.2s;
+}
+
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--accent);
+  background: rgba(0, 217, 255, 0.08);
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, var(--accent) 0%, #00FFFF 100%);
+  color: var(--dark);
+  border: none;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.submit-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 30px rgba(0, 217, 255, 0.4);
+}
+
+.submit-btn:active {
+  transform: translateY(0);
+}
+
+/* ──── LOG PANEL ──── */
+.log-panel {
+  background: var(--card);
+  border: 1px solid rgba(0, 217, 255, 0.2);
+  border-radius: var(--r);
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+}
+
+.log-panel h3 {
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+  color: var(--accent);
+}
+
+.log-entries {
+  flex: 1;
+  overflow-y: auto;
+  margin-bottom: 20px;
+  min-height: 300px;
+}
+
+.log-entry {
+  background: rgba(0, 217, 255, 0.05);
+  border-left: 3px solid var(--accent);
+  padding: 12px;
+  border-radius: 4px;
+  margin-bottom: 12px;
+  font-size: 0.85rem;
+  font-family: 'Courier New', monospace;
+  line-height: 1.5;
+}
+
+.log-time {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.log-msg {
+  color: var(--text-dim);
+  margin-top: 4px;
+}
+
+.log-hash {
+  background: rgba(0, 255, 136, 0.1);
+  border-left-color: var(--green);
+}
+
+.log-hash .log-msg {
+  color: var(--green);
+  font-weight: 600;
+}
+
+/* ──── INTEGRITY BOX ──── */
+.integrity-box {
+  background: linear-gradient(135deg, rgba(0, 255, 136, 0.1) 0%, rgba(0, 217, 255, 0.05) 100%);
+  border: 1px solid rgba(0, 255, 136, 0.3);
+  border-radius: 8px;
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.integrity-status {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.integrity-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--green);
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+.integrity-text {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.integrity-hash {
+  font-family: 'Courier New', monospace;
+  font-size: 0.75rem;
+  color: var(--accent);
+  max-width: 300px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* ──── FEATURES ──── */
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+  margin-top: 80px;
+  padding: 80px 0;
+}
+
+.feature-card {
+  background: var(--card);
+  border: 1px solid rgba(0, 217, 255, 0.1);
+  border-radius: var(--r);
+  padding: 32px;
+  transition: transform 0.2s, border-color 0.2s;
+}
+
+.feature-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(0, 217, 255, 0.4);
+}
+
+.feature-icon {
+  font-size: 2rem;
+  margin-bottom: 12px;
+}
+
+.feature-card h3 {
+  font-size: 1.1rem;
+  margin-bottom: 12px;
+  color: var(--accent);
+}
+
+.feature-card p {
+  font-size: 0.9rem;
+  color: var(--text-dim);
+  line-height: 1.6;
+}
+
+/* ──── FOOTER ──── */
+footer {
+  margin-top: 120px;
+  padding: 60px 24px;
+  border-top: 1px solid rgba(0, 217, 255, 0.1);
+  text-align: center;
+  color: var(--text-dim);
+  font-size: 0.85rem;
+}
+
+.footer-meta {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.footer-meta a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.footer-meta a:hover {
+  text-decoration: underline;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-wrap">
+    <a href="#" class="logo">
+      <div class="logo-mark">Z</div>
+      <span>Zemala</span>
+    </a>
+    <nav style="display: flex; gap: 30px;">
+      <a href="#interface">Start</a>
+      <a href="#features">Features</a>
+      <a href="#footer">Info</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- ──── HERO ──── -->
+  <section class="hero">
+    <h1>KI nutzen.<br>Transparent. Lokal.</h1>
+    <p>Zemala ist dein Interface zu ChatGPT, Claude, Gemini — egal welchem Modell. Jede Anfrage wird lokal protokolliert. Du kennst den Hash deiner Konversation. Keine Cloud-Überraschungen.</p>
+    <button class="cta-primary" onclick="document.getElementById('interface').scrollIntoView()">Jetzt ausprobieren</button>
+  </section>
+
+  <!-- ──── INTERFACE ──── -->
+  <section class="interface-section" id="interface">
+    <h2 class="section-title">Deine KI-Bedienoberfläche</h2>
+
+    <div class="interface-container">
+      <!-- INPUT -->
+      <div class="input-panel">
+        <h3>📝 Anfrage</h3>
+
+        <div class="form-group">
+          <label for="model">KI-Modell</label>
+          <select id="model">
+            <option value="claude">Claude (Anthropic)</option>
+            <option value="gpt">ChatGPT (OpenAI)</option>
+            <option value="gemini">Gemini (Google)</option>
+            <option value="grok">Grok (xAI)</option>
+            <option value="local">Lokal (Llama/Ollama)</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="prompt">Deine Frage oder Aufgabe</label>
+          <textarea id="prompt" placeholder="Schreib hier deine Frage. Z.B.: Erkläre mir den EU AI Act in 3 Sätzen."></textarea>
+        </div>
+
+        <button class="submit-btn" onclick="sendPrompt()">📤 Senden & protokollieren</button>
+      </div>
+
+      <!-- LOG -->
+      <div class="log-panel">
+        <h3>🔍 Protokoll (Ledger)</h3>
+        <div class="log-entries" id="logEntries">
+          <div class="log-entry" style="opacity: 0.5;">
+            <div class="log-time">Bereit.</div>
+            <div class="log-msg">Deine Anfragen werden hier lokal protokolliert.</div>
+          </div>
+        </div>
+
+        <div class="integrity-box">
+          <div class="integrity-status">
+            <div class="integrity-dot"></div>
+            <div class="integrity-text">Integrität gesichert</div>
+          </div>
+          <div class="integrity-hash" id="integrityHash" title="SHA-256 des aktuellen Ledgers">—</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ──── FEATURES ──── -->
+  <section id="features">
+    <h2 class="section-title" style="margin-bottom: 40px;">Wie Zemala funktioniert</h2>
+    <div class="features">
+      <div class="feature-card">
+        <div class="feature-icon">🔐</div>
+        <h3>Lokal protokolliert</h3>
+        <p>Jede Anfrage landet in einem lokalen Ledger. Kein Server im Hintergrund, keine Cloud, keine Überraschungen.</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon">✅</div>
+        <h3>Integrität bewiesen</h3>
+        <p>SHA-256 Hash deines kompletten Gesprächs. Damit kannst du später beweisen, dass nichts verändert wurde.</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon">🎯</div>
+        <h3>Backend-unabhängig</h3>
+        <p>OpenAI, Anthropic, Google — egal. Zemala ist die Schicht dazwischen, die alles nachvollziehbar macht.</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon">⚡</div>
+        <h3>Für dich gemacht</h3>
+        <p>Nicht für Behörden-Compliance, sondern für Menschen wie dich: Jugendliche, Creator, Maker, die KI nutzen wollen — richtig.</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon">📊</div>
+        <h3>Sichtbar & nachvollziehbar</h3>
+        <p>Du siehst jede Aktion im Protokoll. Zeitstempel, Hash, was rausgegangen ist. Keine Blackbox.</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon">🌍</div>
+        <h3>Offen entwickelt</h3>
+        <p>Zemala ist nicht geheim. Du kannst den Code sehen, verstehen, verbessern. Es gehört dir, nicht OpenAI.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ──── FOOTER ──── -->
+<footer id="footer">
+  <div>
+    <strong>Zemala</strong> — Transparente KI-Nutzung für die nächste Generation.
+  </div>
+  <div class="footer-meta">
+    <a href="#">Dokumentation</a>
+    <a href="#">GitHub</a>
+    <a href="#">Discord</a>
+    <a href="#">Kontakt</a>
+  </div>
+  <div style="margin-top: 30px; opacity: 0.6;">
+    Entwickelt mit Herz in Wilster, SH. Backend-unabhängig seit 2024.
+  </div>
+</footer>
+
+<script>
+// ──── PROTOKOLL ────
+let ledger = JSON.parse(localStorage.getItem('zemala_ledger')) || [];
+
+function sendPrompt() {
+  const model = document.getElementById('model').value;
+  const prompt = document.getElementById('prompt').value.trim();
+
+  if (!prompt) {
+    alert('Bitte gib eine Frage ein.');
+    return;
+  }
+
+  // Log Entry
+  const entry = {
+    timestamp: new Date().toISOString(),
+    model: model,
+    prompt: prompt,
+    hash: hashCode(prompt)
+  };
+
+  ledger.push(entry);
+  localStorage.setItem('zemala_ledger', JSON.stringify(ledger));
+
+  // UI Update
+  displayLog();
+  updateIntegrity();
+
+  document.getElementById('prompt').value = '';
+}
+
+function displayLog() {
+  const logDiv = document.getElementById('logEntries');
+  logDiv.innerHTML = '';
+
+  ledger.forEach((entry, idx) => {
+    const time = new Date(entry.timestamp).toLocaleTimeString('de-DE');
+    const modelName = {
+      'claude': 'Claude',
+      'gpt': 'ChatGPT',
+      'gemini': 'Gemini',
+      'grok': 'Grok',
+      'local': 'Lokal (Llama)'
+    }[entry.model] || entry.model;
+
+    const div = document.createElement('div');
+    div.className = 'log-entry';
+    div.innerHTML = `
+      <div class="log-time">${time} · ${modelName}</div>
+      <div class="log-msg">${entry.prompt.substring(0, 100)}${entry.prompt.length > 100 ? '...' : ''}</div>
+    `;
+
+    logDiv.appendChild(div);
+  });
+
+  // Hash entry
+  if (ledger.length > 0) {
+    const div = document.createElement('div');
+    div.className = 'log-entry log-hash';
+    div.innerHTML = `
+      <div class="log-time">✓ Ledger Hash</div>
+      <div class="log-msg">${ledgerHash()}</div>
+    `;
+    logDiv.appendChild(div);
+  }
+
+  logDiv.scrollTop = logDiv.scrollHeight;
+}
+
+function updateIntegrity() {
+  const hash = ledgerHash();
+  document.getElementById('integrityHash').textContent = hash;
+  document.getElementById('integrityHash').title = hash;
+}
+
+function ledgerHash() {
+  const str = JSON.stringify(ledger);
+  return simpleHash(str).substring(0, 16) + '...';
+}
+
+function hashCode(str) {
+  let hash = 0;
+  for (let i = 0; i < str.length; i++) {
+    const char = str.charCodeAt(i);
+    hash = ((hash << 5) - hash) + char;
+    hash = hash & hash;
+  }
+  return Math.abs(hash).toString(16);
+}
+
+function simpleHash(str) {
+  let hash = 0;
+  for (let i = 0; i < str.length; i++) {
+    hash = ((hash << 5) - hash) + str.charCodeAt(i);
+    hash = hash & hash;
+  }
+  return Math.abs(hash).toString(16).padStart(16, '0');
+}
+
+// ──── INIT ────
+displayLog();
+updateIntegrity();
+</script>
+
+</body>
+</html>

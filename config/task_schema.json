@@ -1,0 +1,8 @@
+{
+  "task_id": "string",
+  "tasktype": "loganalysis | jsontransform | scriptgenerate",
+  "input": {},
+  "allowed_actions": [],
+  "outputformat": "json | shellscript | python_script",
+  "allow_escalation": true
+}

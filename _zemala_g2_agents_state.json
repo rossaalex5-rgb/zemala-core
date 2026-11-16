@@ -1,0 +1,13 @@
+{
+    "takt_nummer": 71,
+    "marie_signal": "Aktiv",
+    "resonanz_faktor": 0.975,
+    "agents": {
+        "A": "Scan OK (Takt 71)",
+        "B": "Struktur konvergent",
+        "C": "Integrit\u00e4t VALID",
+        "D": "Lokal gesichert"
+    },
+    "lichtimpuls_sha": "4a9c8badf496c4e4758960454c936d1f82aefd1b0088aae22c0a8cc19dfb66f3",
+    "timestamp": 1786256264.5965543
+}

@@ -1,0 +1,12 @@
+{
+    "impuls_takte": 110,
+    "takt_intervall": 3.47,
+    "resonanz_faktor": 0.9775,
+    "entropie": 2.25,
+    "akku_prozent": 30.0,
+    "temperatur": 30.5,
+    "lichtimpuls_sha": "6712759f3c722b6a10c275fc730f31c857a908621c6eb16d6700f2c7cd558e6f",
+    "timestamp": 1786255764.006118,
+    "system_status": "ZEMALA G2 BIOPHOTONIK FELD AKTIV [O-M-A]",
+    "dashboard_url": "http://127.0.0.1:3447/"
+}

@@ -1,0 +1,1521 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zemala · AI Act Compliance · Reallabor Allee 18</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Source+Sans+3:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* ── TOKENS ─────────────────────────────────────── */
+:root {
+  --navy:       #0C1B4D;
+  --navy-mid:   #1C3070;
+  --navy-soft:  rgba(12,27,77,0.07);
+  --gold:       #B8902C;
+  --gold-lt:    #D4AD52;
+  --gold-line:  rgba(184,144,44,0.25);
+  --gold-soft:  rgba(184,144,44,0.08);
+  --cream:      #F7F6F2;
+  --white:      #FFFFFF;
+  --ink:        #1A1826;
+  --muted:      #717182;
+  --border:     #E0DED6;
+  --green:      #2E7D5A;
+  --green-soft: rgba(46,125,90,0.09);
+  --red:        #B83232;
+  --red-soft:   rgba(184,50,50,0.09);
+  --amber:      #C07820;
+  --amber-soft: rgba(192,120,32,0.09);
+  --max:        1200px;
+  --pad:        clamp(1.5rem, 5vw, 4rem);
+}
+
+/* ── RESET ──────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--cream);
+  color: var(--ink);
+  font-family: 'Source Sans 3', system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+a { color: var(--navy); text-decoration: none; }
+img { display: block; max-width: 100%; }
+
+/* ── UTILITIES ──────────────────────────────────── */
+.mono { font-family: 'JetBrains Mono', monospace; }
+.serif { font-family: 'Playfair Display', Georgia, serif; }
+.wrap { max-width: var(--max); margin: 0 auto; padding: 0 var(--pad); }
+
+.label-tag {
+  display: inline-block;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gold);
+  border: 1px solid var(--gold-line);
+  background: var(--gold-soft);
+  padding: 3px 9px;
+  border-radius: 2px;
+}
+.label-tag.active::before {
+  content: "● ";
+  color: var(--green);
+  font-size: 0.6rem;
+}
+.art-pill {
+  display: inline-block;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  color: var(--navy);
+  border: 1.5px solid var(--navy);
+  padding: 3px 9px;
+  border-radius: 2px;
+  background: transparent;
+}
+.art-pill.ok { border-color: var(--navy-mid); background: var(--navy-soft); }
+
+.divider {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 0;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.55s ease, transform 0.55s ease;
+}
+.reveal.visible { opacity: 1; transform: none; }
+
+/* ── NAV ────────────────────────────────────────── */
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--white);
+  border-bottom: 2px solid var(--navy);
+}
+.nav-inner {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 0 var(--pad);
+  height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+}
+.nav-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.nav-mark {
+  width: 32px; height: 32px;
+  background: var(--navy);
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Playfair Display', serif;
+  font-size: 1.1rem;
+  font-weight: 900;
+  color: var(--gold);
+  flex-shrink: 0;
+}
+.nav-name {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--navy);
+  letter-spacing: 0.02em;
+}
+.nav-rule {
+  width: 1px; height: 18px;
+  background: var(--border);
+}
+.nav-sub {
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.nav-links {
+  display: flex;
+  gap: 0;
+  list-style: none;
+}
+.nav-links li a {
+  display: block;
+  padding: 0 1.1rem;
+  height: 58px;
+  line-height: 58px;
+  font-size: 0.82rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+  border-left: 1px solid var(--border);
+  transition: color 0.18s, background 0.18s;
+}
+.nav-links li:first-child a { border-left: none; }
+.nav-links li a:hover { color: var(--navy); background: var(--cream); }
+.nav-cta {
+  padding: 8px 20px;
+  background: var(--navy);
+  color: var(--white) !important;
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  transition: background 0.18s;
+}
+.nav-cta:hover { background: var(--navy-mid); }
+@media (max-width: 768px) {
+  .nav-links { display: none; }
+  .nav-sub { display: none; }
+  .nav-rule { display: none; }
+}
+
+/* ── HERO ───────────────────────────────────────── */
+#hero {
+  background: var(--white);
+  border-bottom: 1px solid var(--border);
+  padding: clamp(4rem, 8vw, 7rem) var(--pad) clamp(3rem, 6vw, 5rem);
+}
+.hero-inner {
+  max-width: var(--max);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 3rem;
+  align-items: end;
+}
+.hero-left {}
+.hero-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 1.8rem;
+}
+.hero-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2.8rem, 7vw, 6rem);
+  font-weight: 900;
+  line-height: 1.0;
+  letter-spacing: -0.025em;
+  color: var(--navy);
+  margin-bottom: 1.8rem;
+}
+.hero-title em {
+  font-style: italic;
+  color: var(--gold);
+  font-weight: 700;
+}
+.hero-lead {
+  font-size: clamp(1rem, 1.6vw, 1.15rem);
+  font-weight: 300;
+  color: var(--muted);
+  line-height: 1.65;
+  max-width: 540px;
+  margin-bottom: 2rem;
+}
+.hero-lead strong { color: var(--ink); font-weight: 600; }
+.hero-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.btn-primary {
+  padding: 12px 28px;
+  background: var(--navy);
+  color: var(--white);
+  border: none;
+  font-family: inherit;
+  font-size: 0.88rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  transition: background 0.18s;
+}
+.btn-primary:hover { background: var(--navy-mid); }
+.btn-outline {
+  padding: 12px 28px;
+  background: transparent;
+  color: var(--navy);
+  border: 1.5px solid var(--navy);
+  font-family: inherit;
+  font-size: 0.88rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  transition: background 0.18s, color 0.18s;
+}
+.btn-outline:hover { background: var(--navy-soft); }
+
+.hero-right {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: flex-end;
+}
+.hero-art-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  align-items: flex-end;
+}
+.hero-art-badge {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  color: var(--white);
+  background: var(--navy);
+  padding: 5px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  min-width: 200px;
+}
+.hero-art-badge .check {
+  color: var(--gold-lt);
+  font-weight: 700;
+}
+.hero-divline {
+  width: 100%;
+  height: 1px;
+  background: var(--gold);
+  margin: 4px 0;
+}
+@media (max-width: 900px) {
+  .hero-inner { grid-template-columns: 1fr; }
+  .hero-right { display: none; }
+}
+
+/* ── STATS STRIP ────────────────────────────────── */
+#stats {
+  background: var(--navy);
+}
+.stats-inner {
+  max-width: var(--max);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+.stat-item {
+  padding: 2.2rem var(--pad);
+  border-right: 1px solid rgba(255,255,255,0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.stat-item:last-child { border-right: none; }
+.stat-num {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.8rem, 3vw, 2.6rem);
+  font-weight: 900;
+  color: var(--gold-lt);
+  line-height: 1;
+}
+.stat-label {
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.5);
+  margin-top: 2px;
+}
+.stat-desc {
+  font-size: 0.82rem;
+  color: rgba(255,255,255,0.55);
+  line-height: 1.4;
+  margin-top: 4px;
+}
+@media (max-width: 700px) {
+  .stats-inner { grid-template-columns: repeat(2, 1fr); }
+  .stat-item { border-bottom: 1px solid rgba(255,255,255,0.1); }
+}
+
+/* ── SECTION CORE ───────────────────────────────── */
+.section {
+  padding: clamp(4rem, 7vw, 7rem) var(--pad);
+  background: var(--white);
+}
+.section.cream { background: var(--cream); }
+.section-inner { max-width: var(--max); margin: 0 auto; }
+
+.section-header {
+  display: grid;
+  grid-template-columns: 72px 1fr;
+  gap: 2rem;
+  align-items: start;
+  margin-bottom: clamp(2.5rem, 4vw, 4rem);
+  padding-bottom: clamp(2rem, 3vw, 3rem);
+  border-bottom: 1px solid var(--border);
+}
+.section-num {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--gold);
+  padding-top: 0.35rem;
+  letter-spacing: 0.02em;
+}
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.8rem, 3.5vw, 3rem);
+  font-weight: 900;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: var(--navy);
+  margin-bottom: 1rem;
+}
+.section-title em { font-style: italic; color: var(--gold); font-weight: 700; }
+.section-lead {
+  font-size: clamp(0.95rem, 1.3vw, 1.05rem);
+  font-weight: 300;
+  color: var(--muted);
+  line-height: 1.65;
+  max-width: 600px;
+}
+@media (max-width: 600px) {
+  .section-header { grid-template-columns: 1fr; gap: 0.5rem; }
+  .section-num { font-size: 0.85rem; padding-top: 0; }
+}
+
+/* ── §01 PROBLEM CARDS ──────────────────────────── */
+.problem-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+  gap: 0;
+  border: 1px solid var(--border);
+}
+.problem-card {
+  padding: 2rem 2rem 2rem 2rem;
+  border-right: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  position: relative;
+  background: var(--white);
+  transition: background 0.2s;
+}
+.problem-card:hover { background: var(--cream); }
+.problem-card::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 3px;
+  height: 100%;
+  background: var(--navy);
+}
+.prob-art {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  color: var(--gold);
+  text-transform: uppercase;
+  margin-bottom: 0.75rem;
+}
+.prob-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 0.8rem;
+  line-height: 1.2;
+}
+.prob-text {
+  font-size: 0.9rem;
+  color: var(--muted);
+  line-height: 1.6;
+  margin-bottom: 1.2rem;
+}
+.prob-risk {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.68rem;
+  letter-spacing: 0.06em;
+  color: var(--red);
+  background: var(--red-soft);
+  padding: 5px 10px;
+  border-left: 2px solid var(--red);
+}
+
+/* ── §02 COMPLIANCE TABLE ───────────────────────── */
+.map-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+}
+.map-table thead th {
+  text-align: left;
+  padding: 12px 16px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--white);
+  background: var(--navy);
+  border-right: 1px solid rgba(255,255,255,0.1);
+}
+.map-table thead th:last-child { border-right: none; }
+.map-table tbody tr {
+  border-bottom: 1px solid var(--border);
+  transition: background 0.15s;
+}
+.map-table tbody tr:hover { background: var(--cream); }
+.map-table tbody td {
+  padding: 16px 16px;
+  vertical-align: top;
+  border-right: 1px solid var(--border);
+}
+.map-table tbody td:last-child { border-right: none; }
+.art-cell {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.75rem;
+  color: var(--navy);
+  font-weight: 600;
+  width: 120px;
+  line-height: 1.4;
+}
+.req-cell { color: var(--muted); font-size: 0.85rem; }
+.sol-cell { color: var(--ink); font-size: 0.85rem; }
+.status-cell {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.status-ready { color: var(--green); }
+.status-active { color: var(--gold); }
+
+/* ── ARCHITECTURE FLOW ──────────────────────────── */
+.arch-wrap {
+  margin-top: 3rem;
+  border: 1px solid var(--border);
+  background: var(--navy);
+  overflow: hidden;
+}
+.arch-header {
+  padding: 10px 18px;
+  background: rgba(0,0,0,0.2);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+.arch-dot {
+  width: 10px; height: 10px;
+  border-radius: 50%;
+}
+.arch-label {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.4);
+  margin-left: 8px;
+}
+.arch-body {
+  display: flex;
+  align-items: center;
+  padding: 2rem;
+  gap: 0;
+  overflow-x: auto;
+  flex-wrap: nowrap;
+}
+.arch-node { text-align: center; flex-shrink: 0; }
+.arch-box {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--navy);
+  background: var(--gold-lt);
+  padding: 8px 12px;
+  min-width: 80px;
+  display: inline-block;
+}
+.arch-arrow {
+  color: rgba(255,255,255,0.3);
+  font-size: 1.2rem;
+  padding: 0 6px;
+  flex-shrink: 0;
+  align-self: center;
+}
+.arch-node-label {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.6rem;
+  color: rgba(255,255,255,0.4);
+  margin-top: 5px;
+  letter-spacing: 0.05em;
+}
+
+/* ── §03 REALLABOR ──────────────────────────────── */
+.lab-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 0;
+  border: 1px solid var(--border);
+}
+.lab-hero-card {
+  padding: 2.5rem;
+  background: var(--navy);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 2rem;
+}
+.lab-headline {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.4rem, 2.5vw, 1.9rem);
+  font-weight: 900;
+  color: var(--white);
+  line-height: 1.15;
+  margin-bottom: 1.2rem;
+}
+.lab-headline em { font-style: italic; color: var(--gold-lt); }
+.lab-body {
+  font-size: 0.9rem;
+  color: rgba(255,255,255,0.6);
+  line-height: 1.65;
+}
+.lab-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.lab-badge {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.65rem;
+  letter-spacing: 0.08em;
+  color: var(--gold-lt);
+  border: 1px solid rgba(184,144,44,0.35);
+  padding: 4px 9px;
+}
+.lab-badge.live::before {
+  content: "● ";
+  color: #4BB88A;
+  font-size: 0.6rem;
+}
+
+.lab-cards-col {
+  display: grid;
+  grid-template-rows: repeat(4, auto);
+}
+.lab-card {
+  padding: 1.6rem 2rem;
+  border-left: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  background: var(--white);
+  transition: background 0.18s;
+}
+.lab-card:last-child { border-bottom: none; }
+.lab-card:hover { background: var(--cream); }
+.lab-card-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 0.6rem;
+}
+.lab-card-icon {
+  font-size: 1rem;
+  width: 28px; height: 28px;
+  background: var(--navy-soft);
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.lab-card-title {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--navy);
+  line-height: 1.3;
+}
+.lab-card-text {
+  font-size: 0.83rem;
+  color: var(--muted);
+  line-height: 1.55;
+}
+@media (max-width: 800px) {
+  .lab-grid { grid-template-columns: 1fr; }
+  .lab-card { border-left: none; border-top: 1px solid var(--border); }
+}
+
+/* ── §04 SELF-CHECK ─────────────────────────────── */
+.check-container {
+  max-width: 720px;
+  border: 1px solid var(--border);
+  background: var(--white);
+  overflow: hidden;
+}
+.check-progress-outer {
+  height: 3px;
+  background: var(--border);
+}
+.check-progress-inner {
+  height: 100%;
+  background: var(--navy);
+  width: 0%;
+  transition: width 0.4s ease;
+}
+.check-body-wrap {
+  padding: 2.5rem;
+}
+.check-counter {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 0.5rem;
+}
+.check-meta {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.7rem;
+  color: var(--gold);
+  letter-spacing: 0.06em;
+  margin-bottom: 1.2rem;
+}
+.check-question {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.1rem, 2vw, 1.35rem);
+  font-weight: 700;
+  color: var(--navy);
+  line-height: 1.35;
+  margin-bottom: 2rem;
+}
+.check-btns {
+  display: flex;
+  gap: 12px;
+}
+.check-btn {
+  flex: 1;
+  padding: 14px;
+  font-family: inherit;
+  font-size: 0.88rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  border: 1.5px solid var(--border);
+  background: transparent;
+  color: var(--muted);
+  transition: all 0.15s;
+}
+.check-btn-yes:hover { background: var(--green-soft); border-color: var(--green); color: var(--green); }
+.check-btn-no:hover  { background: var(--red-soft);   border-color: var(--red);   color: var(--red);   }
+
+.check-result { display: none; padding: 2.5rem; }
+.check-result.visible { display: block; }
+
+.result-top {
+  display: flex;
+  align-items: center;
+  gap: 1.8rem;
+  margin-bottom: 2rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid var(--border);
+}
+.result-score {
+  font-family: 'Playfair Display', serif;
+  font-size: 3.5rem;
+  font-weight: 900;
+  line-height: 1;
+  color: var(--navy);
+}
+.result-verdict {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 0.3rem;
+}
+.result-detail {
+  font-size: 0.88rem;
+  color: var(--muted);
+  line-height: 1.55;
+}
+.result-articles-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 1.5rem 0;
+}
+.art-risk {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.7rem;
+  font-weight: 600;
+  padding: 5px 12px;
+  letter-spacing: 0.06em;
+}
+.art-risk.ok  { background: var(--green-soft); color: var(--green); border: 1px solid rgba(46,125,90,0.2); }
+.art-risk.gap { background: var(--red-soft);   color: var(--red);   border: 1px solid rgba(184,50,50,0.2); }
+.result-cta {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-top: 1.5rem;
+}
+.restart-link {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--muted);
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-decoration: underline;
+  font-family: inherit;
+}
+.restart-link:hover { color: var(--navy); }
+
+/* ── §05 CONTACT ────────────────────────────────── */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  gap: 4rem;
+}
+.contact-block { margin-bottom: 1.8rem; }
+.c-label {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 0.3rem;
+}
+.c-val {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--navy);
+  margin-bottom: 0.2rem;
+}
+.c-sub {
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+.qual-list {
+  list-style: none;
+  margin-top: 0.8rem;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.qual-list li {
+  font-size: 0.85rem;
+  color: var(--muted);
+  padding-left: 1.2rem;
+  position: relative;
+}
+.qual-list li::before {
+  content: "—";
+  position: absolute;
+  left: 0;
+  color: var(--gold);
+  font-size: 0.7rem;
+}
+
+.contact-form {}
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1rem; }
+.field-group { display: flex; flex-direction: column; gap: 5px; margin-bottom: 1rem; }
+.field-group label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.field-group input,
+.field-group select,
+.field-group textarea {
+  font-family: inherit;
+  font-size: 0.9rem;
+  color: var(--ink);
+  background: var(--white);
+  border: 1.5px solid var(--border);
+  padding: 10px 13px;
+  outline: none;
+  border-radius: 0;
+  appearance: none;
+  transition: border-color 0.15s;
+}
+.field-group input:focus,
+.field-group select:focus,
+.field-group textarea:focus {
+  border-color: var(--navy);
+}
+.field-group textarea { resize: vertical; min-height: 120px; line-height: 1.55; }
+.form-submit {
+  width: 100%;
+  padding: 14px;
+  background: var(--navy);
+  color: var(--white);
+  border: none;
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  cursor: pointer;
+  transition: background 0.18s;
+  margin-bottom: 0.8rem;
+}
+.form-submit:hover { background: var(--navy-mid); }
+.form-note {
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+@media (max-width: 700px) {
+  .contact-grid { grid-template-columns: 1fr; }
+  .form-row { grid-template-columns: 1fr; }
+}
+
+/* ── FOOTER ─────────────────────────────────────── */
+footer {
+  background: var(--navy);
+  padding: 2.5rem var(--pad);
+}
+.footer-inner {
+  max-width: var(--max);
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+.footer-brand {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: rgba(255,255,255,0.5);
+}
+.footer-brand strong { color: var(--gold-lt); font-family: 'Playfair Display', serif; }
+.footer-mono {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.62rem;
+  letter-spacing: 0.12em;
+  color: rgba(255,255,255,0.2);
+  text-transform: uppercase;
+}
+</style>
+</head>
+<body>
+
+<!-- ── NAV ──────────────────────────────────────── -->
+<nav>
+  <div class="nav-inner">
+    <div class="nav-brand">
+      <div class="nav-mark">Z</div>
+      <span class="nav-name">Zemala</span>
+      <div class="nav-rule"></div>
+      <span class="nav-sub">AI Act Compliance</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#problem">Das Problem</a></li>
+      <li><a href="#solution">Die Lösung</a></li>
+      <li><a href="#reallabor">Reallabor</a></li>
+      <li><a href="#check">Self-Check</a></li>
+      <li><a href="#contact" class="nav-cta">Kontakt</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ── HERO ─────────────────────────────────────── -->
+<section id="hero">
+  <div class="hero-inner">
+    <div class="hero-left">
+      <div class="hero-eyebrow">
+        <span class="label-tag active">Aktiv · Wilster, SH · Art. 62 EU AI Act</span>
+      </div>
+      <h1 class="hero-title">
+        Compliance entsteht als<br>
+        <em>Nebenprodukt</em><br>
+        der Architektur.
+      </h1>
+      <p class="hero-lead">
+        <strong>Zemala</strong> macht AI Act-Compliance für KMUs und Behörden greifbar:
+        nicht als Papierprojekt, sondern als lückenlose, technisch erzwungene Beweiskette —
+        lokal, auditierbar, rekonstruierbar.
+      </p>
+      <div class="hero-actions">
+        <button class="btn-primary" onclick="document.getElementById('check').scrollIntoView({behavior:'smooth'})">
+          Compliance-Check starten
+        </button>
+        <button class="btn-outline" onclick="document.getElementById('reallabor').scrollIntoView({behavior:'smooth'})">
+          Zum Reallabor →
+        </button>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="hero-art-group">
+        <div class="hero-art-badge">Art. 12 · Protokollierung <span class="check">✓</span></div>
+        <div class="hero-art-badge">Art. 13 · Transparenz <span class="check">✓</span></div>
+        <div class="hero-art-badge">Art. 14 · Human Oversight <span class="check">✓</span></div>
+        <div class="hero-art-badge">Art. 62 · Regulatory Sandbox <span class="check">✓</span></div>
+        <div class="hero-divline"></div>
+        <div class="hero-art-badge">§ 16 SGB VIII · Jugendhilfe <span class="check">✓</span></div>
+        <div class="hero-art-badge">DSGVO · Local-First <span class="check">✓</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── STATS STRIP ───────────────────────────────── -->
+<div id="stats">
+  <div class="stats-inner">
+    <div class="stat-item reveal">
+      <div class="stat-num">P = 0</div>
+      <div class="stat-label">Datenlecks</div>
+      <div class="stat-desc">Local-First Architektur.<br>Kein Cloud-Zwang.</div>
+    </div>
+    <div class="stat-item reveal">
+      <div class="stat-num mono">1.00</div>
+      <div class="stat-label">Human Oversight Index</div>
+      <div class="stat-desc">Menschliche Letztentscheidung<br>technisch verankert (Art. 14).</div>
+    </div>
+    <div class="stat-item reveal">
+      <div class="stat-num mono" style="font-size:clamp(1.1rem,2vw,1.5rem);padding-top:0.3rem;">SHA-256</div>
+      <div class="stat-label">Unveränderlichkeit</div>
+      <div class="stat-desc">Manipulationssichere<br>Prozess-Auditierung.</div>
+    </div>
+    <div class="stat-item reveal">
+      <div class="stat-num mono" style="font-size:clamp(1.2rem,2.5vw,1.8rem);padding-top:0.2rem;">Art. 62</div>
+      <div class="stat-label">Regulatory Sandbox</div>
+      <div class="stat-desc">Physisches Reallabor in<br>Wilster, Schleswig-Holstein.</div>
+    </div>
+  </div>
+</div>
+
+<!-- ── §01 PROBLEM ──────────────────────────────── -->
+<section id="problem" class="section">
+  <div class="section-inner">
+    <div class="section-header reveal">
+      <div class="section-num">§ 01</div>
+      <div>
+        <h2 class="section-title">Was der EU AI Act<br>von Ihnen <em>fordert</em></h2>
+        <p class="section-lead">
+          Seit August 2024 gilt der AI Act. Wer KI einsetzt, ist Betreiber — und trägt die Verantwortung.
+          Die Pflichten sind konkret, die Fristen laufen, die Bußgelder sind real.
+        </p>
+      </div>
+    </div>
+
+    <div class="problem-grid reveal">
+      <div class="problem-card">
+        <div class="prob-art">Art. 12 · Aufzeichnungspflicht</div>
+        <div class="prob-title">Automatische Protokollierung</div>
+        <div class="prob-text">
+          KI-Systeme müssen Ereignisse automatisch aufzeichnen — über die gesamte Betriebsdauer.
+          Logs müssen mindestens 6 Monate aufbewahrt werden. „Wir haben nichts dokumentiert" ist kein Argument.
+        </div>
+        <div class="prob-risk">Bis zu 15 Mio. € oder 3 % Jahresumsatz bei Verstoß</div>
+      </div>
+      <div class="problem-card">
+        <div class="prob-art">Art. 13 · Transparenz</div>
+        <div class="prob-title">Erklärbare Entscheidungen</div>
+        <div class="prob-text">
+          Betreiber müssen KI-Entscheidungen nachvollziehbar machen. Wer nicht erklären kann, wie ein
+          System zu einem Ergebnis kam, riskiert Haftung — gerade in sensiblen Bereichen wie Soziales oder Gesundheit.
+        </div>
+        <div class="prob-risk">Blackbox-KI erfüllt diese Anforderung nicht</div>
+      </div>
+      <div class="problem-card">
+        <div class="prob-art">Art. 14 · Menschliche Aufsicht</div>
+        <div class="prob-title">Human Oversight erzwingen</div>
+        <div class="prob-text">
+          Für Hochrisiko-KI muss die menschliche Letztentscheidung technisch sichergestellt sein.
+          Autonome Systeme, die unkontrolliert im Hintergrund agieren, sind nicht konform.
+        </div>
+        <div class="prob-risk">Gilt für KI im Bildungs-, Sozial- und Verwaltungsbereich</div>
+      </div>
+      <div class="problem-card">
+        <div class="prob-art">Art. 4 · KI-Kompetenz (seit Feb. 2025)</div>
+        <div class="prob-title">Arbeitgeberpflicht Schulung</div>
+        <div class="prob-text">
+          Arbeitgeber müssen sicherstellen, dass Mitarbeitende über ausreichende KI-Kompetenz verfügen —
+          von der Chatbot-Nutzung bis zur KI-Entwicklung. Dokumentation ist Pflicht.
+        </div>
+        <div class="prob-risk">Bereits in Kraft. Keine Übergangsfrist mehr.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- ── §02 LÖSUNG ───────────────────────────────── -->
+<section id="solution" class="section cream">
+  <div class="section-inner">
+    <div class="section-header reveal">
+      <div class="section-num">§ 02</div>
+      <div>
+        <h2 class="section-title">Die Zemala-Antwort:<br>Compliance als <em>Architektur</em></h2>
+        <p class="section-lead">
+          Während andere über Compliance reden, erzwingt Zemala sie technisch.
+          Jede Anforderung des AI Acts wird nicht dokumentiert — sie wird gebaut.
+        </p>
+      </div>
+    </div>
+
+    <div class="reveal" style="overflow-x:auto;">
+      <table class="map-table">
+        <thead>
+          <tr>
+            <th>Artikel</th>
+            <th>Anforderung</th>
+            <th>Zemala-Lösung</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="art-cell">Art. 12<br>Protokollierung</td>
+            <td class="req-cell">Automatische Aufzeichnung aller KI-Ereignisse, manipulationssicher, 6 Monate Retention.</td>
+            <td class="sol-cell">Append-Only JSONL-Ledger mit SHA-256-Versiegelung. Jedes Ereignis erhält einen kryptografischen Zeitstempel, bevor es die lokale Hardware verlässt.</td>
+            <td class="status-cell status-ready">● Bereit</td>
+          </tr>
+          <tr>
+            <td class="art-cell">Art. 13<br>Transparenz</td>
+            <td class="req-cell">Entscheidungen müssen für Betreiber nachvollziehbar und erklärbar sein.</td>
+            <td class="sol-cell">IFR-Pipeline: Strikte Trennung von Event, Zustand und Interpretation. Jede Entscheidung ist deterministisch rekonstruierbar.</td>
+            <td class="status-cell status-ready">● Bereit</td>
+          </tr>
+          <tr>
+            <td class="art-cell">Art. 14<br>Aufsicht</td>
+            <td class="req-cell">Technische Sicherstellung menschlicher Letztentscheidung bei Hochrisiko-KI.</td>
+            <td class="sol-cell">HMI-Vollzug mit Human Oversight Index 1.00: Das System erzwingt manuelle Freigaben durch den Dirigenten. Kein autonomer Prozess ohne explizite Genehmigung.</td>
+            <td class="status-cell status-ready">● Bereit</td>
+          </tr>
+          <tr>
+            <td class="art-cell">Art. 4<br>Kompetenz</td>
+            <td class="req-cell">Schulung und dokumentierte KI-Kompetenz aller beteiligten Mitarbeitenden.</td>
+            <td class="sol-cell">AEVO-Logik: Projektleitung ist zertifizierter Ausbilder (AdA/IHK). Strukturierte KI-Kompetenz-Workshops mit Dokumentationslogik nach Art. 4.</td>
+            <td class="status-cell status-ready">● Bereit</td>
+          </tr>
+          <tr>
+            <td class="art-cell">Art. 62<br>Sandbox</td>
+            <td class="req-cell">Regulatorische Testumgebungen für die Erprobung innovativer KI-Systeme unter behördlicher Begleitung.</td>
+            <td class="sol-cell">Reallabor Allee 18 in Wilster: Physische Regulatory Sandbox nach Art. 62. Behördlich geprüft, kommunal verankert.</td>
+            <td class="status-cell status-active">● Aktiv</td>
+          </tr>
+          <tr>
+            <td class="art-cell">DSGVO<br>Local-First</td>
+            <td class="req-cell">Datenminimierung, Privacy by Design, Zweckbindung — besonders bei sensiblen Sozialdaten.</td>
+            <td class="sol-cell">Ausschließlich lokale Datenverarbeitung auf eigenen Endgeräten. Kein Cloud-Zwang. Sensible Daten verlassen den geschützten Standort nicht (§ 65 SGB VIII konform).</td>
+            <td class="status-cell status-ready">● Bereit</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Architecture Flow -->
+    <div class="arch-wrap reveal">
+      <div class="arch-header">
+        <div class="arch-dot" style="background:#E05858"></div>
+        <div class="arch-dot" style="background:#E0992A"></div>
+        <div class="arch-dot" style="background:#4BB88A"></div>
+        <span class="arch-label">Systemarchitektur · Zemala Ledger Flow</span>
+      </div>
+      <div class="arch-body">
+        <div class="arch-node">
+          <div class="arch-box">INPUT</div>
+          <div class="arch-node-label">Nutzer / System</div>
+        </div>
+        <div class="arch-arrow">→</div>
+        <div class="arch-node">
+          <div class="arch-box">CONNECTOR</div>
+          <div class="arch-node-label">HTTP / File / CB</div>
+        </div>
+        <div class="arch-arrow">→</div>
+        <div class="arch-node">
+          <div class="arch-box">EXECUTOR</div>
+          <div class="arch-node-label">Local Runtime</div>
+        </div>
+        <div class="arch-arrow">→</div>
+        <div class="arch-node">
+          <div class="arch-box">EVENT EMIT</div>
+          <div class="arch-node-label">Structured JSON</div>
+        </div>
+        <div class="arch-arrow">→</div>
+        <div class="arch-node">
+          <div class="arch-box">LEDGER</div>
+          <div class="arch-node-label">Append-Only JSONL</div>
+        </div>
+        <div class="arch-arrow">→</div>
+        <div class="arch-node">
+          <div class="arch-box">SHA-256</div>
+          <div class="arch-node-label">Hash / Timestamp</div>
+        </div>
+        <div class="arch-arrow">→</div>
+        <div class="arch-node">
+          <div class="arch-box">REPLAY</div>
+          <div class="arch-node-label">Rekonstruktion</div>
+        </div>
+        <div class="arch-arrow">→</div>
+        <div class="arch-node">
+          <div class="arch-box">AUDIT REPORT</div>
+          <div class="arch-node-label">Art. 12/13/14 ✓</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- ── §03 REALLABOR ────────────────────────────── -->
+<section id="reallabor" class="section">
+  <div class="section-inner">
+    <div class="section-header reveal">
+      <div class="section-num">§ 03</div>
+      <div>
+        <h2 class="section-title">Reallabor Allee 18<br><em>Wilster</em>, Schleswig-Holstein</h2>
+        <p class="section-lead">
+          Eine physische Regulatory Sandbox nach Art. 62 EU AI Act — im ländlichen Raum,
+          mit kommunaler Einbindung, für reale Bedingungen.
+        </p>
+      </div>
+    </div>
+
+    <div class="lab-grid reveal">
+      <div class="lab-hero-card">
+        <div>
+          <h3 class="lab-headline">Digitale Souveränität,<br>geboren <em>vor Ort</em> —<br>nicht in der Cloud.</h3>
+          <p class="lab-body">
+            Das Reallabor in der Allee 18, Wilster, ist kein Konzept. Es ist eine erschlossene
+            Gewerbeimmobilie, aktiv im Betrieb, behördlich geprüft. Hier entstehen auditierbare
+            KI-Prozesse unter Realbedingungen — haushaltsneutral für die Kommune, datenschutzkonform
+            für alle Beteiligten.
+          </p>
+          <p class="lab-body" style="margin-top:1rem;">
+            Am 01.06.2026 wurde das Prüfbegehren durch das Ordnungsamt der Stadt Wilster an das
+            Landesjugendamt Schleswig-Holstein weitergeleitet. Der administrative Weg ist frei.
+          </p>
+        </div>
+        <div class="lab-badges">
+          <span class="lab-badge live">Aktiv seit 2025</span>
+          <span class="lab-badge">Art. 62 EU AI Act</span>
+          <span class="lab-badge">§ 16 SGB VIII</span>
+          <span class="lab-badge">Local-First</span>
+          <span class="lab-badge">SHA-256 Ledger</span>
+        </div>
+      </div>
+      <div class="lab-cards-col">
+        <div class="lab-card">
+          <div class="lab-card-head">
+            <div class="lab-card-icon">⚡</div>
+            <div class="lab-card-title">Segment Alpha — Digitale Testumgebung</div>
+          </div>
+          <div class="lab-card-text">
+            Lokale LLM-Systeme auf ARM-Plattformen (Termux/llama.cpp). KI läuft auf dem Gerät —
+            nicht auf fremden Servern. Vollständig cloudunabhängig.
+          </div>
+        </div>
+        <div class="lab-card">
+          <div class="lab-card-head">
+            <div class="lab-card-icon">🛡</div>
+            <div class="lab-card-title">Segment Beta — Sozialpädagogischer Schutzraum</div>
+          </div>
+          <div class="lab-card-text">
+            E-Sports-Pädagogik und Medienkompetenz-Workshops für Jugendliche im ländlichen Raum.
+            Prävention nach § 16 SGB VIII, koordiniert mit PHK Meyhoff.
+          </div>
+        </div>
+        <div class="lab-card">
+          <div class="lab-card-head">
+            <div class="lab-card-icon">📋</div>
+            <div class="lab-card-title">Segment Gamma — Administration & Auditierung</div>
+          </div>
+          <div class="lab-card-text">
+            Physisches Kontrollzentrum: dynamischer Gemini-Loop (Echtzeit) + statisches
+            GitHub-Repository (kryptografisch versiegelt, SHA-256).
+          </div>
+        </div>
+        <div class="lab-card">
+          <div class="lab-card-head">
+            <div class="lab-card-icon">💰</div>
+            <div class="lab-card-title">Finanzierung &amp; Haushaltsneutralität</div>
+          </div>
+          <div class="lab-card-text">
+            Betriebskosten ca. 3.950 – 7.750 €. EU-Förderprogramme, Bundesmittel Prävention,
+            Digitalisierungszuschüsse SH. Keine Belastung des Kommunalhaushalts.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- ── §04 SELF-CHECK ────────────────────────────── -->
+<section id="check" class="section cream">
+  <div class="section-inner">
+    <div class="section-header reveal">
+      <div class="section-num">§ 04</div>
+      <div>
+        <h2 class="section-title">Ihr Compliance-<em>Check</em></h2>
+        <p class="section-lead">
+          8 Fragen. 3 Minuten. Sie sehen sofort, wo Handlungsbedarf besteht
+          und welche AI Act-Artikel für Ihr Unternehmen relevant sind.
+        </p>
+      </div>
+    </div>
+
+    <div class="check-container reveal">
+      <div class="check-progress-outer">
+        <div class="check-progress-inner" id="progressFill"></div>
+      </div>
+
+      <div id="checkBody" class="check-body-wrap">
+        <div class="check-counter" id="checkCounter">Frage 1 von 8</div>
+        <div class="check-meta" id="checkMeta"></div>
+        <div class="check-question" id="checkQuestion">
+          Setzt Ihr Unternehmen oder Ihre Organisation KI-Systeme ein?
+        </div>
+        <div class="check-btns">
+          <button class="check-btn check-btn-yes" onclick="answer(true)">✓ Ja</button>
+          <button class="check-btn check-btn-no"  onclick="answer(false)">✗ Nein / Noch nicht</button>
+        </div>
+      </div>
+
+      <div class="check-result" id="checkResult">
+        <div class="result-top">
+          <div class="result-score" id="resultScore">0%</div>
+          <div>
+            <div class="result-verdict" id="resultVerdict"></div>
+            <div class="result-detail" id="resultDetail"></div>
+          </div>
+        </div>
+        <div style="margin-bottom:0.5rem;">
+          <div class="c-label">Betroffene Artikel</div>
+        </div>
+        <div class="result-articles-row" id="resultArticles"></div>
+        <div class="result-cta">
+          <button class="btn-primary" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">
+            Kontakt aufnehmen →
+          </button>
+          <button class="restart-link" onclick="resetCheck()">Check neu starten</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- ── §05 KONTAKT ───────────────────────────────── -->
+<section id="contact" class="section">
+  <div class="section-inner">
+    <div class="section-header reveal">
+      <div class="section-num">§ 05</div>
+      <div>
+        <h2 class="section-title">Gespräch<br><em>aufnehmen</em></h2>
+        <p class="section-lead">
+          Ob Behörde, KMU oder technischer Partner — sprechen Sie uns direkt an.
+          Wir antworten innerhalb von 48 Stunden.
+        </p>
+      </div>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <div class="contact-block">
+          <div class="c-label">Projektleitung</div>
+          <div class="c-val">Alexander Georg Rossa</div>
+          <div class="c-sub">Kaufmann im Gesundheitswesen (IHK) · Ausbilder AdA (AEVO)</div>
+        </div>
+        <div class="contact-block">
+          <div class="c-label">E-Mail</div>
+          <div class="c-val">hello@zemala.com</div>
+        </div>
+        <div class="contact-block">
+          <div class="c-label">Standort</div>
+          <div class="c-val">Allee 18, 25554 Wilster</div>
+          <div class="c-sub">Schleswig-Holstein, Deutschland</div>
+        </div>
+        <div class="contact-block">
+          <div class="c-label">Rechtlicher Rahmen</div>
+          <div class="c-val">Regulatory Sandbox · Art. 62 EU AI Act</div>
+          <div class="c-sub">Geprüft durch Ordnungsamt Wilster · Weiterleitung an Landesjugendamt SH</div>
+        </div>
+        <div class="contact-block">
+          <div class="c-label">Nachgewiesene Qualifikationen</div>
+          <ul class="qual-list">
+            <li>Kaufmann im Gesundheitswesen IHK (03.01.2019)</li>
+            <li>Ausbilder-Eignungsverordnung AdA / IHK (08.06.2017)</li>
+            <li>Zertifizierte Tragfähigkeitsprüfung (x-group, Berlin)</li>
+            <li>100h Gründungsberatung (Agentur für Arbeit)</li>
+            <li>Zertifizierte Pflegeassistenz (AGS, 260h)</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="contact-form reveal">
+        <div class="form-row">
+          <div class="field-group">
+            <label>Name *</label>
+            <input type="text" placeholder="Max Mustermann" id="fname">
+          </div>
+          <div class="field-group">
+            <label>Organisation</label>
+            <input type="text" placeholder="Unternehmen / Behörde">
+          </div>
+        </div>
+        <div class="field-group">
+          <label>E-Mail *</label>
+          <input type="email" placeholder="kontakt@organisation.de" id="femail">
+        </div>
+        <div class="field-group">
+          <label>Anliegen</label>
+          <select>
+            <option value="">Bitte wählen …</option>
+            <option>KMU · AI Act Compliance Beratung</option>
+            <option>Behörde · Kooperationsanfrage</option>
+            <option>Technischer Partner · Integration</option>
+            <option>Förderung · Finanzierung</option>
+            <option>Presse / Forschung</option>
+            <option>Sonstiges</option>
+          </select>
+        </div>
+        <div class="field-group">
+          <label>Nachricht</label>
+          <textarea placeholder="Beschreiben Sie kurz Ihr Anliegen oder Ihre aktuelle Situation …"></textarea>
+        </div>
+        <button class="form-submit" id="submitBtn" onclick="handleSubmit(event)">
+          Nachricht senden
+        </button>
+        <p class="form-note">
+          Ihre Daten werden lokal verarbeitet und nicht an Dritte weitergegeben.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ────────────────────────────────────── -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <strong>Zemala</strong> · Mit Sorgfalt und Liebe e.K. · Allee 18 · 25554 Wilster
+    </div>
+    <div class="footer-mono">
+      ZEMALA SYSTEM INTEGRITY // HYGIENESTUFE 100 // O-M-A.
+    </div>
+  </div>
+</footer>
+
+<script>
+/* ── SCROLL REVEAL ────────────────────────────────── */
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.classList.add('visible');
+      const kids = e.target.querySelectorAll('.reveal');
+      kids.forEach((k, i) => {
+        setTimeout(() => k.classList.add('visible'), i * 80);
+      });
+    }
+  });
+}, { threshold: 0.08 });
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+/* ── COMPLIANCE CHECK ─────────────────────────────── */
+const questions = [
+  { q: "Setzt Ihr Unternehmen oder Ihre Organisation KI-Systeme ein (auch Chatbots, Empfehlungssysteme, automatisierte Entscheidungen)?", art: "Art. 3 · Definition KI-System", articles: [] },
+  { q: "Werden durch Ihre KI automatisierte Entscheidungen getroffen, die Personen betreffen (z.B. Kundenbewertungen, Personalauswahl, Kreditvergabe)?", art: "Art. 6 · Hochrisiko-KI Klassifizierung", articles: ["Art. 6"] },
+  { q: "Haben Sie eine lückenlose, automatische Protokollierung aller KI-gestützten Vorgänge und Entscheidungen eingerichtet?", art: "Art. 12 · Aufzeichnungspflichten", articles: ["Art. 12"] },
+  { q: "Können Entscheidungen Ihres KI-Systems jederzeit nachvollzogen und erklärt werden (z.B. durch Entscheidungsverläufe oder Audit-Logs)?", art: "Art. 13 · Transparenz & Erklärbarkeit", articles: ["Art. 13"] },
+  { q: "Ist eine wirksame menschliche Aufsicht über alle KI-Prozesse technisch sichergestellt — mit Möglichkeit zum manuellen Eingriff?", art: "Art. 14 · Menschliche Aufsicht", articles: ["Art. 14"] },
+  { q: "Haben alle Mitarbeitenden, die mit KI-Systemen arbeiten, eine dokumentierte Schulung zur KI-Kompetenz erhalten?", art: "Art. 4 · KI-Kompetenzvermittlung (seit Feb. 2025)", articles: ["Art. 4"] },
+  { q: "Ist Ihre KI-Infrastruktur datenschutzkonform gestaltet — insbesondere hinsichtlich Datenminimierung und Zweckbindung nach DSGVO?", art: "DSGVO Art. 5 · Datenminimierung", articles: ["DSGVO"] },
+  { q: "Verfügen Sie über ein vollständiges KI-Inventar, das alle eingesetzten Systeme, deren Zweck und Risikokategorie dokumentiert?", art: "Art. 11 · Technische Dokumentation", articles: ["Art. 11"] }
+];
+
+let current = 0, yesCount = 0, missingArticles = [];
+
+function answer(isYes) {
+  if (isYes) {
+    yesCount++;
+  } else {
+    questions[current].articles.forEach(a => { if (!missingArticles.includes(a)) missingArticles.push(a); });
+  }
+  current++;
+  if (current < questions.length) {
+    showQuestion(current);
+  } else {
+    showResult();
+  }
+}
+
+function showQuestion(idx) {
+  const q = questions[idx];
+  const pct = ((idx / questions.length) * 100).toFixed(0);
+  document.getElementById('progressFill').style.width = pct + '%';
+  document.getElementById('checkCounter').textContent = `Frage ${idx + 1} von ${questions.length}`;
+  document.getElementById('checkMeta').textContent = q.art;
+  document.getElementById('checkQuestion').textContent = q.q;
+}
+
+function showResult() {
+  document.getElementById('progressFill').style.width = '100%';
+  document.getElementById('checkBody').style.display = 'none';
+  const res = document.getElementById('checkResult');
+  res.classList.add('visible');
+
+  const score = Math.round((yesCount / questions.length) * 100);
+  const scoreEl = document.getElementById('resultScore');
+  scoreEl.textContent = score + '%';
+
+  let verdict, detail;
+  if (score >= 75) {
+    verdict = "Gute Ausgangslage";
+    detail = "Ihre Organisation hat bereits wesentliche Grundlagen gelegt. Eine strukturierte Überprüfung der verbleibenden Lücken und die Formalisierung Ihrer Dokumentation sind der nächste Schritt.";
+    scoreEl.style.color = 'var(--green)';
+  } else if (score >= 40) {
+    verdict = "Handlungsbedarf erkennbar";
+    detail = "In mehreren Bereichen bestehen Lücken, die zu regulatorischen Risiken führen können. Die in rot markierten Artikel sollten zeitnah adressiert werden.";
+    scoreEl.style.color = 'var(--amber)';
+  } else {
+    verdict = "Hohes Compliance-Risiko";
+    detail = "Ihr System erfüllt derzeit wesentliche Anforderungen des EU AI Acts nicht. Bei einer Prüfung durch die Bundesnetzagentur drohen Sanktionen. Wir empfehlen ein strukturiertes Erstgespräch.";
+    scoreEl.style.color = 'var(--red)';
+  }
+
+  document.getElementById('resultVerdict').textContent = verdict;
+  document.getElementById('resultDetail').textContent = detail;
+
+  const allArts = ["Art. 4", "Art. 11", "Art. 12", "Art. 13", "Art. 14", "DSGVO"];
+  const cont = document.getElementById('resultArticles');
+  cont.innerHTML = '';
+  allArts.forEach(a => {
+    const s = document.createElement('span');
+    s.className = 'art-risk ' + (missingArticles.includes(a) ? 'gap' : 'ok');
+    s.textContent = missingArticles.includes(a) ? a + ' ✗' : a + ' ✓';
+    cont.appendChild(s);
+  });
+}
+
+function resetCheck() {
+  current = 0; yesCount = 0; missingArticles = [];
+  document.getElementById('progressFill').style.width = '0%';
+  document.getElementById('checkResult').classList.remove('visible');
+  document.getElementById('checkBody').style.display = 'block';
+  showQuestion(0);
+}
+
+/* ── FORM ─────────────────────────────────────────── */
+function handleSubmit(e) {
+  e.preventDefault();
+  const btn = document.getElementById('submitBtn');
+  btn.textContent = "✓ Nachricht empfangen — wir melden uns!";
+  btn.style.background = "var(--green)";
+  btn.disabled = true;
+}
+
+/* Init */
+showQuestion(0);
+</script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+presence_local=active
+kernel_status=linked_to_presence
+ifr_cell=active
+startpoint=initialized
+state_machine=enabled

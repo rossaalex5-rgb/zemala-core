@@ -1,0 +1,16 @@
+[
+  {
+    "sessionId": "70d0b14e-9598-4034-86a6-2967512d411c",
+    "messageId": 0,
+    "type": "user",
+    "message": "/model",
+    "timestamp": "2026-09-20T16:19:00.455Z"
+  },
+  {
+    "sessionId": "70d0b14e-9598-4034-86a6-2967512d411c",
+    "messageId": 1,
+    "type": "user",
+    "message": "Das UI läuft optisch bereits perfekt im Browser auf Port 5000 – ein starker Zwischenstand. Der Fehler auf dem Screenshot zeigt jedoch, dass das Python-Paket vosk für die lokale Spracherkennung im Termux-Environment noch nicht lauffähig installiert ist.\nBehebe dieses Problem mit den folgenden Schritten direkt in Termux:\n 1. Server stoppen\n   Termux\n   Drücke in Termux Ctrl + C, um den aktuell laufenden Flask-Server zu stoppen.\n 2. Build-Tools installieren\n   Termux\n   Installiere die notwendigen System-Pakete, damit Termux das Python-Modul kompilieren kann:\n   pkg update && pkg install -y clang make cmake python-pip\n 3. Vosk installieren\n   Pip\n   Installiere das Vosk-Paket ohne Cache direkt nach:\n   pip install --no-cache-dir vosk\n 4. Server neu starten\n   App-Start\n   Starte den Flask-Server erneut:\n   python app.py\nVerifizierung: Aktualisiere die Seite im Browser ([http://127.0.0.1:5000](http://127.0.0.1:5000)). Der rote Fehlerhinweis unter dem Mikrofon-Button muss verschwunden sein, und die lokale Sprachaufnahme ist einsatzbereit.",
+    "timestamp": "2026-09-20T16:19:35.164Z"
+  }
+]

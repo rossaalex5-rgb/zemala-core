@@ -1,0 +1,17 @@
+{
+  "zemala_unified_state_reference": {
+    "system_stage": 100,
+    "canonical_anchor": "ZEMALA_STATE.md (v1.0.1400)",
+    "dynamic_master_state": "_zemala_g2_master_state.json",
+    "live_metrics": {
+      "takt_nummer": 10,
+      "resonanz_faktor": 1.0,
+      "aktive_skripte": 114,
+      "lichtimpuls_sha": "62176119979b2479606aee12a7598e18aeadcf47e96c49ebf545651b04658beb"
+    },
+    "active_interfaces": {
+      "mcp_gateway": "http://127.0.0.1:8085 (/mcp/status, /mcp/ledger)",
+      "master_dashboard": "http://127.0.0.1:3447"
+    }
+  }
+}
