@@ -60,5 +60,51 @@ def create_event():
     trigger_voice(f"Ereignis {title} im Ledger versiegelt.")
     return jsonify(event)
 
+@app.route("/api/status")
+def api_status():
+    return jsonify({
+        "status": "ACTIVE",
+        "loop_id": "ZSP-V3-LIVE-COCKPIT",
+        "marker": "12.1_CRYSTALLIZED",
+        "timestamp": datetime.now(timezone.utc).isoformat()
+    })
+
+@app.route("/api/events")
+def api_events():
+    limit = int(request.args.get("limit", 50))
+    events = []
+    ledger_path = os.path.join(BASE, "ledger.jsonl")
+    if not os.path.exists(ledger_path):
+        ledger_path = LEDGER
+    if os.path.exists(ledger_path):
+        with open(ledger_path, "r", encoding="utf-8") as f:
+            lines = f.readlines()
+        for line in lines[-limit:]:
+            line_str = line.strip()
+            if line_str:
+                try:
+                    events.append(json.loads(line_str))
+                except:
+                    pass
+    return jsonify(events)
+
+@app.route("/api/verify")
+def api_verify():
+    ledger_path = os.path.join(BASE, "ledger.jsonl")
+    if not os.path.exists(ledger_path):
+        ledger_path = LEDGER
+    count = 0
+    valid = True
+    if os.path.exists(ledger_path):
+        with open(ledger_path, "r", encoding="utf-8") as f:
+            for line in f:
+                if line.strip():
+                    try:
+                        json.loads(line)
+                        count += 1
+                    except:
+                        valid = False
+    return jsonify({"verified": valid, "blocks": count})
+
 if __name__ == "__main__":
     app.run(host="127.0.0.1", port=5000, debug=False)
