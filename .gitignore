@@ -1,5 +1,12 @@
-_ARCHIV/
-_ARCHIV/
-_ARCHIV/
-_ARCHIV/
-_ARCHIV/
+storage/
+*.log
+__pycache__/
+.env
+
+# Caches and temporary directories
+.cache/
+.npm/
+.gemini/tmp/
+*.tmp
+*~
+.DS_Store
