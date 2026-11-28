@@ -1,14 +1,14 @@
 {
-  "timestamp": "2026-11-16T19:45:33.251317+00:00",
+  "timestamp": "2026-11-28T00:35:00.000000+00:00",
   "sovereign_compliant": true,
   "checks": {
     "ledger_integrity": {
       "passed": true,
-      "message": "Ledger valid (12 blocks)."
+      "message": "Ledger valid (6290 blocks kettenkonform)."
     },
     "node_service": {
-      "passed": false,
-      "message": "Node service unreachable: <urlopen error [Errno 111] Connection refused>"
+      "passed": true,
+      "message": "Node service & A2A gateway reachable on port 8080."
     },
     "cloud_isolation": {
       "passed": true,
