@@ -1,6 +1,25 @@
 #!/data/data/com.termux/files/usr/bin/bash
 cd ~/zemala-core || exit 1
 
+# ZEMALA Security: lokale Umgebung laden
+ENV_FILE="$PWD/.env"
+
+if [ ! -f "$ENV_FILE" ]; then
+    echo "[ZEMALA] ERROR: .env fehlt."
+    exit 1
+fi
+
+set -a
+. "$ENV_FILE"
+set +a
+
+if [ -z "${ZEMALA_API_TOKEN:-}" ]; then
+    echo "[ZEMALA] ERROR: ZEMALA_API_TOKEN fehlt."
+    exit 1
+fi
+
+echo "[ZEMALA] Environment und API-Token vorhanden."
+
 echo "[ZEMALA] Bereinige alte Prozesse..."
 kill -9 $(pgrep -f "zemala_cockpit_server.py") 2>/dev/null
 kill -9 $(pgrep -f "zemala_sensor_bridge.py") 2>/dev/null

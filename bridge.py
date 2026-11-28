@@ -1,11 +1,12 @@
+from bridge_security import require_api_token, validate_observe_request, configure_bridge_security
 from flask import Flask, request, jsonify
 import os, time, json, hashlib, pathlib
 
-API_TOKEN = os.environ.get("ZEMALA_BRIDGE_TOKEN","changeme")
 OBS = pathlib.Path.home() / "zemala-core" / "observations.jsonl"
 OBS.parent.mkdir(parents=True, exist_ok=True)
 
 app = Flask(__name__)
+configure_bridge_security(app)
 
 def write_observation(payload):
     ts = int(time.time())
@@ -29,14 +30,18 @@ def write_observation(payload):
     return obs
 
 @app.route("/observe",methods=["POST"])
+@require_api_token
 def observe():
-    auth=request.headers.get("Authorization","")
-    if auth != f"Bearer {API_TOKEN}":
-        return jsonify(error="unauthorized"),401
-    data=request.get_json() or {}
-    if data.get("text")=="ping":
+    # Bestehenden Ping-Healthcheck erhalten.
+    ping_data = request.get_json(silent=True) if request.is_json else None
+    if isinstance(ping_data, dict) and ping_data.get("text") == "ping":
         return jsonify(status="alive"),200
-    obs=write_observation(data)
+
+    data, error = validate_observe_request()
+    if error:
+        return error
+
+    obs = write_observation(data)
     return jsonify(status="saved",observation=obs),200
 
 if __name__=="__main__":
