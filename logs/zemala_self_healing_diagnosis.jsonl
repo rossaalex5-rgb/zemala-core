@@ -1,0 +1,1 @@
+{"timestamp": "2026-11-29T15:53:31.138863Z", "action": "ENDPOINT_DOWN", "root_cause": "Process crash or port binding failure on target service.", "prescription": "Restart the corresponding background daemon via start_zemala.sh."}
