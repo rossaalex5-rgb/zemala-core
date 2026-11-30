@@ -27,7 +27,7 @@ def sign(timestamp, nonce):
         secret, message, hashlib.sha256
     ).hexdigest()
 
-def test(name, timestamp, nonce=None, signature=None):
+def run_negative_test(name, timestamp, nonce=None, signature=None):
     headers = {
         "Content-Type": "application/json",
         "X-ZEMALA-Timestamp": timestamp,
@@ -52,29 +52,30 @@ def test(name, timestamp, nonce=None, signature=None):
     result = "PASS" if status == 401 else "FAIL"
     print(f"{name}: HTTP {status} – {result}")
 
-old_time = str(int(time.time()) - 600)
-nonce1 = secrets.token_hex(16)
+if __name__ == "__main__":
+    old_time = str(int(time.time()) - 600)
+    nonce1 = secrets.token_hex(16)
 
-test(
-    "Abgelaufener Zeitstempel",
-    old_time,
-    nonce1,
-    sign(old_time, nonce1)
-)
+    run_negative_test(
+        "Abgelaufener Zeitstempel",
+        old_time,
+        nonce1,
+        sign(old_time, nonce1)
+    )
 
-now = str(int(time.time()))
-nonce2 = secrets.token_hex(16)
+    now = str(int(time.time()))
+    nonce2 = secrets.token_hex(16)
 
-test(
-    "Ungültige HMAC-Signatur",
-    now,
-    nonce2,
-    "0" * 64
-)
+    run_negative_test(
+        "Ungültige HMAC-Signatur",
+        now,
+        nonce2,
+        "0" * 64
+    )
 
-test(
-    "Fehlende Nonce",
-    now,
-    None,
-    sign(now, secrets.token_hex(16))
-)
+    run_negative_test(
+        "Fehlende Nonce",
+        now,
+        None,
+        sign(now, secrets.token_hex(16))
+    )
