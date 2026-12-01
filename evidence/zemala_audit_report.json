@@ -1,0 +1,28 @@
+{
+  "timestamp": "2026-12-01T03:00:09.870468Z",
+  "command": "/data/data/com.termux/files/usr/bin/python3 run_zemala_audit_run.py",
+  "results": {
+    "env_lock": {
+      "status": "PASS",
+      "detail": "Environment-Lock OK"
+    },
+    "evidence_ledger": {
+      "status": "PASS",
+      "detail": "Evidence Ledger verifiziert + Anker-Zwang bestanden"
+    },
+    "core_ledger": {
+      "status": "PASS",
+      "detail": "Core Ledger konsistent (1853 Zeilen, Block #1853 verifiziert)"
+    },
+    "changelog": {
+      "status": "PASS",
+      "detail": "Changelog-Kette lückenlos geschlossen"
+    },
+    "outbox": {
+      "status": "PASS",
+      "detail": "Outbox-Integrität und Queue-Konsistenz bestanden"
+    }
+  },
+  "status": "GOLD",
+  "report_sha256": "3e2155667e7bc8f82fbe721893aa8e093ddf38665d7cad7963cc5d0617e424e7"
+}
